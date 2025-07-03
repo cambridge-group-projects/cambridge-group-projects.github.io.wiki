@@ -1,5 +1,6 @@
-Client: Emma Gordon, [Metaswitch
-Networks](Metaswitch_Networks "wikilink") <emma.gordon@metaswitch.com>
+
+
+Client: Emma Gordon, [Metaswitch Networks](Metaswitch_Networks "wikilink") <emma.gordon@metaswitch.com>
 
 Many offices, houses, furnishings and machines are made from lengths of
 metal or plastic that have a constant cross-section, but come in
