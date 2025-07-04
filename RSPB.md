@@ -3,7 +3,7 @@ Contact: Steffen Oppel <Steffen.Oppel@rspb.org.uk>
 
 Project confirmed for 2022:
 
-[Migration Simulation](Migration_Simulation "wikilink")
+[Migration Simulation](Migration_Simulation)
 
 The Yelkouan shearwater is a bird that migrates through the Bosphorus to
 reach the Mediterranean, but nobody knows how many there are. Your
@@ -16,7 +16,7 @@ truth bird numbers. The final stage is to train a machine learning
 system using your simulation, and then test it on real migration video.
 
 Project confirmed for 2021: [Computing for Bird
-Colonies](Computing_for_Bird_Colonies "wikilink")
+Colonies](Computing_for_Bird_Colonies)
 
 Original suggestion:
 

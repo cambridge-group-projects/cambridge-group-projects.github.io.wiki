@@ -17,4 +17,4 @@ from their browsers. As an example of the kind of generative music that
 might result, check out the video of Dave Griffiths' techno music
 composing robots in al-jazari.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

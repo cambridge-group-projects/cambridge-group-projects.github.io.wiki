@@ -1,5 +1,5 @@
  
-Client: Mark Ogilvie, [Jagex](Jagex "wikilink")
+Client: Mark Ogilvie, [Jagex](Jagex)
 <mark.ogilvie@jagex.com>
 
 Even the best conferences and conventions experience a slump where

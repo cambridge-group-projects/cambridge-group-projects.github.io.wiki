@@ -11,4 +11,4 @@ be borrowed from international laptop orchestras (PB_UP offers code
 distribution):
 <https://esp-mcmaster.wikispaces.com/Laptop+Orchestra+bibliography>
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

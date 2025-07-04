@@ -1,63 +1,63 @@
  
-- [JPMorgan](JPMorgan "wikilink")
+- [JPMorgan](JPMorgan)
 
 <!-- -->
 
-- [Jagex](Jagex "wikilink")
+- [Jagex](Jagex)
 
 <!-- -->
 
-- [Illumina](Illumina "wikilink")
+- [Illumina](Illumina)
 
 <!-- -->
 
-- [Boeing](Boeing "wikilink")
+- [Boeing](Boeing)
 
 <!-- -->
 
-- [Addenbrookes](Addenbrookes "wikilink")
+- [Addenbrookes](Addenbrookes)
 
 <!-- -->
 
-- [Morgan Stanley](Morgan_Stanley "wikilink")
+- [Morgan Stanley](Morgan_Stanley)
 
 <!-- -->
 
-- [Frontier](Frontier "wikilink")
+- [Frontier](Frontier)
 
 <!-- -->
 
-- [Bloomberg](Bloomberg "wikilink")
+- [Bloomberg](Bloomberg)
 
 <!-- -->
 
-- [Dovetailed](Dovetailed "wikilink")
+- [Dovetailed](Dovetailed)
 
 <!-- -->
 
-- [G-Research](G-Research "wikilink")
+- [G-Research](G-Research)
 
 <!-- -->
 
-- [King Digital Entertainment](King_Digital_Entertainment "wikilink")
+- [King Digital Entertainment](King_Digital_Entertainment)
 
 <!-- -->
 
-- [IMC](IMC "wikilink")
+- [IMC](IMC)
 
 <!-- -->
 
 - [Bohemia Interactive
-  Simulations](Bohemia_Interactive_Simulations "wikilink")
+  Simulations](Bohemia_Interactive_Simulations)
 
 <!-- -->
 
-- [Metaswitch Networks](Metaswitch_Networks "wikilink")
+- [Metaswitch Networks](Metaswitch_Networks)
 
 <!-- -->
 
-- [BAML](BAML "wikilink")
+- [BAML](BAML)
 
 <!-- -->
 
-- [Amazon](Amazon "wikilink")
+- [Amazon](Amazon)

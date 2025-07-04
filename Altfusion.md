@@ -1,7 +1,7 @@
  
 Contact is David Russell (david.russell@altfusion.co.uk)
 
-- [History Scraper](History_Scraper "wikilink")
+- [History Scraper](History_Scraper)
 
 As discussed we’re a local Cambridge software development business and
 we like to engage with the local community & university where possible

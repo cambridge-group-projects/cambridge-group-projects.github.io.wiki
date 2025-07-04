@@ -6,14 +6,14 @@ meetings - they would proceed with two of these at most.
 
 ## Initial proposals
 
-[News Analysis](News_Analysis "wikilink"): Owner: Julien Mattei
+[News Analysis](News_Analysis): Owner: Julien Mattei
 (Julien.mattei@imc.nl)
 
-[Game trading engine](Game_trading_engine "wikilink"): Owner: Radmilo
+[Game trading engine](Game_trading_engine): Owner: Radmilo
 Racic (Radmilo.racic@imc.nl)
 
-[Trading input visualization](Trading_input_visualization "wikilink"):
+[Trading input visualization](Trading_input_visualization):
 Owner: Taylan Toygarlar (Taylan.toygarlar@imc.nl)
 
-[Network queuing analysis](Network_queuing_analysis "wikilink"): Owner:
+[Network queuing analysis](Network_queuing_analysis): Owner:
 Pedro Estrela (Pedro.estrela@imc.nl)

@@ -1,5 +1,5 @@
  
-Client: Vaiva Kalnikaitė, [Dovetailed](Dovetailed "wikilink")
+Client: Vaiva Kalnikaitė, [Dovetailed](Dovetailed)
 <vaiva@dovetailed.io>
 
 It’s great fun to make elaborate decorations out of chocolate, but hard

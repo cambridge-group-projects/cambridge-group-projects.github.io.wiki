@@ -1,6 +1,6 @@
  
 Client: Oliver Williams, [Curriculum for
-Life](Curriculum_for_Life "wikilink") <oli@curriculumforlife.com>
+Life](Curriculum_for_Life) <oli@curriculumforlife.com>
 
 Most young people (in wealthy countries) now have their education
 controlled via virtual learning environments. But preparation for the

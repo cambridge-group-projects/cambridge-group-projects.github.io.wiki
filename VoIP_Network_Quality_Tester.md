@@ -1,6 +1,6 @@
  
 Contact: John Palombo, [Metaswitch
-Networks](Metaswitch_Networks "wikilink")
+Networks](Metaswitch_Networks)
 <John.Palombo@metaswitch.com>
 
 VoIP and Video calls are very sensitive to latency, jitter and packet

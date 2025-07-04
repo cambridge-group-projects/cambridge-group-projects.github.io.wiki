@@ -1,51 +1,51 @@
  
-- [altfusion](altfusion "wikilink")
+- [altfusion](altfusion)
 
 <!-- -->
 
-- [Potential Difference](Potential_Difference "wikilink")
+- [Potential Difference](Potential_Difference)
 
 <!-- -->
 
-- [IMC (Netherlands)](IMC_(Netherlands) "wikilink")
+- [IMC (Netherlands)](IMC_(Netherlands))
 
 <!-- -->
 
-- [MathWorks](MathWorks "wikilink")
+- [MathWorks](MathWorks)
 
 <!-- -->
 
-- [Frontier](Frontier "wikilink")
+- [Frontier](Frontier)
 
 <!-- -->
 
-- [Entrepreneur First](Entrepreneur_First "wikilink")
+- [Entrepreneur First](Entrepreneur_First)
 
 <!-- -->
 
-- [Sparrho](Sparrho "wikilink")
+- [Sparrho](Sparrho)
 
 <!-- -->
 
-- [G-Research](G-Research "wikilink")
+- [G-Research](G-Research)
 
 <!-- -->
 
-- [Open Book Publishers](Open_Book_Publishers "wikilink")
+- [Open Book Publishers](Open_Book_Publishers)
 
 <!-- -->
 
 - [Cambridge Architectural
-  Research](Cambridge_Architectural_Research "wikilink")
+  Research](Cambridge_Architectural_Research)
 
 <!-- -->
 
-- [BT](BT "wikilink")
+- [BT](BT)
 
 <!-- -->
 
-- [Illumina](Illumina "wikilink")
+- [Illumina](Illumina)
 
 <!-- -->
 
-- [Cambridge Consultants](Cambridge_Consultants "wikilink")
+- [Cambridge Consultants](Cambridge_Consultants)

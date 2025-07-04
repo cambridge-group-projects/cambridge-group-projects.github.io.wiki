@@ -8,5 +8,5 @@ Streetview imagery to virtually leave the Gates Building. Interactive
 games could also be considered.
 
 Has been proposed as a possible project for [Smart
-Cambridge](Smart_Cambridge "wikilink"). in combination with public
+Cambridge](Smart_Cambridge). in combination with public
 transport data feeds

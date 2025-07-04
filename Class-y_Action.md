@@ -1,6 +1,6 @@
  
 Client: Yuki Cheung, [Cambridge Legal Risk
-Analytics](Cambridge_Legal_Risk_Analytics "wikilink")
+Analytics](Cambridge_Legal_Risk_Analytics)
 <chyuki@gmail.com>
 
 Many companies cause harm and damage to customers in small ways, but

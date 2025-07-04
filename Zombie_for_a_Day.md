@@ -18,4 +18,4 @@ central control. Of course, all this has to be achieved in a secure
 sand-boxed manner - real hackers shouldn't be allowed to get out of the
 sandbox!
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

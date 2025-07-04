@@ -1,5 +1,5 @@
  
-Client: Jan Kis, [IMC](IMC "wikilink") <Jan.Kis@imc.nl>
+Client: Jan Kis, [IMC](IMC) <Jan.Kis@imc.nl>
 
 The digital currency Bitcoin uses a block chain distributed database to
 guarantee that any transaction can be traced to a unique original coin.

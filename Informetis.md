@@ -41,11 +41,11 @@ A p2p energy trading system sounds more appropriate. Here are a few
 examples of previous projects that involved the implementation of market
 or trading systems.
 
-- [Trading Assistant](Trading_Assistant "wikilink")
-- [Fly-past Finance](Fly-past_Finance "wikilink")
-- [AI racing market](AI_racing_market "wikilink")
+- [Trading Assistant](Trading_Assistant)
+- [Fly-past Finance](Fly-past_Finance)
+- [AI racing market](AI_racing_market)
 - [Scrobble Exchange: A massively multiplayer
-  game](Scrobble_Exchange:_A_massively_multiplayer_game "wikilink")
+  game](Scrobble_Exchange:_A_massively_multiplayer_game)
 
 Revised suggestion:
 
@@ -116,15 +116,15 @@ the carer and when.
 ## Past Years
 
 2020 project: [Activity Analysis based on Smart Meter
-data](Activity_Analysis_based_on_Smart_Meter_data "wikilink")
+data](Activity_Analysis_based_on_Smart_Meter_data)
 
 2019 suggestion: [Activity Recognition and Analysis based on Smart Meter
-Data](Activity_Recognition_and_Analysis_based_on_Smart_Meter_Data "wikilink")
+Data](Activity_Recognition_and_Analysis_based_on_Smart_Meter_Data)
 
-2018 project: [Energy Budget](Energy_Budget "wikilink")
+2018 project: [Energy Budget](Energy_Budget)
 
 2017 offer: [Energy with Social
-Conscience](Energy_with_Social_Conscience "wikilink")
+Conscience](Energy_with_Social_Conscience)
 
 2017 suggestions:
 

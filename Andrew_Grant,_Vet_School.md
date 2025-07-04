@@ -6,7 +6,7 @@ Veterinary Medicine
 
 ### Final project
 
-[Campy Bird](Campy_Bird "wikilink")
+[Campy Bird](Campy_Bird)
 
 ### Background
 

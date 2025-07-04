@@ -1,5 +1,5 @@
  
-Client: Mike Harfoot, [UNEP-WCMC](UNEP-WCMC "wikilink")
+Client: Mike Harfoot, [UNEP-WCMC](UNEP-WCMC)
 <Mike.Harfoot@unep-wcmc.org>
 
 UNEP-WCMC supports many developing countries in assessing the potential

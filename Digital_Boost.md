@@ -6,7 +6,7 @@ On behalf of Sherry Coutu
 Proposed design brief:
 
 [Boosting Skills after
-COVID-19](Boosting_Skills_after_COVID-19 "wikilink")
+COVID-19](Boosting_Skills_after_COVID-19)
 
 Explanation of requirement:
 

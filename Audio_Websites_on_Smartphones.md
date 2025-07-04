@@ -1,5 +1,5 @@
  
-Client: Dong Fang, [Bloomberg](Bloomberg "wikilink")
+Client: Dong Fang, [Bloomberg](Bloomberg)
 <dfang14@bloomberg.net>
 
 Mobile phones have revolutionised the developing world making

@@ -1,5 +1,5 @@
  
-Client: Phil Marsden, [Softwire](Softwire "wikilink")
+Client: Phil Marsden, [Softwire](Softwire)
 <Phil.Marsden@softwire.com>
 
 Landing a plane using the instrument landing system (ILS) requires

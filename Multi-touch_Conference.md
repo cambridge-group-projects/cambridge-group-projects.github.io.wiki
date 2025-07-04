@@ -1,5 +1,5 @@
  
-Client: Catherine White, [BT](BT "wikilink") <catherine.white@bt.com>
+Client: Catherine White, [BT](BT) <catherine.white@bt.com>
 
 Rather than flying all over the world to attend meetings and
 conferences, it seems as though governments and businesses could save

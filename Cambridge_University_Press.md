@@ -3,7 +3,7 @@ Contact: Jennifer Wright <jwright@cambridge.org>
 
 First draft:
 
-[Science for AD2500](Science_for_AD2500 "wikilink")
+[Science for AD2500](Science_for_AD2500)
 
 Everyone knows that peer-reviewed publication is the gold standard for
 scientific facts. But it is too slow for the Millennial generation, who

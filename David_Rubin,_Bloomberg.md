@@ -2,7 +2,7 @@
 "David Rubin (Lo) (BLOOMBERG/ LONDON)" <drubin19@bloomberg.net>
 
 Finalised as
-[Hashtag-FollowTheMarket](Hashtag-FollowTheMarket "wikilink")
+[Hashtag-FollowTheMarket](Hashtag-FollowTheMarket)
 
 1.  FollowMyFund– Twitter-Based Visualisations and Alerts for Investors
 

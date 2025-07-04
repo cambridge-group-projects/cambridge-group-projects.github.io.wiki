@@ -1,5 +1,5 @@
  
-Client: Dan Storisteanu, [SimPrints](SimPrints "wikilink")
+Client: Dan Storisteanu, [SimPrints](SimPrints)
 <dan@simprints.com>
 
 Google Flu Trends was a famous (but unsuccessful) attempt to predict flu

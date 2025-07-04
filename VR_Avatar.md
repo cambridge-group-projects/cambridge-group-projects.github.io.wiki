@@ -1,5 +1,5 @@
  
-Client: Matthew Johnson, [Frontier](Frontier "wikilink")
+Client: Matthew Johnson, [Frontier](Frontier)
 <mjohnson@frontier.co.uk>
 
 With the growth of online VR spaces, users lack a consistent identity,

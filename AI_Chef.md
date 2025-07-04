@@ -1,5 +1,5 @@
  
-Client: Isabella Gottardi, [ARM](ARM "wikilink")
+Client: Isabella Gottardi, [ARM](ARM)
 <Isabella.Gottardi@arm.com>
 
 Arm is creating optimised computer vision and machine learning libraries

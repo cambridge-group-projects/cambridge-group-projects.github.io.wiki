@@ -1,5 +1,5 @@
  
-Client: Chris Smith, [Jagex](Jagex "wikilink") <chris.smith@jagex.com>
+Client: Chris Smith, [Jagex](Jagex) <chris.smith@jagex.com>
 
 Automated sentiment analysis tools are big business, but often
 inaccurate - consider the difference between the tweets “practically the

@@ -1,5 +1,5 @@
  
-Client: Victoria Doerfer, [Dovetailed](Dovetailed "wikilink")
+Client: Victoria Doerfer, [Dovetailed](Dovetailed)
 <victoria@dovetailed.io>
 
 Social media is part of our everyday lives, but constant exposure can

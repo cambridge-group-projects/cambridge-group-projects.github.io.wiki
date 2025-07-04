@@ -15,4 +15,4 @@ that might be attached to any kind of device to add screen reader
 functionality.
 
 Note potential to work with a "good cause" client - cf [Sailing by
-sound](Sailing_by_sound "wikilink")
+sound](Sailing_by_sound)

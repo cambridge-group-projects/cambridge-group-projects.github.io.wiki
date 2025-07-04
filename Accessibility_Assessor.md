@@ -1,5 +1,5 @@
  
-Contact: Matthew Johnson, [Frontier](Frontier "wikilink")
+Contact: Matthew Johnson, [Frontier](Frontier)
 <mjohnson@frontier.co.uk>
 
 Today, with smart phones being such powerful computational devices

@@ -1,5 +1,5 @@
  
-Client: Gerard Hester, [Morgan Stanley](Morgan_Stanley "wikilink")
+Client: Gerard Hester, [Morgan Stanley](Morgan_Stanley)
 <Gerard.Hester@morganstanley.com>
 
 Flappy bird is possibly the least intelligent video game ever made. But
@@ -17,4 +17,4 @@ hard about motivation, or else the result may not be as entertaining as
 we hope!
 
 Originally suggested by [Andrew Grant, Vet
-School](Andrew_Grant,_Vet_School "wikilink"),
+School](Andrew_Grant,_Vet_School),

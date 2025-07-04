@@ -1,5 +1,5 @@
  
-Client: [Illumina](Illumina "wikilink") Contact: "Oldham, Scott"
+Client: [Illumina](Illumina) Contact: "Oldham, Scott"
 <soldham@illumina.com>
 
 Personal genome sequencing is now available to the masses! An individual

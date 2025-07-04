@@ -1,5 +1,5 @@
  
-Client: Lex van der Stoep, [IMC](IMC "wikilink")
+Client: Lex van der Stoep, [IMC](IMC)
 <lex.vanderstoep@imc.com>
 
 To teach beginning programmers problem solving and coding skills, we

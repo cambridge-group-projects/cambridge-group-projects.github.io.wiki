@@ -1,5 +1,5 @@
  
-Client: Angus Allen, [Volemic](Volemic "wikilink")
+Client: Angus Allen, [Volemic](Volemic)
 <angus.allen@volemic.com>
 
 It is easy to make a mistake when sending an email and the consequences

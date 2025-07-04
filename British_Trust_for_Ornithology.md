@@ -12,19 +12,19 @@ We might want to give a hint regarding the kinds of algorithms to be
 applied, the nature of the sample data that would be used in a
 demonstrator, and the kind of user community this would be aimed at.
 
-In 2022: [Flyathlon](Flyathlon "wikilink"), created in consultation with
+In 2022: [Flyathlon](Flyathlon), created in consultation with
 BTO Director Juliet Vickery <juliet.vickery@bto.org>
 
 This is an updated variant of [Flyathlon (2019
-version)](Flyathlon_(2019_version) "wikilink"), which did not proceed
+version)](Flyathlon_(2019_version)), which did not proceed
 with a team (previously proposed client: Jennifer Border
 <jennifer.border@bto.org>)
 
 Originally based on suggestion by Chris Sandbrook: [Cuckoo
-Race](Cuckoo_Race "wikilink")
+Race](Cuckoo_Race)
 
 See also previous project from 2013: [Race the
-wild](Race_the_wild "wikilink")
+wild](Race_the_wild)
 
 Jenni's original request:
 

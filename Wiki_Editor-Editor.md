@@ -1,5 +1,5 @@
  
-Client: George Gospodinov, [Amazon](Amazon "wikilink")
+Client: George Gospodinov, [Amazon](Amazon)
 <gkgospo@amazon.co.uk>
 
 Wikipedia editors are among the few remaining public servants who we can

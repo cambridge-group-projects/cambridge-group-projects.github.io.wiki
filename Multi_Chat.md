@@ -1,5 +1,5 @@
  
-Client: Matt Johnson, [Frontier](Frontier "wikilink")
+Client: Matt Johnson, [Frontier](Frontier)
 <mjohnson@frontier.co.uk>
 
 Many games allow online players to chat in one form or another. More

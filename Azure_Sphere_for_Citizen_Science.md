@@ -1,6 +1,6 @@
  
 Contact: James Scott, [Microsoft
-Research](Microsoft_Research "wikilink") <jws@microsoft.com>
+Research](Microsoft_Research) <jws@microsoft.com>
 
 This project will use the Microsoft Azure Sphere IoT platform to fulfill
 a citizen science goal. The team is free to select the goal so long as

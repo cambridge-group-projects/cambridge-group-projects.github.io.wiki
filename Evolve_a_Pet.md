@@ -1,5 +1,5 @@
  
-Client: Keira Cheetham, [Illumina](Illumina "wikilink")
+Client: Keira Cheetham, [Illumina](Illumina)
 <KCheetham@illumina.com>
 
 The goal of this project is to create a game that teaches GCSE or A

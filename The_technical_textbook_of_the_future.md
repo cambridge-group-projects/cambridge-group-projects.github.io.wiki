@@ -1,6 +1,6 @@
  
 Client: Rupert Gatti, [Open Book
-Publishers](Open_Book_Publishers "wikilink")
+Publishers](Open_Book_Publishers)
 <rupert.gatti@openbookpublishers.com>
 
 In fast-moving technical fields, it is hard to keep good textbooks up to

@@ -1,5 +1,5 @@
  
-Client: Alastair Beresford [Computer Lab](Computer_Lab "wikilink"),
+Client: Alastair Beresford [Computer Lab](Computer_Lab),
 <Alastair.Beresford@cl.cam.ac.uk>
 
 Lecturing a large group is a challenging task, not least because there

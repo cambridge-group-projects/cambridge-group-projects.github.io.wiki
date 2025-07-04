@@ -9,7 +9,7 @@ May be Raspberry Pi related?
 Client nominated: Luke Morgan <MORGANLU@uk.ibm.com>
 
 Proposal: [Password and privacy protection with
-Pi](Password_and_privacy_protection_with_Pi "wikilink")
+Pi](Password_and_privacy_protection_with_Pi)
 
 Few children (or even adults) really understand what makes a password
 secure, or how to keep their online information safe. Your task is to

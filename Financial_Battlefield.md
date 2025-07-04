@@ -1,5 +1,5 @@
  
-Client: Ewan Kirk, [Cantab Capital](Cantab_Capital "wikilink")
+Client: Ewan Kirk, [Cantab Capital](Cantab_Capital)
 <ewan.kirk@cantabcapital.com>
 
 Attempts to make financial graphs or political trends more entertaining

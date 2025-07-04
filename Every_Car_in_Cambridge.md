@@ -1,5 +1,5 @@
  
-Client: Ian Lewis, [Smart Cambridge](Smart_Cambridge "wikilink")
+Client: Ian Lewis, [Smart Cambridge](Smart_Cambridge)
 <ijl20@cam.ac.uk>
 
 Earlier this year, for a period of one week, we deployed around

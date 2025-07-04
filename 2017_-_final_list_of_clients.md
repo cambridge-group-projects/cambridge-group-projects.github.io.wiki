@@ -1,81 +1,81 @@
  
-- [ARM](ARM "wikilink")
+- [ARM](ARM)
 
 <!-- -->
 
-- [Informetis](Informetis "wikilink")
+- [Informetis](Informetis)
 
 <!-- -->
 
-- [IMC](IMC "wikilink")
+- [IMC](IMC)
 
 <!-- -->
 
 - [Cambridge Legal Risk
-  Analytics](Cambridge_Legal_Risk_Analytics "wikilink")
+  Analytics](Cambridge_Legal_Risk_Analytics)
 
 <!-- -->
 
 - [Bohemia Interactive
-  Simulations](Bohemia_Interactive_Simulations "wikilink")
+  Simulations](Bohemia_Interactive_Simulations)
 
 <!-- -->
 
-- [British Antarctic Survey](British_Antarctic_Survey "wikilink")
+- [British Antarctic Survey](British_Antarctic_Survey)
 
 <!-- -->
 
-- [JPMorgan](JPMorgan "wikilink")
+- [JPMorgan](JPMorgan)
 
 <!-- -->
 
-- [Morgan Stanley](Morgan_Stanley "wikilink")
+- [Morgan Stanley](Morgan_Stanley)
 
 <!-- -->
 
-- [Cambridge University Press](Cambridge_University_Press "wikilink")
+- [Cambridge University Press](Cambridge_University_Press)
 
 <!-- -->
 
-- [Microsoft](Microsoft "wikilink")
+- [Microsoft](Microsoft)
 
 <!-- -->
 
-- [Altitude Angel](Altitude_Angel "wikilink")
+- [Altitude Angel](Altitude_Angel)
 
 <!-- -->
 
-- [Frontier](Frontier "wikilink")
+- [Frontier](Frontier)
 
 <!-- -->
 
-- [The Hut Group](The_Hut_Group "wikilink")
+- [The Hut Group](The_Hut_Group)
 
 <!-- -->
 
-- [Cantab Capital](Cantab_Capital "wikilink")
+- [Cantab Capital](Cantab_Capital)
 
 <!-- -->
 
-- [IMC](IMC "wikilink")
+- [IMC](IMC)
 
 <!-- -->
 
-- [Boeing](Boeing "wikilink")
+- [Boeing](Boeing)
 
 <!-- -->
 
-- [Cambridge Museums](Cambridge_Museums "wikilink")
+- [Cambridge Museums](Cambridge_Museums)
 
 <!-- -->
 
-- [Kynesim](Kynesim "wikilink")
+- [Kynesim](Kynesim)
 
 <!-- -->
 
 - [UNEP World Conservation Monitoring
-  Centre](UNEP_World_Conservation_Monitoring_Centre "wikilink")
+  Centre](UNEP_World_Conservation_Monitoring_Centre)
 
 <!-- -->
 
-- [Cydar](Cydar "wikilink")
+- [Cydar](Cydar)

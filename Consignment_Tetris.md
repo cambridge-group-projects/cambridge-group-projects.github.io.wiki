@@ -1,5 +1,5 @@
  
-Client: Francesco Ciriello, [MathWorks](MathWorks "wikilink")
+Client: Francesco Ciriello, [MathWorks](MathWorks)
 <fciriell@mathworks.com>
 
 Short-run manufacturers can now supply arbitrary bulk parts for 3D

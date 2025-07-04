@@ -1,5 +1,5 @@
  
-Client: Luke Jones, [TPP](TPP "wikilink") <luke.jones@tpp-uk.com>
+Client: Luke Jones, [TPP](TPP) <luke.jones@tpp-uk.com>
 
 One of the major challenges in Ebola outbreak regions is information
 management. Most patient care is done by people with neither medical nor

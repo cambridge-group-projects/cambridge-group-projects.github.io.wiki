@@ -1,7 +1,7 @@
  
 'Peter Cowley' <peter.cowley@camdata.co.uk>
 
-[Countryside web server](Countryside_web_server "wikilink")
+[Countryside web server](Countryside_web_server)
 
 A ruggedized version of the Raspberry Pi can be used for outdoor
 applications, like monitoring wildlife activity via analogue and digital
@@ -15,4 +15,4 @@ visualisations when it is brought inside and plugged back into a network
 port. If required, you will also be provided with a licence for the ENEA
 Polyhedra realtime embedded database.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

@@ -1,5 +1,5 @@
  
-Client: Richie Jones, [Boeing](Boeing "wikilink")
+Client: Richie Jones, [Boeing](Boeing)
 <richard.jones16@boeing.com>
 
 It's always disappointing when you've had a great night out, but you

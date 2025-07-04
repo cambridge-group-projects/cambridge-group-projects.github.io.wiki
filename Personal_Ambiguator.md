@@ -1,6 +1,6 @@
  
 Client: Eleanor Drage, [Centre for Gender
-Studies](Centre_for_Gender_Studies "wikilink") <ed575@cam.ac.uk>
+Studies](Centre_for_Gender_Studies) <ed575@cam.ac.uk>
 
 Many areas of life such as housing, health, education and employment are
 subject to gender, racial and other biases that can be detected with

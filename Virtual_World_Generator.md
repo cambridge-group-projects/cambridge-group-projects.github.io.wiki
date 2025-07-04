@@ -1,6 +1,6 @@
  
 Client: Andy Fawkes, [Bohemia Interactive
-Simulations](Bohemia_Interactive_Simulations "wikilink")
+Simulations](Bohemia_Interactive_Simulations)
 <andy.fawkes@bisimulations.com>
 
 It is possible to make accurate 3D scans of indoor scenes using depth

@@ -1,5 +1,5 @@
  
-Client: Luke Baxter, [Boeing](Boeing "wikilink")
+Client: Luke Baxter, [Boeing](Boeing)
 <luke.b.baxter@boeing.com>
 
 Many people struggle to learn basic ideas of probability distributions

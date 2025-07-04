@@ -1,5 +1,5 @@
  
-Client: Vaiva Kalnikaitė, [Dovetailed](Dovetailed "wikilink")
+Client: Vaiva Kalnikaitė, [Dovetailed](Dovetailed)
 <vaiva@dovetailed.io>
 
 15 million tonnes of food are thrown away every year in UK alone and

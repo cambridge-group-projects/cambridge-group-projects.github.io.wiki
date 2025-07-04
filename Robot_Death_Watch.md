@@ -1,6 +1,6 @@
  
 Client: Will Boulton, [Faraday
-Predictive](Faraday_Predictive "wikilink")
+Predictive](Faraday_Predictive)
 <will.boulton@artesis.co.uk>
 
 Many kinds of domestic robot and home appliances rely on small motors

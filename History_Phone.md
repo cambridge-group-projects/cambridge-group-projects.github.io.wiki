@@ -1,5 +1,5 @@
  
-Client: Ina Pruegel, [Cambridge Museums](Cambridge_Museums "wikilink")
+Client: Ina Pruegel, [Cambridge Museums](Cambridge_Museums)
 <ip331@cam.ac.uk>
 
 There are historic objects around the Gates building that have stories

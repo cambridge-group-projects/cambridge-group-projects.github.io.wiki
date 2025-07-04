@@ -1,5 +1,5 @@
  
-Client: David Russell, [The Fusion Works](The_Fusion_Works "wikilink")
+Client: David Russell, [The Fusion Works](The_Fusion_Works)
 <david@thefusionworks.com>
 
 The what3words service has become very successful, with its pitch that

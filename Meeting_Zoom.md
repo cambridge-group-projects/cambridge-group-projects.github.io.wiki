@@ -1,5 +1,5 @@
  
-Client: Imdad Sardharwalla, [Argon Design](Argon_Design "wikilink")
+Client: Imdad Sardharwalla, [Argon Design](Argon_Design)
 <imdad.sardharwalla@argondesign.com>
 
 Meetings by Skype often connect rooms full of people, each appearing as

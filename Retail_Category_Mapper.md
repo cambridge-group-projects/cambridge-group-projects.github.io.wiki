@@ -1,5 +1,5 @@
  
-Client: Leigh Simpson, [Fusepump](Fusepump "wikilink")
+Client: Leigh Simpson, [Fusepump](Fusepump)
 <leigh.simpson@fusepump.com>
 
 Ecommerce retailers face a seemingly insurmountable barrier to being
@@ -20,7 +20,7 @@ mappings by confidence level, make manual corrections to mappings, add
 to the training set, and view the progress of the mapping.
 
 As an example, this [bicycle retailer
-example](bicycle_retailer_example "wikilink")
+example](bicycle_retailer_example)
 <https://wiki.cam.ac.uk/cl-design-projects/Bicycle_retailer_example>
 should be mapped to categories in
 <http://www.google.com/basepages/producttype/taxonomy.en-GB.txt>

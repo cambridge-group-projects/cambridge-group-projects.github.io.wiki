@@ -1,5 +1,5 @@
  
-Contact: Michael Gifford, [NIAB](NIAB "wikilink")
+Contact: Michael Gifford, [NIAB](NIAB)
 <Michael.Gifford@niab.com>
 
 Farmers routinely provide data on crop disease and pests but not in

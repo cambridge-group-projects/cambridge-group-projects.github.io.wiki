@@ -13,4 +13,4 @@ significant coding effort to make an optimal player, but should also be
 simple enough to provide incremental feedback for students, so that each
 new rule (if correctly specified) produces satisfying improvements.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

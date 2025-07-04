@@ -2,7 +2,7 @@
 2021 project: Saaras Mehan, on behalf of Azure Sphere team
 
 2020 project: [Azure Sphere for Citizen
-Science](Azure_Sphere_for_Citizen_Science "wikilink") (client was James
+Science](Azure_Sphere_for_Citizen_Science) (client was James
 Scott)
 
 Earlier possible ideas from Darren Edge:

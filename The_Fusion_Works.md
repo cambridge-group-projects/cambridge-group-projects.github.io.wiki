@@ -84,4 +84,4 @@ queues on what chord the song is up to, and you add MIDI notes that are
 stored and forwarded for integration at the right time.
 
 Previous involvement when company name was
-[Altfusion](Altfusion "wikilink")
+[Altfusion](Altfusion)

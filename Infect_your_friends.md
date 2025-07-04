@@ -17,4 +17,4 @@ the RPi to monitor the amount of handwashing in a school through the use
 of various sensing attachments. This could also be applied to any other
 social networking problem if it is not winter.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

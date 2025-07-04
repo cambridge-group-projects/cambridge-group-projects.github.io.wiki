@@ -1,5 +1,5 @@
  
-Argon Design has now been acquired by [Broadcom](Broadcom "wikilink") -
+Argon Design has now been acquired by [Broadcom](Broadcom) -
 see that page for follow-on projects.
 
 ### 2020
@@ -9,7 +9,7 @@ for future years.
 
 ### 2019 proposal
 
-Project was [Meeting Zoom](Meeting_Zoom "wikilink") with client Imdad
+Project was [Meeting Zoom](Meeting_Zoom) with client Imdad
 Sardharwalla imdad.sardharwalla@argondesign.com
 
 #### original suggestion
@@ -46,7 +46,7 @@ Contact: 'Steve Barlow' <steve.barlow@argondesign.com>
 
 Client: Jack Haughton <jack.haughton@argondesign.com>
 
-[Augmented Reality Furnishing](Augmented_Reality_Furnishing "wikilink")
+[Augmented Reality Furnishing](Augmented_Reality_Furnishing)
 
 ### earlier ideas
 

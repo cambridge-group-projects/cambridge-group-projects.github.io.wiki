@@ -14,21 +14,21 @@ Other contacts:
 Client: Lancelot Robson <Lancelot.Robson@metaswitch.com>, with advice
 from stephen.remington@yahoo.co.uk and Neil.King@uis.cam.ac.uk
 
-- [Sailing by sound](Sailing_by_sound "wikilink")
+- [Sailing by sound](Sailing_by_sound)
 
 ### Projects offered in 2015
 
 Confirmed:
 
-- [Extrusion finder](Extrusion_finder "wikilink")
+- [Extrusion finder](Extrusion_finder)
 
 <!-- -->
 
-- [Culture Glasses](Culture_Glasses "wikilink")
+- [Culture Glasses](Culture_Glasses)
 
 Others under discussion:
 
 1\. [VoIP Network Quality
-Tester](VoIP_Network_Quality_Tester "wikilink")
+Tester](VoIP_Network_Quality_Tester)
 
-2\. [Intelligent Orchestrator](Intelligent_Orchestrator "wikilink")
+2\. [Intelligent Orchestrator](Intelligent_Orchestrator)

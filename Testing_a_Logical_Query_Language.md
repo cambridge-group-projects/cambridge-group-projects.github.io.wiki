@@ -1,7 +1,7 @@
  
-Contact: Joshua Send, [Grakn Labs](Grakn_Labs "wikilink")
+Contact: Joshua Send, [Grakn Labs](Grakn_Labs)
 <joshua@grakn.ai>; Kasper Piskorski, [Grakn
-Labs](Grakn_Labs "wikilink") <kasper@grakn.ai>
+Labs](Grakn_Labs) <kasper@grakn.ai>
 
 Graql is a declarative query language inspired by logic programming
 languages for performing real-time deductive reasoning on knowledge

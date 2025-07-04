@@ -4,7 +4,7 @@ contact "HAJ-NAJAFI, Arran (NHS DIGITAL)" <a.haj-najafi@nhs.net>
 Too late for 2019, but possible for 2020:
 
 <https://digital.nhs.uk/> Client: Rob Sinclair, [NHS
-Digital](NHS_Digital "wikilink")
+Digital](NHS_Digital)
 
 Unknown waiting times either in an emergency or outpatient clinics cause
 anxiety and frustration to patients. Develop an application that
@@ -85,4 +85,4 @@ We invite you to build IoT tools to support Independent living for older
 adults cognisant of the fact that people over 55 make up 94 per cent of
 non-users of the internet (Centre for Ageing Better).
 
-Idea led to [Grand Remote](Grand_Remote "wikilink")
+Idea led to [Grand Remote](Grand_Remote)

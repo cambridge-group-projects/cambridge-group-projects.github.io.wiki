@@ -1,5 +1,5 @@
  
-Client: Dominic Nancekievill, [G-Research](G-Research "wikilink")
+Client: Dominic Nancekievill, [G-Research](G-Research)
 contact via Beth Gorman <Beth.Gorman@gresearch.co.uk> (later
 substitute Dominic.Nancekievill@gresearch.co.uk ?)
 

@@ -1,5 +1,5 @@
  
-Client: Radmilo Racic, [IMC (Netherlands)](IMC_(Netherlands) "wikilink")
+Client: Radmilo Racic, [IMC (Netherlands)](IMC_(Netherlands))
 <Radmilo.racic@imc.nl>
 
 Algorithmic trading is an essential part of today’s financial markets,

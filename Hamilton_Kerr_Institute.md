@@ -21,7 +21,7 @@ paintings. This could apply methods from recent PhD or Leonardo Impett.
 
 Project with Camille Polkownik <cp574@cam.ac.uk> (now left Cambridge)
 
-[Pigment Analysis](Pigment_Analysis "wikilink")
+[Pigment Analysis](Pigment_Analysis)
 
 2017
 

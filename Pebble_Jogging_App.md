@@ -1,5 +1,5 @@
  
-Client: Dong Fang, [Bloomberg](Bloomberg "wikilink")
+Client: Dong Fang, [Bloomberg](Bloomberg)
 <dfang14@bloomberg.net>
 
 We would like you to make a hazard warning app on the smartwatch Pebble.

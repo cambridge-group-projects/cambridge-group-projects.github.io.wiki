@@ -1,5 +1,5 @@
  
-Client: Mike Harfoot, [UNEP-WCMC](UNEP-WCMC "wikilink")
+Client: Mike Harfoot, [UNEP-WCMC](UNEP-WCMC)
 <Mike.Harfoot@unep-wcmc.org>
 
 We all need to reduce our Carbon Footprints and for many businesses,

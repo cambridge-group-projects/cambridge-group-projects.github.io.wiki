@@ -4,7 +4,7 @@ Nik Sultana <ns441@cam.ac.uk>
 "J.R.J. Gatti" <rupert.gatti@openbookpublishers.com>
 
 Proposal: [The technical textbook of the
-future](The_technical_textbook_of_the_future "wikilink")
+future](The_technical_textbook_of_the_future)
 
 Original discussion:
 

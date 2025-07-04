@@ -10,7 +10,7 @@ carlo.minciacchi@cantab.net
 Potential project ideas
 
 Converging on: [Mixed-reality PDF
-editor](Mixed-reality_PDF_editor "wikilink")
+editor](Mixed-reality_PDF_editor)
 
 Others:
 

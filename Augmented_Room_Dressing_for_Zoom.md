@@ -1,5 +1,5 @@
  
-Client: Matt Johnson, [Frontier](Frontier "wikilink")
+Client: Matt Johnson, [Frontier](Frontier)
 <mjohnson@frontier.co.uk>, working with Olly Powell
 <opowell@frontier.co.uk>
 

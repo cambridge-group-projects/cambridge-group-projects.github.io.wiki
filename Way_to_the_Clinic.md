@@ -1,5 +1,5 @@
  
-Client: Stefanie Reichelt [Addenbrookes](Addenbrookes "wikilink") -
+Client: Stefanie Reichelt [Addenbrookes](Addenbrookes) -
 <reichelt.stefanie@gmail.com>
 
 One of the group project coordinators recently attended an outpatient

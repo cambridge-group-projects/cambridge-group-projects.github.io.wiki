@@ -1,6 +1,6 @@
  
 Client: Mark Parsons, [Cambridge
-Enterprise](Cambridge_Enterprise "wikilink")
+Enterprise](Cambridge_Enterprise)
 <Mark.Parsons@enterprise.cam.ac.uk>
 
 The Automatic Statistician is a system created by Zoubin Ghahramani and

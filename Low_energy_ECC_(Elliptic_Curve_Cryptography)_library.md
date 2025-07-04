@@ -1,5 +1,5 @@
  
-Client: [Cambridge Consultants](Cambridge_Consultants "wikilink")
+Client: [Cambridge Consultants](Cambridge_Consultants)
 
 Contact: Alistair Morfey <alistair.morfey@cambridgeconsultants.com>
 

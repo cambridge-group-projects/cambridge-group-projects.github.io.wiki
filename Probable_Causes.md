@@ -1,5 +1,5 @@
  
-Client: Theo Mauger, [Morgan Stanley](Morgan_Stanley "wikilink")
+Client: Theo Mauger, [Morgan Stanley](Morgan_Stanley)
 <Theo.Mauger@morganstanley.com>
 
 The probabilistic programming stack developed by Mansinghka’s team at

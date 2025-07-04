@@ -4,8 +4,8 @@ Client: Richard Watts <richard@bigpayme.com>
 Proposed projects for 2022:
 
 - [International Treasury
-  Service](International_Treasury_Service "wikilink")
-- [Household Payment Pool](Household_Payment_Pool "wikilink")
+  Service](International_Treasury_Service)
+- [Household Payment Pool](Household_Payment_Pool)
 
 Two suggestions:
 

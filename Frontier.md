@@ -4,7 +4,7 @@ raise with Oscar Cooper, Senior Director of Development
 
 ## 2021
 
-### Confirmed: [Augmented Room Dressing for Zoom](Augmented_Room_Dressing_for_Zoom "wikilink")
+### Confirmed: [Augmented Room Dressing for Zoom](Augmented_Room_Dressing_for_Zoom)
 
 Second project that was considered: Social Distance Modelling
 
@@ -31,7 +31,7 @@ on-camera, since it seems to be OS-independent.
 
 ## 2020
 
-### Confirmed: [Robotic Warehouse Design Suite](Robotic_Warehouse_Design_Suite "wikilink")
+### Confirmed: [Robotic Warehouse Design Suite](Robotic_Warehouse_Design_Suite)
 
 Online shopping is taking over the world! A growth area in robotics at
 the moment is the use of robots and AI in the efficient running of
@@ -101,7 +101,7 @@ satisfying results.
 
 with Olly Powell
 
-[VR Avatar](VR_Avatar "wikilink")
+[VR Avatar](VR_Avatar)
 
 #### Other suggestions not used this year
 
@@ -147,9 +147,9 @@ the road network.
 
 ## Project proposals for 2018:
 
-Preferred? [Opposing Views](Opposing_Views "wikilink")
+Preferred? [Opposing Views](Opposing_Views)
 
-[VR AI Ping Pong Trainer](VR_AI_Ping_Pong_Trainer "wikilink")
+[VR AI Ping Pong Trainer](VR_AI_Ping_Pong_Trainer)
 
 Also with Eddy Aston in 2017 <eashton@frontier.co.uk>
 
@@ -200,7 +200,7 @@ with individual creatures during its progress on the course.
 
 My version:
 
-[VR Algorave DJ](VR_Algorave_DJ "wikilink")
+[VR Algorave DJ](VR_Algorave_DJ)
 
 Why can't a DJ be more like an orchestra conductor, remixing
 instrumental sections and adding new expressive content, instead of
@@ -248,27 +248,27 @@ from within
 
 ## Projects in 2016:
 
-[Equity Exchange](Equity_Exchange "wikilink")
+[Equity Exchange](Equity_Exchange)
 
 ## Projects in 2015:
 
-- [Planet Builder](Planet_Builder "wikilink")
+- [Planet Builder](Planet_Builder)
 
 ## Projects 2014:
 
-- [Rent-A-Mob](Rent-A-Mob "wikilink")
+- [Rent-A-Mob](Rent-A-Mob)
 
 <!-- -->
 
-- [Set Builder](Set_Builder "wikilink")
+- [Set Builder](Set_Builder)
 
 <!-- -->
 
-- [Multi Chat](Multi_Chat "wikilink")
+- [Multi Chat](Multi_Chat)
 
 ## Projects in 2013:
 
 Contact: Ben Nicholson bnicholson@frontier.co.uk
 
 - [A platform for live online
-  modding](A_platform_for_live_online_modding "wikilink")
+  modding](A_platform_for_live_online_modding)

@@ -1,11 +1,11 @@
  
 Membership organisation - suggestions would come from individual members
 
-[SimPrints](SimPrints "wikilink")
+[SimPrints](SimPrints)
 
-Possibly Sensors CDT / [Cambike](Cambike "wikilink")
+Possibly Sensors CDT / [Cambike](Cambike)
 
-Possibly [Waterscope](Waterscope "wikilink")
+Possibly [Waterscope](Waterscope)
 
 Contacts: Sophie Mower <sophie.mower@centreforglobalequality.org>,
 Lara Allen <lara.allen@centreforglobalequality.org>

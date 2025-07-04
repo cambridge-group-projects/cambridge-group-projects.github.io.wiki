@@ -1,75 +1,75 @@
  
 ### Confirmed clients for 2019
 
-- [ARM](ARM "wikilink")
+- [ARM](ARM)
 
 <!-- -->
 
-- [TPP](TPP "wikilink")
+- [TPP](TPP)
 
 <!-- -->
 
-- [Magna](Magna "wikilink")
+- [Magna](Magna)
 
 <!-- -->
 
-- [G-Research](G-Research "wikilink")
+- [G-Research](G-Research)
 
 <!-- -->
 
 - [Infectious Diseases Institute
-  Kampala](Infectious_Diseases_Institute_Kampala "wikilink")
+  Kampala](Infectious_Diseases_Institute_Kampala)
 
 <!-- -->
 
-- [IMC](IMC "wikilink")
+- [IMC](IMC)
 
 <!-- -->
 
-- [SimPrints](SimPrints "wikilink")
+- [SimPrints](SimPrints)
 
 <!-- -->
 
 - [British Trust for
-  Ornithology](British_Trust_for_Ornithology "wikilink")
+  Ornithology](British_Trust_for_Ornithology)
 
 <!-- -->
 
-- [British Antarctic Survey](British_Antarctic_Survey "wikilink")
+- [British Antarctic Survey](British_Antarctic_Survey)
 
 <!-- -->
 
-- [Jagex](Jagex "wikilink")
+- [Jagex](Jagex)
 
 <!-- -->
 
-- [Lexsnap](Lexsnap "wikilink")
+- [Lexsnap](Lexsnap)
 
 <!-- -->
 
-- [Argon Design](Argon_Design "wikilink")
+- [Argon Design](Argon_Design)
 
 <!-- -->
 
 - [Cambridge University
-  Herbarium](Cambridge_University_Herbarium "wikilink")
+  Herbarium](Cambridge_University_Herbarium)
 
 <!-- -->
 
-- [Morgan Stanley](Morgan_Stanley "wikilink")
+- [Morgan Stanley](Morgan_Stanley)
 
 <!-- -->
 
-- [Faraday Predictive](Faraday_Predictive "wikilink")
+- [Faraday Predictive](Faraday_Predictive)
 
 <!-- -->
 
-- [KisanHub](KisanHub "wikilink")
+- [KisanHub](KisanHub)
 
 <!-- -->
 
-- [Frontier](Frontier "wikilink")
+- [Frontier](Frontier)
 
 <!-- -->
 
-- [Studio Above&Below](Studio_Above&Below "wikilink")
+- [Studio Above&Below](Studio_Above&Below)

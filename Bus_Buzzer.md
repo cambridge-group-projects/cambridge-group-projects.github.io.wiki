@@ -1,6 +1,6 @@
  
 [Bohemia Interactive
-Simulations](Bohemia_Interactive_Simulations "wikilink")
+Simulations](Bohemia_Interactive_Simulations)
 
 We have near-realtime data on location of every bus in Cambridge. This
 could be used to give guidance for cyclists to take alternative routes

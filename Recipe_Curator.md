@@ -1,6 +1,6 @@
  
 Client: Chris Roberts <chris.roberts@cambridgeconsultants.com>
-[Cambridge Consultants](Cambridge_Consultants "wikilink")
+[Cambridge Consultants](Cambridge_Consultants)
 
 One area of my life that could do with the addition of a bit of
 technology is recipe curation. I have a shelf full of cookery books, a

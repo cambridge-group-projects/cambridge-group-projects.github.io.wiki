@@ -1,5 +1,5 @@
  
-Client: Heidi Radke, [Vet School](Vet_School "wikilink")
+Client: Heidi Radke, [Vet School](Vet_School)
 <hr264@cam.ac.uk>
 
 Like humans, dogs often suffer from injuries and joint problems but,

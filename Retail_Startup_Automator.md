@@ -1,5 +1,5 @@
  
-Client: Harry Collard, [The Hut Group](The_Hut_Group "wikilink")
+Client: Harry Collard, [The Hut Group](The_Hut_Group)
 <Harry.Collard@thehutgroup.com>
 
 Online retailers invest heavily in reformatting information from product

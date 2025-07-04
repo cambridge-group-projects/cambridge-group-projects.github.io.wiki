@@ -1,5 +1,5 @@
  
-Client: Matthew Smith, [Microsoft](Microsoft "wikilink")
+Client: Matthew Smith, [Microsoft](Microsoft)
 <Matthew.Smith@microsoft.com>
 
 Rain radar apps are familiar and popular - allowing people to plan their

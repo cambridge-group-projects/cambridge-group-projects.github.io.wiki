@@ -1,5 +1,5 @@
  
-Contact: Raoul-Gabriel Urma, [CambridgeSpark](CambridgeSpark "wikilink")
+Contact: Raoul-Gabriel Urma, [CambridgeSpark](CambridgeSpark)
 <raoul@cambridgespark.com>
 
 Cambridge Spark’s EDUKATE.AI platform gives students automated feedback

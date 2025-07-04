@@ -8,4 +8,4 @@ Conservation Science Group – University of Cambridge
 <http://www.conservationevidence.com/>
 
 2021 project: [Speeding Up Evidence Synthesis for
-Conservation](Speeding_Up_Evidence_Synthesis_for_Conservation "wikilink")
+Conservation](Speeding_Up_Evidence_Synthesis_for_Conservation)

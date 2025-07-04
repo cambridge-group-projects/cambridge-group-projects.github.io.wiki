@@ -1,6 +1,6 @@
  
 Sophia Cooke, [Cambridge Conservation
-Initiative](Cambridge_Conservation_Initiative "wikilink")
+Initiative](Cambridge_Conservation_Initiative)
 <sophiacooke18@gmail.com>
 
 The residents of the Galapagos Islands could be more involved in

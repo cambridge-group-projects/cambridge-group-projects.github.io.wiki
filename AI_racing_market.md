@@ -1,5 +1,5 @@
  
-Client: Dominic Nancekievill [G-Research](G-Research "wikilink")
+Client: Dominic Nancekievill [G-Research](G-Research)
 <Dominic.Nancekievill@gresearch.co.uk>
 
 As AI-controlled vehicles like Google's Self-Driving Car become more

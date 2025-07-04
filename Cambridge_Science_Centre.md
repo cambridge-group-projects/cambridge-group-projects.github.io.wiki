@@ -2,7 +2,7 @@
 Contact: Chris Lennard <chris@cambridgesciencecentre.org>
 
 Project proceeding this year will be: [Science exhibit interaction
-adviser](Science_exhibit_interaction_adviser "wikilink")
+adviser](Science_exhibit_interaction_adviser)
 
 Suggestions under development:
 
@@ -64,4 +64,4 @@ future development of exhibits for the Cambridge Science Centre,
 potentially making higher quality learning experiences accessible to a
 wider audience in a cost-effective manner.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

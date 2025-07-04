@@ -2,7 +2,7 @@
 Contact: Luke Church <luke@church.name>
 
 2020 project: [Probably Helpful
-Planning](Probably_Helpful_Planning "wikilink")
+Planning](Probably_Helpful_Planning)
 
 Draft:
 

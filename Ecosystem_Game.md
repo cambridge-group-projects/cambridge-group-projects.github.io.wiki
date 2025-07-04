@@ -1,5 +1,5 @@
  
-Client: Mike Harfoot, [UNEP-WCMC](UNEP-WCMC "wikilink")
+Client: Mike Harfoot, [UNEP-WCMC](UNEP-WCMC)
 <Mike.Harfoot@unep-wcmc.org>
 
 UNEP-WCMC have been pioneering the development of an agent based model

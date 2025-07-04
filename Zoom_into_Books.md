@@ -1,5 +1,5 @@
  
-Client: Vladimir Vilde, [DX Analytics](DX_Analytics "wikilink")
+Client: Vladimir Vilde, [DX Analytics](DX_Analytics)
 <vladimir.vilde@dxan.co.uk>
 
 Art and travel books often have beautiful images, but it’s frustrating

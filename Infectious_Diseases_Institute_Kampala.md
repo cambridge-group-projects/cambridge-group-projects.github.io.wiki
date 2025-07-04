@@ -3,7 +3,7 @@ Contact: Rosalind Parkes-Ratanshi <rp549@medschl.cam.ac.uk>
 
 Suggestion:
 
-[Distributed Microcontracts](Distributed_Microcontracts "wikilink")
+[Distributed Microcontracts](Distributed_Microcontracts)
 
 Personal and small business finance innovations increasingly come from
 low-income countries, as with the hugely successful M-Pesa mobile
@@ -15,4 +15,4 @@ authenticate contracts, payment and verification of commissioned work in
 an intuitive, secure and traceable way.
 
 Might potentially work with local company [Obex
-Technologies](Obex_Technologies "wikilink")
+Technologies](Obex_Technologies)

@@ -1,6 +1,6 @@
  
 Client: Phillip Pido Oyat, [Infectious Diseases Institute
-Kampala](Infectious_Diseases_Institute_Kampala "wikilink")
+Kampala](Infectious_Diseases_Institute_Kampala)
 <poyat@idi.co.ug>
 
 Personal and small business finance innovations increasingly come from

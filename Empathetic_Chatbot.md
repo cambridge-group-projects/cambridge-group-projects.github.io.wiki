@@ -1,6 +1,6 @@
  
 Client: Lee Wilson, [Centre for Policy
-Futures](Centre_for_Policy_Futures "wikilink") <l.wilson7@uq.edu.au>
+Futures](Centre_for_Policy_Futures) <l.wilson7@uq.edu.au>
 
 Chatbot dialog builders can be used to create systems that are very good
 at dispensing accurate information such as medical advice, following a

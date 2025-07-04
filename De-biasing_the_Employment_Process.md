@@ -1,6 +1,6 @@
  
 Client: John Pettigrew, [Umbrella
-Analytics](Umbrella_Analytics "wikilink")
+Analytics](Umbrella_Analytics)
 <johnp@umbrellaanalytics.net>
 
 The past year has seen a significant rise in awareness of misogyny,

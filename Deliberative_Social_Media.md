@@ -1,5 +1,5 @@
  
-Anna McKeon, [Traverse](Traverse "wikilink")
+Anna McKeon, [Traverse](Traverse)
 <Anna.Mckeon@Traverse.Ltd>
 
 EngagementHQ is a software platform designed for public engagement and

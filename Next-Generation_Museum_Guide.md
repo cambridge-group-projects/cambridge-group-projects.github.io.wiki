@@ -1,5 +1,5 @@
  
-Visitors to the [Fitzwilliam Museum](Fitzwilliam_Museum "wikilink") in
+Visitors to the [Fitzwilliam Museum](Fitzwilliam_Museum) in
 Cambridge can currently use a handheld eGuide, deployed on PDAs with
 location sensing infrastructure from local company Hypertag. Your task
 is to design a next-generation guide aimed at an audience of eight-year

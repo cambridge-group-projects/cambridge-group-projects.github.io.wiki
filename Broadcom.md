@@ -1,5 +1,5 @@
  
-Contact Steve Barlow (ex-[Argon Design](Argon_Design "wikilink"))
+Contact Steve Barlow (ex-[Argon Design](Argon_Design))
 <steve.barlow@broadcom.com>
 
 Proposed client for 2021: Graham Rushton <graham.rushton@broadcom.com>

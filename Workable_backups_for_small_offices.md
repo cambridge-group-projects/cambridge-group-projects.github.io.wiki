@@ -1,8 +1,8 @@
  
-Client: Richard Watts, [Kynesim](Kynesim "wikilink")
+Client: Richard Watts, [Kynesim](Kynesim)
 <rrw@semiramis.org.uk>
 
-Considering replacing this with [Auto-Archive](Auto-Archive "wikilink")
+Considering replacing this with [Auto-Archive](Auto-Archive)
 
 Your client’s office has half a dozen staff using networked PCs, who
 generate moderately large quantities of data - about 1Gb per month for

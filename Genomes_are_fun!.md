@@ -1,6 +1,6 @@
  
 Client: Keira Cheetham,
-[Illumina](Illumina "wikilink")<KCheetham@illumina.com>
+[Illumina](Illumina)<KCheetham@illumina.com>
 
 Contact: "Oldham, Scott" <soldham@illumina.com>
 

@@ -1,5 +1,5 @@
  
-Potential contacts at [Amazon](Amazon "wikilink") - kevcrews@amazon.com,
+Potential contacts at [Amazon](Amazon) - kevcrews@amazon.com,
 gojav@amazon.co.uk
 
 The Alexa Skills Kit allows developers to create new functionality for

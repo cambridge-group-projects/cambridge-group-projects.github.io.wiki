@@ -1,5 +1,5 @@
  
-Client: Richard Watts, [BigPay](BigPay "wikilink")
+Client: Richard Watts, [BigPay](BigPay)
 <richard@bigpayme.com> or James Hinshelwood
 
 Many companies have to work across currencies. BigPay operates in both

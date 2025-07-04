@@ -1,5 +1,5 @@
  
-Client: [Cambridge Consultants](Cambridge_Consultants "wikilink")
+Client: [Cambridge Consultants](Cambridge_Consultants)
 
 Contact: Rodrigo Queiro <rodrigo.queiro@cambridgeconsultants.com>
 

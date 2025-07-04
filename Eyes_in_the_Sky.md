@@ -1,5 +1,5 @@
  
-Client: Ben Catterall, [IMC](IMC "wikilink") <ben.catterall@imc.com>
+Client: Ben Catterall, [IMC](IMC) <ben.catterall@imc.com>
 
 Package delivery by drone might become a reality. Until it does, postal
 and delivery services are considering the immediate potential in

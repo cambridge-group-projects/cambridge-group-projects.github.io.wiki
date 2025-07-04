@@ -1,5 +1,5 @@
  
-Client: Nicolas Graube, [CSR](CSR "wikilink") <Nicolas.Graube@csr.com>
+Client: Nicolas Graube, [CSR](CSR) <Nicolas.Graube@csr.com>
 
 iBeacons/Bluetooth4 beacons are now being deployed in public, retail,
 and office spaces and offer the opportunity for micro-location

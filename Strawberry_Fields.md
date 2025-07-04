@@ -1,5 +1,5 @@
  
-Client: Marc Jones, [Antobot](Antobot "wikilink")
+Client: Marc Jones, [Antobot](Antobot)
 <marc.jones@antobot.ai>
 
 Strawberry pickers currently spend a significant amount of time (approx.

@@ -1,5 +1,5 @@
  
-Client: David Russell, [The Fusion Works](The_Fusion_Works "wikilink")
+Client: David Russell, [The Fusion Works](The_Fusion_Works)
 <david@thefusionworks.com>
 
 Are you ever curious just how fast delivery riders and hacked e-scooters

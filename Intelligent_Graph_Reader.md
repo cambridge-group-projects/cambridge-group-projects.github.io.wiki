@@ -1,5 +1,5 @@
  
-Main client: Nilu Satharasinghe, [Sparrho](Sparrho "wikilink")
+Main client: Nilu Satharasinghe, [Sparrho](Sparrho)
 <nilu@sparrho.com>
 
 Additional contact: Vivian Chan <vivian@sparrho.com>

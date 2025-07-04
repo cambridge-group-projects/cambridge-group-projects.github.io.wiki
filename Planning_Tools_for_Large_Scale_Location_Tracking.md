@@ -1,5 +1,5 @@
  
-Client: Pete Steggles, [Ubisense](Ubisense "wikilink")
+Client: Pete Steggles, [Ubisense](Ubisense)
 <Pete.Steggles@ubisense.net>
 
 Our sensor system (https://www.ubisensedimension4.com) can be used to

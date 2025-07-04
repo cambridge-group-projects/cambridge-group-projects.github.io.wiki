@@ -2,7 +2,7 @@
 Potential client: Darren Macey <Darren.Macey@Cambridgemaths.org>
 
 Possible project title: [Cascading Galton
-Boards](Cascading_Galton_Boards "wikilink")
+Boards](Cascading_Galton_Boards)
 
 Children struggle to learn basic ideas of probability distributions and
 sampling, despite the fact that we see these all around us in very

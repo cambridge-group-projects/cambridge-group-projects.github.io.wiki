@@ -3,11 +3,11 @@
 
 2020 projects:
 
-- [Ecosystem Game](Ecosystem_Game "wikilink")
+- [Ecosystem Game](Ecosystem_Game)
 - [Support Sustainable Wildlife
-  Trade](Support_Sustainable_Wildlife_Trade "wikilink")
+  Trade](Support_Sustainable_Wildlife_Trade)
 - [Travelling Businesswoman
-  Problem](Travelling_Businesswoman_Problem "wikilink")
+  Problem](Travelling_Businesswoman_Problem)
 
 Potential contacts for 2020:
 
@@ -53,7 +53,7 @@ exciting.
 
 ### Previous years:
 
-[Eco-Location](Eco-Location "wikilink")
+[Eco-Location](Eco-Location)
 
 Wildlife and critical ecosystems around the world are protected by over
 230,000 legally recognised zones called protected areas. These protected

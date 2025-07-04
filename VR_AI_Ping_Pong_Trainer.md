@@ -1,5 +1,5 @@
  
-Client: Matthew Johnson, [Frontier](Frontier "wikilink")
+Client: Matthew Johnson, [Frontier](Frontier)
 <mjohnson@frontier.co.uk>
 
 AI and VR are the most exciting areas in computer science today, and

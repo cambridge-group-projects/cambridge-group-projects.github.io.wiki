@@ -1,5 +1,5 @@
  
-Client: Biko Agozino, [JP Morgan](JP_Morgan "wikilink") -
+Client: Biko Agozino, [JP Morgan](JP_Morgan) -
 <biko.jj.agozino@jpmorgan.com>
 
 Many hospitals and trusts in the UK produce their own local guidance,

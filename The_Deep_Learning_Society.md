@@ -1,5 +1,5 @@
  
-Client: Yana Afanasyeva, [Morgan Stanley](Morgan_Stanley "wikilink")
+Client: Yana Afanasyeva, [Morgan Stanley](Morgan_Stanley)
 <Yana.Afanasyeva@morganstanley.com>
 
 Technology companies invest billions in self-driving cars and

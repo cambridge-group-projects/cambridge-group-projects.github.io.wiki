@@ -1,5 +1,5 @@
  
-Client: Matthew Johnson, [Frontier](Frontier "wikilink")
+Client: Matthew Johnson, [Frontier](Frontier)
 <mjohnson@frontier.co.uk>
 
 Why can't a DJ be more like an orchestra conductor, remixing

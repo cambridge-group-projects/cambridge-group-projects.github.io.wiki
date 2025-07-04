@@ -1,5 +1,5 @@
  
-Client: Cedric Barreteau, [IMC](IMC "wikilink")
+Client: Cedric Barreteau, [IMC](IMC)
 <cedric.barreteau@imc.com>
 
 A recent viral video of a guy singing the Fleetwood Mac song Dreams,

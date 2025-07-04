@@ -1,5 +1,5 @@
  
-Client: Gerard Hester, [Morgan Stanley](Morgan_Stanley "wikilink")
+Client: Gerard Hester, [Morgan Stanley](Morgan_Stanley)
 <Gerard.Hester@morganstanley.com>
 
 The campylobacter bacterium is commonly found in the UK food chain,
@@ -15,4 +15,4 @@ it travels from farm to fork, making decisions based on what they have
 learned.
 
 Originally suggested by [Andrew Grant, Vet
-School](Andrew_Grant,_Vet_School "wikilink"),
+School](Andrew_Grant,_Vet_School),

@@ -1,5 +1,5 @@
  
-Client: Morten Kallberg, [Illumina](Illumina "wikilink")
+Client: Morten Kallberg, [Illumina](Illumina)
 <mkallberg@illumina.com>
 
 Many people enjoy helping with research by completing simple but

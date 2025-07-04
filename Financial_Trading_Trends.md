@@ -1,5 +1,5 @@
  
-Client: Piers Thompson, Bank of America ([BAML](BAML "wikilink"))
+Client: Piers Thompson, Bank of America ([BAML](BAML))
 <piers.thompson@baml.com>
 
 Over-the-counter (OTC) trading of financial products is less regulated

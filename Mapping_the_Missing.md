@@ -1,6 +1,6 @@
  
 Client: Adam Basill, [Metropolitan
-Police](Metropolitan_Police "wikilink") Adam.G.Basill@met.police.uk
+Police](Metropolitan_Police) Adam.G.Basill@met.police.uk
 
 When people are reported missing to the Metropolitan Police, and
 specialist search advice is required to try and find them and return

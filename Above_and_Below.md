@@ -1,5 +1,5 @@
  
-Introduced by [Collusion](Collusion "wikilink")
+Introduced by [Collusion](Collusion)
 
 Contacts:
 

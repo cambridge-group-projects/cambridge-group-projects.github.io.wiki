@@ -1,5 +1,5 @@
  
-Client: Lucy Mair, [G-Research](G-Research "wikilink")
+Client: Lucy Mair, [G-Research](G-Research)
 <Lucy.Mair@gresearch.co.uk>
 
 As autonomous vehicles become more common, we are likely to see people

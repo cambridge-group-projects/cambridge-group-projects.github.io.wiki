@@ -1,5 +1,5 @@
  
-Client: Jan Kis, [IMC](IMC "wikilink") <Jan.Kis@imc.com>
+Client: Jan Kis, [IMC](IMC) <Jan.Kis@imc.com>
 
 The NeuralTalk Model Zoo provides pre-trained deep neural net models
 that can be used to generate text descriptions of unseen images. In

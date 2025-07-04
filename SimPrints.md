@@ -6,7 +6,7 @@ With: Jonathan Heeney <jlh66@cam.ac.uk>
 
 suggestion ...
 
-[Fever Finder](Fever_Finder "wikilink")
+[Fever Finder](Fever_Finder)
 
 Google Flu Trends was a famous (but unsuccessful) attempt to predict flu
 outbreaks on the basis of anxious people searching for symptoms. A more

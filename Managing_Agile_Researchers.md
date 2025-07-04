@@ -1,5 +1,5 @@
  
-Client: Ben Searle, [TechWolf](TechWolf "wikilink") <ben@techwolf.be>
+Client: Ben Searle, [TechWolf](TechWolf) <ben@techwolf.be>
 
 Software companies use agile project management to ensure that a backlog
 of feature requests is implemented in a timely way. Universities are not

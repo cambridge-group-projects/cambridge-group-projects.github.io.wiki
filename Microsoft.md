@@ -4,7 +4,7 @@ Contact Lee Stott <leestott@microsoft.com> and Geoff Hughes
 
 ## Proposals for 2018
 
-[Satavia](Satavia "wikilink") <https://www.satavia.com/> is a
+[Satavia](Satavia) <https://www.satavia.com/> is a
 Cambridge-based start-up that provides digital environmental
 intelligence to help make aviation smarter and safer. Satavia has
 developed a data intelligence platform to provide environmental factor
@@ -23,7 +23,7 @@ product road map includes environmental intelligence for moving vehicles
 such as ships, drones, and autonomous vehicles, and for fixed locations
 like ports and cities.
 
-The second project is with [Sport England](Sport_England "wikilink")
+The second project is with [Sport England](Sport_England)
 <https://www.sportengland.org/> and Matthew Smith in our Microsoft
 Consulting team. ( see attached) You will recall it was Matthew that
 proposed the Cambridge Air Quality Radar project that Henry Faull, Jirka
@@ -35,9 +35,9 @@ Mercer did such a super job with last year:
 
 Project 1, Client Matthew Smith <Matthew.Smith@microsoft.com>
 
-[Air Quality Radar](Air_Quality_Radar "wikilink")
+[Air Quality Radar](Air_Quality_Radar)
 
-Project 2, with [Altitude Angel](Altitude_Angel "wikilink")
+Project 2, with [Altitude Angel](Altitude_Angel)
 
 To enable drones to fly over long distances without human oversight they
 must be able to plan routes that meet certain operating and safety

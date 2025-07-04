@@ -1,5 +1,5 @@
  
-Client: Dan Bolser [Geromics](Geromics "wikilink")
+Client: Dan Bolser [Geromics](Geromics)
 <dan@geromics.co.uk>
 
 Open genomics provides an opportunity for members of the public to

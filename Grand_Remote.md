@@ -1,5 +1,5 @@
  
-Client: Rob Sinclair, [NHS Digital](NHS_Digital "wikilink")
+Client: Rob Sinclair, [NHS Digital](NHS_Digital)
 <rob.sinclair@nhs.net>
 
 Grandparents and children both enjoy a quick chat, but often live too

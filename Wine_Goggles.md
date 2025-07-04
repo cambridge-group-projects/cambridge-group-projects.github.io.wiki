@@ -1,5 +1,5 @@
  
-# Replaced by [Locally Augmented Retail](Locally_Augmented_Retail "wikilink")
+# Replaced by [Locally Augmented Retail](Locally_Augmented_Retail)
 
 Client: Paul Bowes, Bacchanalia <Team@winegod.co.uk>
 

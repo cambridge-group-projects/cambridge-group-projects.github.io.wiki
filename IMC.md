@@ -4,7 +4,7 @@ Careers Europe <CareersEurope@imc.com>
 
 ## 2023 projects
 
-- [ModularSynth.io](ModularSynth.io "wikilink")
+- [ModularSynth.io](ModularSynth.io)
 
 ## 2022 projects
 
@@ -16,11 +16,11 @@ Admin contact for 2022 will be Sanne Cuperus <Sanne.Cuperus@imc.com>
 
 Confirmed:
 
-- [Aerial Video Selfies](Aerial_Video_Selfies "wikilink")
+- [Aerial Video Selfies](Aerial_Video_Selfies)
 
 <!-- -->
 
-- [Remote Reading](Remote_Reading "wikilink")
+- [Remote Reading](Remote_Reading)
 
 Original suggestions from Ben Catterall <ben.catterall@imc.com>:
 
@@ -68,8 +68,8 @@ language learning. You will be provided with a tablet.
 
 Confirmed:
 
-- [Green Eyes](Green_Eyes "wikilink")
-- [Trading Assistant](Trading_Assistant "wikilink")
+- [Green Eyes](Green_Eyes)
+- [Trading Assistant](Trading_Assistant)
 
 Three possibles in discussion:
 
@@ -109,11 +109,11 @@ users to interact with the rubbish collected by System 001.
 
 Two projects confirmed:
 
-- [Eyes on the Road](Eyes_on_the_Road "wikilink")
+- [Eyes on the Road](Eyes_on_the_Road)
 
 <!-- -->
 
-- [Eyes in the Sky](Eyes_in_the_Sky "wikilink")
+- [Eyes in the Sky](Eyes_in_the_Sky)
 
 #### (previous discussion)
 
@@ -139,9 +139,9 @@ during the public demonstrations sessions) would be awesome!
 
 ## 2018 projects
 
-[Wearable house control](Wearable_house_control "wikilink")
+[Wearable house control](Wearable_house_control)
 
-[Autonomous highway system](Autonomous_highway_system "wikilink")
+[Autonomous highway system](Autonomous_highway_system)
 
 ### Earlier discussion for 2018
 
@@ -330,11 +330,11 @@ experience is that these undergraduate teams need a little more guidance
 
 Confirmed:
 
-[Hololens Escape Room](Hololens_Escape_Room "wikilink")
+[Hololens Escape Room](Hololens_Escape_Room)
 
 More ideas:
 
-[Neural Guide](Neural_Guide "wikilink")
+[Neural Guide](Neural_Guide)
 
 #### 24000 words per second
 
@@ -520,12 +520,12 @@ think of a Pokemon Go variant that included this aspect?
 
 ## 2016 projects
 
-- [Fly-past Finance](Fly-past_Finance "wikilink")
+- [Fly-past Finance](Fly-past_Finance)
 
 <!-- -->
 
 - [Digital Currency for Public
-  Good](Digital_Currency_for_Public_Good "wikilink")
+  Good](Digital_Currency_for_Public_Good)
 
 ### earlier ideas
 
@@ -559,13 +559,13 @@ T-Note, GBL, etc.
 
 ## 2015 project:
 
-- [Building the Matrix](Building_the_Matrix "wikilink")
+- [Building the Matrix](Building_the_Matrix)
 
-## 2014 (as [IMC (Netherlands)](IMC_(Netherlands) "wikilink"))
+## 2014 (as [IMC (Netherlands)](IMC_(Netherlands)))
 
 - [Virtual Reality Trading
-  Desk](Virtual_Reality_Trading_Desk "wikilink")
+  Desk](Virtual_Reality_Trading_Desk)
 
 <!-- -->
 
-- [Algo-Trading Game](Algo-Trading_Game "wikilink")
+- [Algo-Trading Game](Algo-Trading_Game)

@@ -4,4 +4,4 @@ Contacts: Leigh Simpson <leigh.simpson@fusepump.com>, Lauren Dawe
 
 ### 2015 project
 
-[Retail Category Mapper](Retail_Category_Mapper "wikilink")
+[Retail Category Mapper](Retail_Category_Mapper)

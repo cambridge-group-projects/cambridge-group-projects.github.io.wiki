@@ -1,5 +1,5 @@
  
-Contact: Francesco Ciriello, [MathWorks](MathWorks "wikilink")
+Contact: Francesco Ciriello, [MathWorks](MathWorks)
 <fciriell@mathworks.com>
 
 Challenges in game theory the likes of Deep Blue and AlphaGo have

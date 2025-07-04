@@ -1,3 +1,3 @@
  
-redirect to [JP Morgan](JP_Morgan "wikilink") (they keep changing their
+redirect to [JP Morgan](JP_Morgan) (they keep changing their
 name - this year, actually seem to be "J.P.Morgan"

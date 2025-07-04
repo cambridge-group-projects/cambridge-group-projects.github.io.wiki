@@ -3,7 +3,7 @@ Original contact Vladimir Vilde <vlmv2@cam.ac.uk>
 
 Client: vladimir.vilde@dxan.co.uk
 
-Suggestion: [Zoom into Books](Zoom_into_Books "wikilink")
+Suggestion: [Zoom into Books](Zoom_into_Books)
 
 Art and travel books often have beautiful images, but it’s frustrating
 that you can’t pinch to zoom as you would with a phone, to see

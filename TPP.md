@@ -3,7 +3,7 @@
 
 Contact: ankit.sharma@tpp-uk.com
 
-Final brief: [Bone Doctor](Bone_Doctor "wikilink")
+Final brief: [Bone Doctor](Bone_Doctor)
 
 #### discussion
 
@@ -45,7 +45,7 @@ network (likely achieving poorer performance than the Stanford
 benchmark), as the basis for a demonstrator in this area.
 
 Here’s an example of a previous project from a couple of years ago that
-used a pre-trained network [Neural Guide](Neural_Guide "wikilink")
+used a pre-trained network [Neural Guide](Neural_Guide)
 
 ### Previous discussion
 

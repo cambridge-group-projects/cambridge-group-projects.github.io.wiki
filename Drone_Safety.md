@@ -1,5 +1,5 @@
  
-Client: Lawrence Gripper, [Altitude Angel](Altitude_Angel "wikilink")
+Client: Lawrence Gripper, [Altitude Angel](Altitude_Angel)
 <lawrence@altitudeangel.com>
 
 When drones fly beyond direct human control, they must plan routes that

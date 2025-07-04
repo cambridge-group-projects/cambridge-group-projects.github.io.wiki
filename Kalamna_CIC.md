@@ -1,5 +1,5 @@
  
-Recommended by [Emma Salgard Cunha](Emma_Salgard_Cunha "wikilink") in
+Recommended by [Emma Salgard Cunha](Emma_Salgard_Cunha) in
 November 2021:
 
 I am working with a social enterprise spinout called Kalamna CIC, who

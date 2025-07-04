@@ -1,9 +1,9 @@
  
-(Introduced by Lee Stott at [Microsoft](Microsoft "wikilink"))
+(Introduced by Lee Stott at [Microsoft](Microsoft))
 
 Client: Chris Forster <chris@altitudeangel.com>
 
-[Drone Safety](Drone_Safety "wikilink")
+[Drone Safety](Drone_Safety)
 
 When drones fly beyond direct human control, they must plan routes that
 meet operating and safety criteria. For example, a delivery drone needs

@@ -1,5 +1,5 @@
  
-Client: Jack Haughton [Argon Design](Argon_Design "wikilink")
+Client: Jack Haughton [Argon Design](Argon_Design)
 <jack.haughton@argondesign.com>
 
 It's often difficult to follow furniture assembly instructions, but

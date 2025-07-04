@@ -9,4 +9,4 @@ users to edit that content with added text, voice-over or drawn
 annotations, and publish it via a forum in the style of
 www.instructables.com
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

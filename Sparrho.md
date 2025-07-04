@@ -2,7 +2,7 @@
 Client contact: Vivian Chan <v.chan@cantab.net>
 
 Project idea: [Intelligent Graph
-Reader](Intelligent_Graph_Reader "wikilink")
+Reader](Intelligent_Graph_Reader)
 
 Epistora is an aggregator for scientific information. It makes
 discovering the latest developments much more efficient and effortless

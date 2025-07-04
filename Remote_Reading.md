@@ -1,5 +1,5 @@
  
-Client: Lex van der Stoep, [IMC](IMC "wikilink")
+Client: Lex van der Stoep, [IMC](IMC)
 <lex.vanderstoep@imc.com>
 
 In recent times, many small children are more likely to have multiple

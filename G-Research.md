@@ -15,7 +15,7 @@ other problem domains.
 
 We had a very similar project with the same title for which your
 colleague Dominic Nancekievill acted as client in 2015 [AI racing
-market](AI_racing_market "wikilink"). I think this is a good topic, and
+market](AI_racing_market). I think this is a good topic, and
 happy to repeat it. The proposal that came to me has a few differences
 from the one we agreed with Dominic. Are these things that you were
 specifically wanting to change, or just trying to be more concise? A bit
@@ -41,7 +41,7 @@ Contact was Dominic.Nancekievill@gresearch.co.uk
 
 ### 2016
 
-[Put your phone to work](Put_your_phone_to_work "wikilink")
+[Put your phone to work](Put_your_phone_to_work)
 
 Original suggestion:
 
@@ -63,7 +63,7 @@ speed and therefore get paid more - can you stop them?
 
 ### 2015 project
 
-[AI racing market](AI_racing_market "wikilink")
+[AI racing market](AI_racing_market)
 
 Project suggestion:
 
@@ -103,4 +103,4 @@ AI racing market
 Projects from previous years:
 
 - [Resilient and Rapid
-  Raspberries](Resilient_and_Rapid_Raspberries "wikilink")
+  Raspberries](Resilient_and_Rapid_Raspberries)

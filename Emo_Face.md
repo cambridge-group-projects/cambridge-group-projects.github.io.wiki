@@ -1,5 +1,5 @@
  
-Has been offered to [Collusion](Collusion "wikilink")
+Has been offered to [Collusion](Collusion)
 
 Some people find it easier to express emotion with emojis than with
 facial expressions. Your task is to prototype a personal projector that

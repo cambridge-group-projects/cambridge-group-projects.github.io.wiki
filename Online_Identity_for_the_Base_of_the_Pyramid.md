@@ -1,5 +1,5 @@
  
-Client: Pawel Moll, [ARM](ARM "wikilink") <Pawel.Moll@arm.com>
+Client: Pawel Moll, [ARM](ARM) <Pawel.Moll@arm.com>
 
 Initiatives such as Girl Effect and StoryBank provide new content
 channels for the poorest people in developing countries to gain a

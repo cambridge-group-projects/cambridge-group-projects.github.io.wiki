@@ -1,5 +1,5 @@
  
-Client: Matthew Johnson, [Frontier](Frontier "wikilink")
+Client: Matthew Johnson, [Frontier](Frontier)
 <mjohnson@frontier.co.uk>
 
 Children today struggle with mental health challenges, and it seems from

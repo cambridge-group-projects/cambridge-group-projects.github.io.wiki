@@ -1,6 +1,6 @@
  
 Client: Michael Gifford, [Obex
-Technologies](Obex_Technologies "wikilink")
+Technologies](Obex_Technologies)
 <m.j.gifford@mountainhare.com>
 
 Brain surgery is difficult, but some procedures are quite routine. The

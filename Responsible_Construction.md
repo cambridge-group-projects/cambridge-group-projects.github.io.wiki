@@ -1,5 +1,5 @@
  
-Client: Akvile Valentukonyte at [Qualis Flow](Qualis_Flow "wikilink") -
+Client: Akvile Valentukonyte at [Qualis Flow](Qualis_Flow) -
 <Akvile.Valentukonyte@qualisflow.com>
 
 Collecting accurate data about materials entering and leaving a

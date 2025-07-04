@@ -1,5 +1,5 @@
  
-Client: Ian Hales, [Boeing](Boeing "wikilink")
+Client: Ian Hales, [Boeing](Boeing)
 <ian.j.hales@boeing.com>
 
 Many small communities are endangered by drivers ignoring speed limits

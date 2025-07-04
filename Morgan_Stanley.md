@@ -12,13 +12,13 @@ health and sustainability
 
 Previous Clients: Oli Bage and Theo Mauger (both have now left)
 
-In 2019: [Probable Causes](Probable_Causes "wikilink")
+In 2019: [Probable Causes](Probable_Causes)
 
 In 2017: [The Deep Learning
-Society](The_Deep_Learning_Society "wikilink")
+Society](The_Deep_Learning_Society)
 
 In 2016: [Safer Chicken from Farm to
-Fork](Safer_Chicken_from_Farm_to_Fork "wikilink")
+Fork](Safer_Chicken_from_Farm_to_Fork)
 
 In 2015: [Live coding for blind
-children](Live_coding_for_blind_children "wikilink")
+children](Live_coding_for_blind_children)

@@ -16,7 +16,7 @@ end and get back to you.
 
 ### Ideas for 2018
 
-[From PDF to Practice](From_PDF_to_Practice "wikilink")
+[From PDF to Practice](From_PDF_to_Practice)
 
 Background:
 
@@ -68,7 +68,7 @@ Kind regards, Biko
 
 ### 2017 suggestion
 
-[Micro-Volunteering](Micro-Volunteering "wikilink")
+[Micro-Volunteering](Micro-Volunteering)
 
 "Many charities rely on volunteer networks, but small local charities
 sometimes don't have the staff to maintain those networks. On the flip
@@ -85,7 +85,7 @@ interesting here.
 
 ### 2016 project
 
-[Drive by Age](Drive_by_Age "wikilink")
+[Drive by Age](Drive_by_Age)
 
 ### earlier version
 
@@ -147,4 +147,4 @@ creative thinking about data representation.
 
 ### 2015 project
 
-[Careers from Here](Careers_from_Here "wikilink")
+[Careers from Here](Careers_from_Here)

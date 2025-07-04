@@ -1,5 +1,5 @@
  
-Client: Tetiana Bersheda, [Lexsnap](Lexsnap "wikilink")
+Client: Tetiana Bersheda, [Lexsnap](Lexsnap)
 <tetiana@lexsnap.com>
 
 Many people don't know where to start when they have legal problems, but

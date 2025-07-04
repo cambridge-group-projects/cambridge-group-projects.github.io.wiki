@@ -1,7 +1,7 @@
  
 Contact: Beatrix Schlarb-Ridley <beatrix@bas.ac.uk>
 
-2019 project: [Groundwater App](Groundwater_App "wikilink")
+2019 project: [Groundwater App](Groundwater_App)
 
 potential project with BAS using ground-penetrating radar for
 identification of aquifers.
@@ -21,7 +21,7 @@ Technical contact:
 
 - Matt Polaine <maine@bas.ac.uk>
 
-Design brief: [Antarctic Chasm One](Antarctic_Chasm_One "wikilink")
+Design brief: [Antarctic Chasm One](Antarctic_Chasm_One)
 
 Extended version - needs to be edited down!
 

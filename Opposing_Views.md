@@ -1,5 +1,5 @@
  
-Client: Edward Ashton [Frontier](Frontier "wikilink") -
+Client: Edward Ashton [Frontier](Frontier) -
 <eashton@frontier.co.uk>
 
 Many people increasingly exist in an ideological bubble, getting all

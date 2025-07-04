@@ -1,7 +1,7 @@
  
 Chris Sandbrook <cgsandbrook@gmail.com> aims to make an introduction
 to someone from [British Trust for
-Ornithology](British_Trust_for_Ornithology "wikilink")
+Ornithology](British_Trust_for_Ornithology)
 
 They want a bit more time to think, so may return to this in 2019
 

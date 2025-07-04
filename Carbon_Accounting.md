@@ -1,5 +1,5 @@
  
-Client: [Matthew Postgate](Matthew_Postgate "wikilink"), Informeta Ltd
+Client: [Matthew Postgate](Matthew_Postgate), Informeta Ltd
 <matthew.postgate@infometa.com>
 
 Today’s personal bank accounts and banking apps all work by counting

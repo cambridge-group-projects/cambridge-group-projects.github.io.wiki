@@ -1,5 +1,5 @@
  
-Client: Milos Puzovic, [MathWorks](MathWorks "wikilink")
+Client: Milos Puzovic, [MathWorks](MathWorks)
 <Milos.Puzovic@mathworks.co.uk>
 
 The Raspberry Pi has become incredibly popular, and it's great for hobby
@@ -21,4 +21,4 @@ even an intelligent avatar such as the Zoe talking head. Contact the
 client for access to the Simulink target development tools, and advice
 on the GPU porting process.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

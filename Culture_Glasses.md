@@ -1,6 +1,6 @@
  
 Client: Lance Robson, [Metaswitch
-Networks](Metaswitch_Networks "wikilink")
+Networks](Metaswitch_Networks)
 <Lancelot.Robson@metaswitch.com>
 
 Google Glass is an amazing product, but can make the wearer seem a

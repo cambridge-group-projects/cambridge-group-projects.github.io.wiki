@@ -127,7 +127,7 @@ capabilities to enable the teacher to assess student progress.
 
 ### 2015 project
 
-[Flash Mob Learning](Flash_Mob_Learning "wikilink")
+[Flash Mob Learning](Flash_Mob_Learning)
 
 Idea 2:
 

@@ -1,6 +1,6 @@
  
 Client: Tim Wilkinson, [UNEP World Conservation Monitoring
-Centre](UNEP_World_Conservation_Monitoring_Centre "wikilink")
+Centre](UNEP_World_Conservation_Monitoring_Centre)
 <tim.wilkinson@unep-wcmc.org>
 
 Minecraft is practically a training simulator for environmental

@@ -18,4 +18,4 @@ their work.
 
 Alternative proposal:
 
-[Managing Agile Researchers](Managing_Agile_Researchers "wikilink")
+[Managing Agile Researchers](Managing_Agile_Researchers)

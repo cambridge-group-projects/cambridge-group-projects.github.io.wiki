@@ -1,5 +1,5 @@
  
-Client: Ankit Sharma, [TPP](TPP "wikilink") <ankit.sharma@tpp-uk.com>
+Client: Ankit Sharma, [TPP](TPP) <ankit.sharma@tpp-uk.com>
 
 Large databases of labelled X-ray images such as the MURA dataset of
 broken bones can be used to train AI systems that provide medical

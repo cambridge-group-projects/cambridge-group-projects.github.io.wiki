@@ -23,4 +23,4 @@ patient data is carefully protected.
 
 Suggestion from 2016 that did not proceed:
 
-[Pocket Brain Surgeon](Pocket_Brain_Surgeon "wikilink")
+[Pocket Brain Surgeon](Pocket_Brain_Surgeon)

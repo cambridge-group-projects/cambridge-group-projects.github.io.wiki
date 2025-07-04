@@ -8,18 +8,18 @@ form described here, or at all.
 
 ## Intellectual property
 
-Notes on [Intellectual property](Intellectual_property "wikilink")
+Notes on [Intellectual property](Intellectual_property)
 
 ## Client briefing
 
-Information on [Logistics for Clients](Logistics_for_Clients "wikilink")
+Information on [Logistics for Clients](Logistics_for_Clients)
 
 Information for students, and course history:
 <http://www.cl.cam.ac.uk/teaching/group-projects>
 
-Information for [Directors of Studies](Directors_of_Studies "wikilink")
+Information for [Directors of Studies](Directors_of_Studies)
 
-Information for the [Coordinators](Coordinators "wikilink")
+Information for the [Coordinators](Coordinators)
 
 ## Management timetable for 2025
 
@@ -36,15 +36,15 @@ briefs, to allow for necessary cancellations.
 
 ### Proposed design briefs for 2026
 
-1.  [Drawing Machines](Drawing_Machines "wikilink")
+1.  [Drawing Machines](Drawing_Machines)
 
 ### Candidates under discussion
 
-- [Who Pays for Roads](Who_Pays_for_Roads "wikilink")?
+- [Who Pays for Roads](Who_Pays_for_Roads)?
 - [Software Inconsistency
-  Resolver](Software_Inconsistency_Resolver "wikilink")
-- [ARM](ARM "wikilink")
-- [Frontier](Frontier "wikilink")
+  Resolver](Software_Inconsistency_Resolver)
+- [ARM](ARM)
+- [Frontier](Frontier)
 - Jack Ashby, Zoology museum
 - Chris Pointon, Green Economy Infrastructure
 - Simon Pulman-Jones, Evinova / Astra Zeneca
@@ -53,184 +53,184 @@ briefs, to allow for necessary cancellations.
 ### Projects under discussion
 
 1.  [Sustainable Electronic
-    Recycling](Sustainable_Electronic_Recycling "wikilink")
-2.  [Semantic Refactoring](Semantic_Refactoring "wikilink")
+    Recycling](Sustainable_Electronic_Recycling)
+2.  [Semantic Refactoring](Semantic_Refactoring)
 
 ### Design briefs suggested to several potential clients
 
-1.  [The Carbon Eye](The_Carbon_Eye "wikilink")
-2.  [ResponsibleAncestry.com](ResponsibleAncestry.com "wikilink")
-3.  [Guitar tab2hand](Guitar_tab2hand "wikilink")
-4.  [Who Pays for Roads](Who_Pays_for_Roads "wikilink")?
+1.  [The Carbon Eye](The_Carbon_Eye)
+2.  [ResponsibleAncestry.com](ResponsibleAncestry.com)
+3.  [Guitar tab2hand](Guitar_tab2hand)
+4.  [Who Pays for Roads](Who_Pays_for_Roads)?
 
 ### Design briefs considered in 2024 that might be developed
 
-1.  [Dignified Distributed Work](Dignified_Distributed_Work "wikilink")
-2.  [The Big Chill](The_Big_Chill "wikilink")
-3.  [Future Health and Fitness](Future_Health_and_Fitness "wikilink")
-4.  [AfroInsight](AfroInsight "wikilink")
+1.  [Dignified Distributed Work](Dignified_Distributed_Work)
+2.  [The Big Chill](The_Big_Chill)
+3.  [Future Health and Fitness](Future_Health_and_Fitness)
+4.  [AfroInsight](AfroInsight)
 5.  [Leadership Transition
-    Simulator](Leadership_Transition_Simulator "wikilink")
-6.  [Environmental Value Added](Environmental_Value_Added "wikilink")
-7.  [Just Maps](Just_Maps "wikilink")
-8.  [Non-WEIRD Data Science](Non-WEIRD_Data_Science "wikilink")
-9.  [Living Salad Bar](Living_Salad_Bar "wikilink")
+    Simulator](Leadership_Transition_Simulator)
+6.  [Environmental Value Added](Environmental_Value_Added)
+7.  [Just Maps](Just_Maps)
+8.  [Non-WEIRD Data Science](Non-WEIRD_Data_Science)
+9.  [Living Salad Bar](Living_Salad_Bar)
 
 ### Potential clients for 2025
 
-Final [2025 list](2025_list "wikilink")
+Final [2025 list](2025_list)
 
 - [Alder Hey Children's
-  Hospital](Alder_Hey_Children's_Hospital "wikilink")
-- [Embecosm](Embecosm "wikilink")
-- [SEAT](SEAT "wikilink")
-- [Anthony Harris](Anthony_Harris "wikilink")
-- [Rivos Systems](Rivos_Systems "wikilink")
-- [AMD](AMD "wikilink")
-- [Raspberry Pi Foundation](Raspberry_Pi_Foundation "wikilink")
+  Hospital](Alder_Hey_Children's_Hospital)
+- [Embecosm](Embecosm)
+- [SEAT](SEAT)
+- [Anthony Harris](Anthony_Harris)
+- [Rivos Systems](Rivos_Systems)
+- [AMD](AMD)
+- [Raspberry Pi Foundation](Raspberry_Pi_Foundation)
 - Katy Jordan, EdTech Hub
 - Adham Ashton-Butt, [British Trust for
-  Ornithology](British_Trust_for_Ornithology "wikilink")
+  Ornithology](British_Trust_for_Ornithology)
 - Adam Devenish, RSPB
 - Maximilian Ge
-- [Matthew Postgate](Matthew_Postgate "wikilink")
+- [Matthew Postgate](Matthew_Postgate)
 
 ### Incubator and network contacts
 
-- [Centre for Global Equality](Centre_for_Global_Equality "wikilink")
-- [Barn4](Barn4 "wikilink")
-- [Ideaspace](Ideaspace "wikilink")
-- [Emma Salgard Cunha](Emma_Salgard_Cunha "wikilink") - humanities at
+- [Centre for Global Equality](Centre_for_Global_Equality)
+- [Barn4](Barn4)
+- [Ideaspace](Ideaspace)
+- [Emma Salgard Cunha](Emma_Salgard_Cunha) - humanities at
   Cambridge Enterprise
-- [Nicola Buckley](Nicola_Buckley "wikilink") - policy fellows at CSaP
+- [Nicola Buckley](Nicola_Buckley) - policy fellows at CSaP
 
 ### Other client discussions (last updated 2023)
 
-- [SMARTRI Indonesia](SMARTRI_Indonesia "wikilink")
-- [Mark Gotham](Mark_Gotham "wikilink")
-- [Daniel Hall](Daniel_Hall "wikilink")
-- [London Stock Exchange Group](London_Stock_Exchange_Group "wikilink")
+- [SMARTRI Indonesia](SMARTRI_Indonesia)
+- [Mark Gotham](Mark_Gotham)
+- [Daniel Hall](Daniel_Hall)
+- [London Stock Exchange Group](London_Stock_Exchange_Group)
 - Neil Walker
-- [Milk and More](Milk_and_More "wikilink")
-- [Jane Street](Jane_Street "wikilink")
-- [Fair Finance](Fair_Finance "wikilink")
-- [The Fusion Works](The_Fusion_Works "wikilink")
-- [Frontier](Frontier "wikilink")
-- [Amazon](Amazon "wikilink")
-- [Dovetailed](Dovetailed "wikilink")
-- [JP Morgan](JP_Morgan "wikilink")
-- [Centre for Policy Futures](Centre_for_Policy_Futures "wikilink")
-- [Gardin](Gardin "wikilink")
-- [ICCCAD](ICCCAD "wikilink")
-- [Antobot](Antobot "wikilink")
-- [Morgan Stanley](Morgan_Stanley "wikilink")
-- [Curriculum for Life](Curriculum_for_Life "wikilink")
-- [RSPB](RSPB "wikilink")
-- [BigPay](BigPay "wikilink")
+- [Milk and More](Milk_and_More)
+- [Jane Street](Jane_Street)
+- [Fair Finance](Fair_Finance)
+- [The Fusion Works](The_Fusion_Works)
+- [Frontier](Frontier)
+- [Amazon](Amazon)
+- [Dovetailed](Dovetailed)
+- [JP Morgan](JP_Morgan)
+- [Centre for Policy Futures](Centre_for_Policy_Futures)
+- [Gardin](Gardin)
+- [ICCCAD](ICCCAD)
+- [Antobot](Antobot)
+- [Morgan Stanley](Morgan_Stanley)
+- [Curriculum for Life](Curriculum_for_Life)
+- [RSPB](RSPB)
+- [BigPay](BigPay)
 - [British Trust for
-  Ornithology](British_Trust_for_Ornithology "wikilink")
+  Ornithology](British_Trust_for_Ornithology)
 - [University Information
-  Services](University_Information_Services "wikilink")
+  Services](University_Information_Services)
 
 ### Development notes carried forward from 2021
 
-- [Frontier](Frontier "wikilink") - second project
-- [NIAB](NIAB "wikilink") - second project
-- [Informetis](Informetis "wikilink") - topic discussed
+- [Frontier](Frontier) - second project
+- [NIAB](NIAB) - second project
+- [Informetis](Informetis) - topic discussed
 - [Giving Voice to Digital
-  Democracies](Giving_Voice_to_Digital_Democracies "wikilink") - topic
+  Democracies](Giving_Voice_to_Digital_Democracies) - topic
   suggested, no response
-- [ARM](ARM "wikilink") - contact identified, but no topic
+- [ARM](ARM) - contact identified, but no topic
 
 ### Other clients from 2021
 
-- [MathWorks](MathWorks "wikilink")
+- [MathWorks](MathWorks)
 
 <!-- -->
 
-- [Boeing](Boeing "wikilink")
-- [TechWolf](TechWolf "wikilink")
-- [DX Analytics](DX_Analytics "wikilink")
-- [Umbrella Analytics](Umbrella_Analytics "wikilink")
-- [Lyzeum Ltd](Lyzeum_Ltd "wikilink")
-- [Broadcom](Broadcom "wikilink") - all contact emails now bounce
+- [Boeing](Boeing)
+- [TechWolf](TechWolf)
+- [DX Analytics](DX_Analytics)
+- [Umbrella Analytics](Umbrella_Analytics)
+- [Lyzeum Ltd](Lyzeum_Ltd)
+- [Broadcom](Broadcom) - all contact emails now bounce
 
-## [Previous ideas that have not been used](Previous_ideas_that_have_not_been_used "wikilink")
+## [Previous ideas that have not been used](Previous_ideas_that_have_not_been_used)
 
-- [Calendar Dialogue](Calendar_Dialogue "wikilink") -
-  [Amazon](Amazon "wikilink")
-- [Auto-Emoji](Auto-Emoji "wikilink")
-- [Archaeological databases](Archaeological_databases "wikilink")
-- [The Headless Bicycle](The_Headless_Bicycle "wikilink")
-- [Emo Face](Emo_Face "wikilink")
-- Character Locomotion Middleware - [Frontier](Frontier "wikilink")
-- Automatic accessibility assessor - [Frontier](Frontier "wikilink")
-- City generation - [Frontier](Frontier "wikilink")
+- [Calendar Dialogue](Calendar_Dialogue) -
+  [Amazon](Amazon)
+- [Auto-Emoji](Auto-Emoji)
+- [Archaeological databases](Archaeological_databases)
+- [The Headless Bicycle](The_Headless_Bicycle)
+- [Emo Face](Emo_Face)
+- Character Locomotion Middleware - [Frontier](Frontier)
+- Automatic accessibility assessor - [Frontier](Frontier)
+- City generation - [Frontier](Frontier)
 
 ## Potential clients that did not proceed, but could be considered in future
 
-- 2022: [Autodesk](Autodesk "wikilink")
-- 2021: [FetoLife](FetoLife "wikilink"), [Oodle](Oodle "wikilink"), [NHS
-  Digital](NHS_Digital "wikilink"), [Jump
-  Trading](Jump_Trading "wikilink"), [Microsoft Africa Research
-  Institute](Microsoft_Africa_Research_Institute "wikilink")
-- 2020: [Argon Design](Argon_Design "wikilink"),
-  [Gearset](Gearset "wikilink"), [Thales](Thales "wikilink"), [Sainsbury
-  Laboratory](Sainsbury_Laboratory "wikilink")
-- 2019: [Smart Cambridge](Smart_Cambridge "wikilink"),
-  [Mindi](Mindi "wikilink"), [Fauna and Flora
-  International](Fauna_and_Flora_International "wikilink"),
-  [Fusepump](Fusepump "wikilink"), [Investre](Investre "wikilink"),
-- 2018: [Sparx](Sparx "wikilink"), [Cambridge
-  Consultants](Cambridge_Consultants "wikilink"),
-  [Capita](Capita "wikilink"), [Nominet
-  Trust](Nominet_Trust "wikilink"), [University Information
-  Services](University_Information_Services "wikilink"), [Sport
-  England](Sport_England "wikilink")
-- 2017: [BT](BT "wikilink"), [Palantir](Palantir "wikilink"), [Elm
-  Partners](Elm_Partners "wikilink"), [Lucid /
-  Cycorp](Lucid_/_Cycorp "wikilink"), [Microsoft
-  Research](Microsoft_Research "wikilink")
-- 2016: [Care Quality Commission](Care_Quality_Commission "wikilink"),
-  [King Digital Entertainment](King_Digital_Entertainment "wikilink"),
-  [The Fusion Works](The_Fusion_Works "wikilink")
-- 2015: [Thales](Thales "wikilink"), [Steve
-  Wade](Steve_Wade "wikilink"), [Cambridge Humanitarian
-  Centre](Cambridge_Humanitarian_Centre "wikilink")
-- 2014: [Broadcom](Broadcom "wikilink"), [last.fm](last.fm "wikilink"),
-  [Rangespan](Rangespan "wikilink"), [John
-  McMillan](John_McMillan "wikilink"), [Atheon](Atheon "wikilink"),
-  [OpenMarket](OpenMarket "wikilink"), [Google](Google "wikilink"),
-  [Repindex](Repindex "wikilink")
-- 2013: [Neul.com](Neul.com "wikilink"), [Steve Smith, CU Management
+- 2022: [Autodesk](Autodesk)
+- 2021: [FetoLife](FetoLife), [Oodle](Oodle "wikilink"), [NHS
+  Digital](NHS_Digital), [Jump
+  Trading](Jump_Trading), [Microsoft Africa Research
+  Institute](Microsoft_Africa_Research_Institute)
+- 2020: [Argon Design](Argon_Design),
+  [Gearset](Gearset), [Thales](Thales "wikilink"), [Sainsbury
+  Laboratory](Sainsbury_Laboratory)
+- 2019: [Smart Cambridge](Smart_Cambridge),
+  [Mindi](Mindi), [Fauna and Flora
+  International](Fauna_and_Flora_International),
+  [Fusepump](Fusepump), [Investre](Investre "wikilink"),
+- 2018: [Sparx](Sparx), [Cambridge
+  Consultants](Cambridge_Consultants),
+  [Capita](Capita), [Nominet
+  Trust](Nominet_Trust), [University Information
+  Services](University_Information_Services), [Sport
+  England](Sport_England)
+- 2017: [BT](BT), [Palantir](Palantir "wikilink"), [Elm
+  Partners](Elm_Partners), [Lucid /
+  Cycorp](Lucid_/_Cycorp), [Microsoft
+  Research](Microsoft_Research)
+- 2016: [Care Quality Commission](Care_Quality_Commission),
+  [King Digital Entertainment](King_Digital_Entertainment),
+  [The Fusion Works](The_Fusion_Works)
+- 2015: [Thales](Thales), [Steve
+  Wade](Steve_Wade), [Cambridge Humanitarian
+  Centre](Cambridge_Humanitarian_Centre)
+- 2014: [Broadcom](Broadcom), [last.fm](last.fm "wikilink"),
+  [Rangespan](Rangespan), [John
+  McMillan](John_McMillan), [Atheon](Atheon "wikilink"),
+  [OpenMarket](OpenMarket), [Google](Google "wikilink"),
+  [Repindex](Repindex)
+- 2013: [Neul.com](Neul.com), [Steve Smith, CU Management
   Information Systems
-  Division](Steve_Smith,_CU_Management_Information_Systems_Division "wikilink"),
-  [Palantir Technologies](Palantir_Technologies "wikilink"), [Privacy
-  International](Privacy_International "wikilink")
+  Division](Steve_Smith,_CU_Management_Information_Systems_Division),
+  [Palantir Technologies](Palantir_Technologies), [Privacy
+  International](Privacy_International)
 
 ## Archived records of previous years
 
-- [2025 list](2025_list "wikilink") of design briefs and playlist of
+- [2025 list](2025_list) of design briefs and playlist of
   video presentations (YouTube):
   <https://www.youtube.com/playlist?list=PLstyePOvf2d1HSBklMXWbdLd_4T2X8pIT>
-- [2024 list](2024_list "wikilink") of design briefs and playlist of
+- [2024 list](2024_list) of design briefs and playlist of
   video presentations (YouTube):
   <https://www.youtube.com/watch?v=zeCRJYL3suw&list=PLstyePOvf2d3jOfc6j8cG7CmmVD6LyMe_>
-- [2023 list](2023_list "wikilink") of design briefs and playlist of
+- [2023 list](2023_list) of design briefs and playlist of
   video presentations (YouTube):
   <https://www.youtube.com/watch?v=WcITCNXbEzM&list=PLstyePOvf2d2ZvC92BQkpR6WiaiROytev>
-- [2022 list](2022_list "wikilink") of design briefs, [2022 - final list
-  of clients](2022_-_final_list_of_clients "wikilink") and playlist:
+- [2022 list](2022_list) of design briefs, [2022 - final list
+  of clients](2022_-_final_list_of_clients) and playlist:
   <https://www.youtube.com/watch?v=9xs5f6csNiQ&list=PLstyePOvf2d3oPJOBgNoeA-aPA7lhUIGS>
-- [2021 list](2021_list "wikilink") of design briefs, [2021 - final list
-  of clients](2021_-_final_list_of_clients "wikilink") and playlist:
+- [2021 list](2021_list) of design briefs, [2021 - final list
+  of clients](2021_-_final_list_of_clients) and playlist:
   <https://www.youtube.com/watch?v=Wf7zOcZCRTo&list=PLstyePOvf2d2o9O_K3GEY3wAtbqkkYjPm>
-- [2020 list](2020_list "wikilink") of design briefs, [2020 - final list
-  of clients](2020_-_final_list_of_clients "wikilink") (presentations
+- [2020 list](2020_list) of design briefs, [2020 - final list
+  of clients](2020_-_final_list_of_clients) (presentations
   disrupted by Covid-19 - no video). Student briefing booklet 2020:
   <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1920.pdf>
-- [2019 list](2019_list "wikilink") of design briefs, [2019 - final list
-  of clients](2019_-_final_list_of_clients "wikilink"), briefing booklet
+- [2019 list](2019_list) of design briefs, [2019 - final list
+  of clients](2019_-_final_list_of_clients), briefing booklet
   <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1819.pdf>,
   playlist:
   <https://youtube.com/playlist?list=PLstyePOvf2d39LYQ3YBcdWUdREimYF8e4&si=RHH_jzctWiQchuH8>
@@ -241,9 +241,9 @@ Final [2025 list](2025_list "wikilink")
   <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1718.pdf>
 - Playlist of video presentations (YouTube):
   <https://youtube.com/playlist?list=PLstyePOvf2d0H15TwI6kEZb38ucaUDshQ&si=fS8uf8Db3PjqguBf>
-- [2018 list](2018_list "wikilink") of design briefs
+- [2018 list](2018_list) of design briefs
 - [2018 - final list of
-  clients](2018_-_final_list_of_clients "wikilink")
+  clients](2018_-_final_list_of_clients)
 
 <!-- -->
 
@@ -251,9 +251,9 @@ Final [2025 list](2025_list "wikilink")
   <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1617.pdf>
 - Playlist of video presentations (YouTube):
   <https://youtube.com/playlist?list=PLstyePOvf2d0fbeximiXyWR2gB5KjjjE6&si=dQHg-NFFqSafdtek>
-- [2017 list](2017_list "wikilink") of design briefs
+- [2017 list](2017_list) of design briefs
 - [2017 - final list of
-  clients](2017_-_final_list_of_clients "wikilink")
+  clients](2017_-_final_list_of_clients)
 
 <!-- -->
 
@@ -261,9 +261,9 @@ Final [2025 list](2025_list "wikilink")
   <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1516.pdf>
 - Video of presentations:
   <https://www.youtube.com/watch?v=oxcEQE4FigU&list=PLstyePOvf2d2QbiVFI4naska1n4G0fhSW>
-- [2016 list](2016_list "wikilink") of design briefs
+- [2016 list](2016_list) of design briefs
 - [2016 - final list of
-  clients](2016_-_final_list_of_clients "wikilink")
+  clients](2016_-_final_list_of_clients)
 
 <!-- -->
 
@@ -271,9 +271,9 @@ Final [2025 list](2025_list "wikilink")
   <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1415.pdf>
 - Video of presentations:
   <https://www.youtube.com/playlist?list=PLstyePOvf2d0cPplAB3DxHoaJC6hTYomP>
-- [2015 list](2015_list "wikilink") of design briefs
+- [2015 list](2015_list) of design briefs
 - [2015 - final list of
-  clients](2015_-_final_list_of_clients "wikilink")
+  clients](2015_-_final_list_of_clients)
 
 <!-- -->
 
@@ -282,9 +282,9 @@ Final [2025 list](2025_list "wikilink")
 - Video of presentations:
   <https://www.youtube.com/playlist?list=PLstyePOvf2d2A3vWW4DkEGIAUIm4T0fg6>
 - [2014 - final list of design
-  briefs](2014_-_final_list_of_design_briefs "wikilink")
+  briefs](2014_-_final_list_of_design_briefs)
 - [2014 - final list of
-  clients](2014_-_final_list_of_clients "wikilink")
+  clients](2014_-_final_list_of_clients)
 
 <!-- -->
 
@@ -292,16 +292,16 @@ Final [2025 list](2025_list "wikilink")
   <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1213.pdf>
 - Video of presentations: <http://www.sms.cam.ac.uk/collection/1435486>
 - [2013 - final list of design
-  briefs](2013_-_final_list_of_design_briefs "wikilink")
+  briefs](2013_-_final_list_of_design_briefs)
 - [2013 - final list of
-  clients](2013_-_final_list_of_clients "wikilink")
+  clients](2013_-_final_list_of_clients)
 
 ## Selected design briefs from earlier years
 
-- [2010](2010 "wikilink")
-- [2009](2009 "wikilink")
-- [2008](2008 "wikilink")
-- [2006](2006 "wikilink")
+- [2010](2010)
+- [2009](2009)
+- [2008](2008)
+- [2006](2006)
 
 ## Projects that have been offered, but not assigned to groups
 
@@ -310,40 +310,40 @@ attracted sufficient interest from students. It's worth keeping an eye
 on these, as some topics, or ways of phrasing them, seem less
 attractive. But fashions change!
 
-- 2019: [Flyathlon (2019 version)](Flyathlon_(2019_version) "wikilink"),
-  [Robot Death Watch](Robot_Death_Watch "wikilink"), [Visual Pick and
-  Place](Visual_Pick_and_Place "wikilink")
-- 2018: [Citizen Speed Safety](Citizen_Speed_Safety "wikilink"), [Every
-  Car in Cambridge](Every_Car_in_Cambridge "wikilink")
+- 2019: [Flyathlon (2019 version)](Flyathlon_(2019_version)),
+  [Robot Death Watch](Robot_Death_Watch), [Visual Pick and
+  Place](Visual_Pick_and_Place)
+- 2018: [Citizen Speed Safety](Citizen_Speed_Safety), [Every
+  Car in Cambridge](Every_Car_in_Cambridge)
 - 2017: [Energy with Social
-  Conscience](Energy_with_Social_Conscience "wikilink"), [Science for
-  AD2500](Science_for_AD2500 "wikilink"), [Surgery in the
-  Cloud](Surgery_in_the_Cloud "wikilink")
-- 2016: [Pocket Brain Surgeon](Pocket_Brain_Surgeon "wikilink"),
+  Conscience](Energy_with_Social_Conscience), [Science for
+  AD2500](Science_for_AD2500), [Surgery in the
+  Cloud](Surgery_in_the_Cloud)
+- 2016: [Pocket Brain Surgeon](Pocket_Brain_Surgeon),
   [Reducing food waste with
-  IoT](Reducing_food_waste_with_IoT "wikilink"), [The Busking
-  Bus-Stop](The_Busking_Bus-Stop "wikilink"), [Safer Chicken from Farm
-  to Fork](Safer_Chicken_from_Farm_to_Fork "wikilink")
-- 2015: [Reinfection Monitor](Reinfection_Monitor "wikilink"), [Online
+  IoT](Reducing_food_waste_with_IoT), [The Busking
+  Bus-Stop](The_Busking_Bus-Stop), [Safer Chicken from Farm
+  to Fork](Safer_Chicken_from_Farm_to_Fork)
+- 2015: [Reinfection Monitor](Reinfection_Monitor), [Online
   Identity for the Base of the
-  Pyramid](Online_Identity_for_the_Base_of_the_Pyramid "wikilink"),
+  Pyramid](Online_Identity_for_the_Base_of_the_Pyramid),
   [Audio Websites on
-  Smartphones](Audio_Websites_on_Smartphones "wikilink")
-- 2014: [Locally Augmented Retail](Locally_Augmented_Retail "wikilink"),
-  [Set Builder](Set_Builder "wikilink"), [Employability
-  Coach](Employability_Coach "wikilink"), [Dance Practice
-  Assistant](Dance_Practice_Assistant "wikilink"), [History
-  Scraper](History_Scraper "wikilink")
+  Smartphones](Audio_Websites_on_Smartphones)
+- 2014: [Locally Augmented Retail](Locally_Augmented_Retail),
+  [Set Builder](Set_Builder), [Employability
+  Coach](Employability_Coach), [Dance Practice
+  Assistant](Dance_Practice_Assistant), [History
+  Scraper](History_Scraper)
 - 2013: [Touch screen prototyping at
-  school](Touch_screen_prototyping_at_school "wikilink"), [Measuring
+  school](Touch_screen_prototyping_at_school), [Measuring
   glass-to-glass video-conference
-  latency](Measuring_glass-to-glass_video-conference_latency "wikilink"),
+  latency](Measuring_glass-to-glass_video-conference_latency),
   [The Poet Laureate's web
-  thresholds](The_Poet_Laureate's_web_thresholds "wikilink"),
-  [Countryside web server](Countryside_web_server "wikilink"), [Science
+  thresholds](The_Poet_Laureate's_web_thresholds),
+  [Countryside web server](Countryside_web_server), [Science
   exhibit interaction
-  adviser](Science_exhibit_interaction_adviser "wikilink"), [Personal
-  status server](Personal_status_server "wikilink")
+  adviser](Science_exhibit_interaction_adviser), [Personal
+  status server](Personal_status_server)
 
 
 [This is a test](TestPage)

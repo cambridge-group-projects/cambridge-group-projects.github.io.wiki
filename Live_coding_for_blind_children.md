@@ -1,5 +1,5 @@
  
-Client: Will Thoms, [Morgan Stanley](Morgan_Stanley "wikilink")
+Client: Will Thoms, [Morgan Stanley](Morgan_Stanley)
 
 Educational programming languages like Scratch are rather disappointing
 for blind children - the visual syntax feedback is no help, the animated

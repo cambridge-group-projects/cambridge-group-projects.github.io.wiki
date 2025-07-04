@@ -1,7 +1,7 @@
  
 Version for 2023:
 
-Client: [Matthew Postgate](Matthew_Postgate "wikilink"), Informeta Ltd
+Client: [Matthew Postgate](Matthew_Postgate), Informeta Ltd
 <matthew.postgate@infometa.com>
 
 Humanity needs to respond to climate change, but there is a lack of

@@ -1,13 +1,13 @@
  
 2021 project:
 
-[Galapagoan Machine Learning](Galapagoan_Machine_Learning "wikilink"),
+[Galapagoan Machine Learning](Galapagoan_Machine_Learning),
 working with Sophia Cooke <sophiacooke18@gmail.com>
 
 Earlier:
 
 Previously looking for ideas around [Conservation citizen
-science](Conservation_citizen_science "wikilink")
+science](Conservation_citizen_science)
 
 Discuss with:
 

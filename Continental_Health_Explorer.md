@@ -1,2 +1,2 @@
  
-1.  REDIRECT [AfroInsight](AfroInsight "wikilink")
+1.  REDIRECT [AfroInsight](AfroInsight)

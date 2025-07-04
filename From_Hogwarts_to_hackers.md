@@ -14,4 +14,4 @@ example, of the kind that can be created with plot scripting language
 Inform7, or LambdaMOO, but you are free to attempt simple graphics or
 other presentation styles.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

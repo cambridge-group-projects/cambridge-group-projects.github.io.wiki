@@ -1,7 +1,7 @@
  
 The client is rob.hague@cydar.co.uk
 
-[Surgery in the Cloud](Surgery_in_the_Cloud "wikilink")
+[Surgery in the Cloud](Surgery_in_the_Cloud)
 
 Original proposal:
 

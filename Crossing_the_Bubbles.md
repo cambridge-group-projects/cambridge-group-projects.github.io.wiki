@@ -1,6 +1,6 @@
  
 Client: Arley Anderson, [Ab Initio
-Software](Ab_Initio_Software "wikilink") <arley@abinitio.com>
+Software](Ab_Initio_Software) <arley@abinitio.com>
 
 We are all learning a lot about the dynamics of virus transmission, but
 often in ways that leaves us having to trust experts who don’t

@@ -1,5 +1,5 @@
  
-Client: Francesco Petrogalli. [ARM](ARM "wikilink")
+Client: Francesco Petrogalli. [ARM](ARM)
 <Francesco.Petrogalli@arm.com>
 
 Children are often strong supporters of wildlife conservation, but also

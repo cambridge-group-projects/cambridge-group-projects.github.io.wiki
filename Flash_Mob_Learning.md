@@ -1,5 +1,5 @@
  
-Client: Glenn Woodcock, [Sparx](Sparx "wikilink") <glenn@sparx.co.uk>
+Client: Glenn Woodcock, [Sparx](Sparx) <glenn@sparx.co.uk>
 
 School students increasingly use tablet or mobile devices to access
 online content or submit work, but these depend on network

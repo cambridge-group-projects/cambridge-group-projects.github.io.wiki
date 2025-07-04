@@ -9,7 +9,7 @@ community-based risk management of loans to people who do not have
 access to low-cost financial services.
 
 Some similarity to the [Distributed
-Microcontracts](Distributed_Microcontracts "wikilink") project from last
+Microcontracts](Distributed_Microcontracts) project from last
 year
 
 Issues to consider: lenders need something that replaces face-to-face

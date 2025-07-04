@@ -12,4 +12,4 @@ page in response to different detected emotions. Finally, friends should
 be able to add their own supportive feedback to the page ... using
 appropriate security!
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

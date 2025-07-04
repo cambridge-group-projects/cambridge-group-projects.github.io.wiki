@@ -2,7 +2,7 @@
 Contact: Oli Bage <oli.bage@refinitiv.com>
 
 I would indeed love to get Refinitiv and the [London Stock Exchange
-Group](London_Stock_Exchange_Group "wikilink") (we are merging at the
+Group](London_Stock_Exchange_Group) (we are merging at the
 moment) to engage with the group projects. We have a 60PB treasure trove
 of data and tools that students could theoretically play with, including
 the high interest area of ESG.

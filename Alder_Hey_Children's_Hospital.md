@@ -2,7 +2,7 @@
 Contact: Megan Foden <Megan.Foden@alderhey.nhs.uk>
 
 [Speech Error Detection &
-Correction](Speech_Error_Detection_&_Correction "wikilink") Children
+Correction](Speech_Error_Detection_&_Correction) Children
 with cleft palate often experience specific speech errors that require
 targeted feedback to correct. Traditional speech therapy sessions are
 time-consuming and may not provide immediate, specific guidance during
@@ -15,7 +15,7 @@ improve their speech outside of clinical sessions, enhancing the overall
 effectiveness of treatment.
 
 [Conversational Patient History for ASD and
-ADHD](Conversational_Patient_History_for_ASD_and_ADHD "wikilink")
+ADHD](Conversational_Patient_History_for_ASD_and_ADHD)
 Waiting lists for Autism Spectrum Disorder (ASD) and Attention Deficit
 Hyperactivity Disorder (ADHD) assessments are growing, partly due to the
 extensive time specialists spend on developmental history taking-often
@@ -29,7 +29,7 @@ streamline the initial assessment process, saving specialists' time and
 potentially reducing waiting lists.
 
 [Generative Custom Heart
-Models](Generative_Custom_Heart_Models "wikilink") Communicating complex
+Models](Generative_Custom_Heart_Models) Communicating complex
 heart conditions to patients and their families is challenging.
 Clinicians often resort to hand-drawn diagrams to explain cardiac
 anatomy, but these are non-standardized, vary in quality, and can be

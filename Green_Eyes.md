@@ -1,5 +1,5 @@
  
-Contact: Laurens van Dam, [IMC](IMC "wikilink")
+Contact: Laurens van Dam, [IMC](IMC)
 <laurens.vandam@imc.com>
 
 We live in a consumer society, often buying more things than we really

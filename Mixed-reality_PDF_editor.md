@@ -1,5 +1,5 @@
  
-Client: Carlo Minciacchi, [Leapian](Leapian "wikilink")
+Client: Carlo Minciacchi, [Leapian](Leapian)
 <carlo.minciacchi@cantab.net>
 
 PDF documents lead a double life, on screen and as hard copies. But when

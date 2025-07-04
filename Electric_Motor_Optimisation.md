@@ -1,5 +1,5 @@
  
-Client: Daniel Bates, [Monumo](Monumo "wikilink"):
+Client: Daniel Bates, [Monumo](Monumo):
 <daniel.bates@monumo.com>
 
 Electric motors are all around us and together consume about half of the

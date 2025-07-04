@@ -1,5 +1,5 @@
  
-Client: Emy Calder, [JPMorgan](JPMorgan "wikilink")
+Client: Emy Calder, [JPMorgan](JPMorgan)
 <emy.d.calder@jpmchase.com>
 
 Future First is a charity closing the career gap for those born in

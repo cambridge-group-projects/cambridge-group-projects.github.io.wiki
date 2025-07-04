@@ -1,5 +1,5 @@
  
-Client: David Paul, [Magna](Magna "wikilink") <David.Paul@magna.com>
+Client: David Paul, [Magna](Magna) <David.Paul@magna.com>
 
 The CamBike Sensor project has been creating augmented sensing
 capabilities for future bicycles, including GPS, LoRaWAN data

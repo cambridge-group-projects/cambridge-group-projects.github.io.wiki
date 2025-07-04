@@ -1,5 +1,5 @@
  
-Client: Tim Wilkinson, [KisanHub](KisanHub "wikilink")
+Client: Tim Wilkinson, [KisanHub](KisanHub)
 <tim@kisanhub.com>
 
 Low-income countries often have widespread network coverage to rural

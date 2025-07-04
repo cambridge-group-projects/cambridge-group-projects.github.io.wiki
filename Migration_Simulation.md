@@ -1,5 +1,5 @@
  
-Client: Steffen Oppel, [RSPB](RSPB "wikilink")
+Client: Steffen Oppel, [RSPB](RSPB)
 <Steffen.Oppel@rspb.org.uk>
 
 The Yelkouan shearwater is a bird that migrates through the Bosphorus to

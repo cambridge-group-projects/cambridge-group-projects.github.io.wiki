@@ -1,6 +1,6 @@
  
 Client: Mark Muller, [British Antarctic
-Survey](British_Antarctic_Survey "wikilink")
+Survey](British_Antarctic_Survey)
 <mmuller.earthsci@gmail.com>
 
 British Antarctic Survey has developed a compact ground-penetrating

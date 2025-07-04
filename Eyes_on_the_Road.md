@@ -1,5 +1,5 @@
  
-Client: Ben Catterall, [IMC](IMC "wikilink") <ben.catterall@imc.com>
+Client: Ben Catterall, [IMC](IMC) <ben.catterall@imc.com>
 
 Are VR-controlled vehicles the answer to postal woes? With e-commerce
 pushing package-delivery services to the brink and self-driving cars not

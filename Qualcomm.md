@@ -18,4 +18,4 @@ different aspects of computer science and user design.
 
 However, currently suggesting he may be client for [Rule-tris
 introduction to
-programming](Rule-tris_introduction_to_programming "wikilink")
+programming](Rule-tris_introduction_to_programming)

@@ -2,7 +2,7 @@
 Talking to
 
 Kasia Targonska-Hadzibabic <kt441@cam.ac.uk> about work with [Hamilton
-Kerr Institute](Hamilton_Kerr_Institute "wikilink")
+Kerr Institute](Hamilton_Kerr_Institute)
 
 Julian Gilbey <jdg18@cam.ac.uk> about image labelling / annotation
 tools building on work by Ariel

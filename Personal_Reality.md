@@ -1,5 +1,5 @@
  
-Client: Mark Ogilvie, [Jagex](Jagex "wikilink")
+Client: Mark Ogilvie, [Jagex](Jagex)
 <mark.ogilvie@jagex.com>
 
 It is often hard to “read” people in social gatherings. But virtual

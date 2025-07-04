@@ -1,2 +1,2 @@
  
-1.  REDIRECT [Sparrho](Sparrho "wikilink")
+1.  REDIRECT [Sparrho](Sparrho)

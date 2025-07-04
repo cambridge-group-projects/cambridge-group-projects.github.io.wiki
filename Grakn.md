@@ -1,2 +1,2 @@
  
-1.  REDIRECT [Grakn Labs](Grakn_Labs "wikilink")
+1.  REDIRECT [Grakn Labs](Grakn_Labs)

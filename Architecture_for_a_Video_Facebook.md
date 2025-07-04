@@ -1,5 +1,5 @@
  
-Client: Richie Jones, [Boeing](Boeing "wikilink")
+Client: Richie Jones, [Boeing](Boeing)
 <richard.jones16@boeing.com>
 
 Kids love YouTube, but video is currently very one-dimensional - play,

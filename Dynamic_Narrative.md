@@ -1,5 +1,5 @@
  
-Client: Mark Ogilvie, [Jagex](Jagex "wikilink")
+Client: Mark Ogilvie, [Jagex](Jagex)
 <mark.ogilvie@jagex.com>
 
 Narrative-led games like Telltale’s The Walking Dead and The Wolf

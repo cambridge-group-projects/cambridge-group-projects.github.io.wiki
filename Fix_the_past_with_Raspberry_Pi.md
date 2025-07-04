@@ -19,4 +19,4 @@ might even be able to compensate for temporary failures, imitating the
 behaviour of that chassis to keep the rest of the system working until a
 failed component is replaced.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

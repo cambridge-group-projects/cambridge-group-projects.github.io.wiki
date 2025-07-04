@@ -6,8 +6,8 @@ of local bodies)
 
 2018 suggestion
 
-[Every Car in Cambridge](Every_Car_in_Cambridge "wikilink")
+[Every Car in Cambridge](Every_Car_in_Cambridge)
 
 2016 suggestion (did not proceed, after lack of student interest)
 
-[The Busking Bus-Stop](The_Busking_Bus-Stop "wikilink")
+[The Busking Bus-Stop](The_Busking_Bus-Stop)

@@ -7,7 +7,7 @@ Considering possibility for 2019
 
 Project 1:
 
-[Personal Reality](Personal_Reality "wikilink")
+[Personal Reality](Personal_Reality)
 
 Project 2:
 
@@ -126,11 +126,11 @@ creation based on new locations and influences.
 ## Projects in 2016
 
 - [Listening to a million
-  voices](Listening_to_a_million_voices "wikilink")
+  voices](Listening_to_a_million_voices)
 
 <!-- -->
 
-- [Dynamic Narrative](Dynamic_Narrative "wikilink")
+- [Dynamic Narrative](Dynamic_Narrative)
 
 ## Further proposals
 

@@ -1,5 +1,5 @@
  
-Client is Matt Johnson, [Frontier](Frontier "wikilink")
+Client is Matt Johnson, [Frontier](Frontier)
 <mjohnson@frontier.co.uk>
 
 In large-scale space exploration games such as Elite:Dangerous, No Man's

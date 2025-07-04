@@ -2,9 +2,9 @@
 Contact: John Pettigrew <johnp@umbrellaanalytics.net>
 
 2021 project; [De-biasing the Employment
-Process](De-biasing_the_Employment_Process "wikilink")
+Process](De-biasing_the_Employment_Process)
 
-Introduced via [Ideaspace](Ideaspace "wikilink")
+Introduced via [Ideaspace](Ideaspace)
 
 Suggestion: might it be appropriate to build an experimental prototype
 of some kind of “bias alert” app, that could integrate analysis of news

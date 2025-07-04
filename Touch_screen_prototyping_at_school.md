@@ -16,4 +16,4 @@ designs. The whole system should be sufficiently compact that it can be
 deployed on a Raspberry Pi (we can supply large touch screens that can
 be interfaced to the Pi).
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

@@ -14,15 +14,15 @@ performance.
 
 Feedback: Your suggestion has some similarities to this project form
 2014, so you might like to think of ways that it could be updated or
-adapted: [Algo-Trading Game](Algo-Trading_Game "wikilink")
+adapted: [Algo-Trading Game](Algo-Trading_Game)
 
 Edited to length:
 
-[Simulated Stock Exchange](Simulated_Stock_Exchange "wikilink")
+[Simulated Stock Exchange](Simulated_Stock_Exchange)
 
 ### Previous (2015) project
 
-[Financial Trading Trends](Financial_Trading_Trends "wikilink")
+[Financial Trading Trends](Financial_Trading_Trends)
 
 Global real-time information rules the financial markets. Institutions
 need to make use of complex modelling tools to predict trends and stay

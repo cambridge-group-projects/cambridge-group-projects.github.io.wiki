@@ -1,11 +1,11 @@
  
-For 2019, see [Fitzwilliam Museum](Fitzwilliam_Museum "wikilink")
+For 2019, see [Fitzwilliam Museum](Fitzwilliam_Museum)
 
 Previous client: Ina Pruegel <ip331@cam.ac.uk> (now left Cambridge)
 
 Suggestion for 2018:
 
-[Anthropometrics Today](Anthropometrics_Today "wikilink")
+[Anthropometrics Today](Anthropometrics_Today)
 
 In the 1880s every scientist in Cambridge had their head measured to
 test for correlations between head size and degree class. To celebrate
@@ -21,7 +21,7 @@ theirs.
 
 Suggestion for 2017:
 
-[History Phone](History_Phone "wikilink")
+[History Phone](History_Phone)
 
 There are historic objects around the Gates building that have stories
 to tell - if only they could speak! Imagine walking up to one of the

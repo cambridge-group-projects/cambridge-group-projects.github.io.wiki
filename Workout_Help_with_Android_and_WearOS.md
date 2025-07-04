@@ -1,5 +1,5 @@
  
-Client: Alex Wilson, [Google UK](Google_UK "wikilink")
+Client: Alex Wilson, [Google UK](Google_UK)
 <alexwilson@google.com>
 
 Interval training, where the user performs an exercise for a set time

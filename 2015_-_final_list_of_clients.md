@@ -1,67 +1,67 @@
  
-- [Morgan Stanley](Morgan_Stanley "wikilink")
+- [Morgan Stanley](Morgan_Stanley)
 
 <!-- -->
 
-- [ARM](ARM "wikilink")
+- [ARM](ARM)
 
 <!-- -->
 
-- [TPP](TPP "wikilink")
+- [TPP](TPP)
 
 <!-- -->
 
-- [CSR](CSR "wikilink")
+- [CSR](CSR)
 
 <!-- -->
 
-- [Frontier](Frontier "wikilink")
+- [Frontier](Frontier)
 
 <!-- -->
 
 - [BAE Systems Applied
-  Intelligence](BAE_Systems_Applied_Intelligence "wikilink")
+  Intelligence](BAE_Systems_Applied_Intelligence)
 
 <!-- -->
 
-- [BAML](BAML "wikilink")
+- [BAML](BAML)
 
 <!-- -->
 
-- [Metaswitch Networks](Metaswitch_Networks "wikilink")
+- [Metaswitch Networks](Metaswitch_Networks)
 
 <!-- -->
 
-- [IMC](IMC "wikilink")
+- [IMC](IMC)
 
 <!-- -->
 
-- [JPMorgan](JPMorgan "wikilink")
+- [JPMorgan](JPMorgan)
 
 <!-- -->
 
-- [Sparx](Sparx "wikilink")
+- [Sparx](Sparx)
 
 <!-- -->
 
-- [G-Research](G-Research "wikilink")
+- [G-Research](G-Research)
 
 <!-- -->
 
-- [Amazon](Amazon "wikilink")
+- [Amazon](Amazon)
 
 <!-- -->
 
-- [Boeing](Boeing "wikilink")
+- [Boeing](Boeing)
 
 <!-- -->
 
-- [Metaswitch Networks](Metaswitch_Networks "wikilink")
+- [Metaswitch Networks](Metaswitch_Networks)
 
 <!-- -->
 
-- [Fusepump](Fusepump "wikilink")
+- [Fusepump](Fusepump)
 
 <!-- -->
 
-- [Bloomberg](Bloomberg "wikilink")
+- [Bloomberg](Bloomberg)

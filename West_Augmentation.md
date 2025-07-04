@@ -1,6 +1,6 @@
  
 Client: Daria Jelonek, [Studio
-Above&Below](Studio_Above&Below "wikilink")
+Above&Below](Studio_Above&Below)
 <daria@studioaboveandbelow.com>
 
 The view from the William Gates building, until recently a peaceful

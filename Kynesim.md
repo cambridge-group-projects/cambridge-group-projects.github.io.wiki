@@ -3,12 +3,12 @@ Client: Richard Watts <rrw@semiramis.org.uk>
 
 2017:
 
-[Auto-Archive](Auto-Archive "wikilink")
+[Auto-Archive](Auto-Archive)
 
 Earlier suggestion:
 
 [Workable backups for small
-offices](Workable_backups_for_small_offices "wikilink")
+offices](Workable_backups_for_small_offices)
 
 Based on:
 

@@ -1,5 +1,5 @@
  
-Client: Pasquale Giovenale, [IMC](IMC "wikilink")
+Client: Pasquale Giovenale, [IMC](IMC)
 <pasquale.giovenale@imc.com>
 
 In an effort to tackle climate change, we would like to reduce our

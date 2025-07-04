@@ -3,11 +3,11 @@ Client: Vince Darley (Vince.Darley@king.com)
 
 2017:
 
-Introduction to [Elm Partners](Elm_Partners "wikilink")
+Introduction to [Elm Partners](Elm_Partners)
 
 2016:
 
-[Intelligent Game Designer](Intelligent_Game_Designer "wikilink")
+[Intelligent Game Designer](Intelligent_Game_Designer)
 
 Slightly crazy suggestion by Alan:
 

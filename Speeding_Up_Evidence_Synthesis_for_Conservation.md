@@ -1,6 +1,6 @@
  
 Client: Phil Martin, [Department of
-Zoology](Department_of_Zoology "wikilink") <pam79@cam.ac.uk>
+Zoology](Department_of_Zoology) <pam79@cam.ac.uk>
 
 A core activity of the Conservation Evidence team in the Department of
 Zoology is compiling and summarising research literature, to provide

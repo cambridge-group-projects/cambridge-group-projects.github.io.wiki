@@ -1,5 +1,5 @@
  
-Client: Ashkan Tousimojarad, [ARM](ARM "wikilink")
+Client: Ashkan Tousimojarad, [ARM](ARM)
 <Ashkan.Tousimojarad@arm.com>
 
 Autonomous robots often have to work with an incomplete model of the

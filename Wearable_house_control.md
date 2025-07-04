@@ -1,5 +1,5 @@
  
-Client: William Bakker, [IMC](IMC "wikilink") <william.bakker@imc.com>
+Client: William Bakker, [IMC](IMC) <william.bakker@imc.com>
 
 In recent years, smart IOT hardware has become mainstream and
 affordable. Common household devices include smart lights, sound

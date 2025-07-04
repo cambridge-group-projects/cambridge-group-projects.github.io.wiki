@@ -1,5 +1,5 @@
  
-Client: William Bakker, [IMC](IMC "wikilink") <William.Bakker@imc.com>
+Client: William Bakker, [IMC](IMC) <William.Bakker@imc.com>
 
 Escape Room facilities are popular for student social outings and
 professional team building, but the props and decorations needed to

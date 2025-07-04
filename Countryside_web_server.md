@@ -15,4 +15,4 @@ inside and plugged back into a network port. If required, you will also
 be provided with a licence for the ENEA Polyhedra realtime embedded
 database.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

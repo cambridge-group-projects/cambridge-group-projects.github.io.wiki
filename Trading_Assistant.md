@@ -1,5 +1,5 @@
  
-Contact: Evald Monastyrski, [IMC](IMC "wikilink")
+Contact: Evald Monastyrski, [IMC](IMC)
 <evald.monastyrski@imc.com>
 
 Not all trading happens on the exchange -- sometimes counterparties

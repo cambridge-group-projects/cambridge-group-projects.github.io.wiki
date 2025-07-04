@@ -67,4 +67,4 @@ failure prediction. However, this would have to be integrated into a
 larger product concept.
 
 Alternatively, perhaps adapt [The Headless
-Bicycle](The_Headless_Bicycle "wikilink")?
+Bicycle](The_Headless_Bicycle)?

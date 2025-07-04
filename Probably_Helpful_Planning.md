@@ -1,6 +1,6 @@
  
 Contact: Luke Church, [Africas Voices
-Foundation](Africas_Voices_Foundation "wikilink") <luke@church.name>
+Foundation](Africas_Voices_Foundation) <luke@church.name>
 
 It's hard to provide famine relief unless you can predict where it might
 take place. Your task is to build a front end to a probabilistic

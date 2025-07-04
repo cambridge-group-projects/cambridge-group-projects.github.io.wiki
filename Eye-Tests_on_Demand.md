@@ -1,5 +1,5 @@
  
-Client: Peter Thomas, [Addenbrookes](Addenbrookes "wikilink")
+Client: Peter Thomas, [Addenbrookes](Addenbrookes)
 <peter.thomas@addenbrookes.nhs.uk>
 
 Everyone is familiar with visual acuity tests, where you read an eye

@@ -16,12 +16,12 @@ existing social media video streams? The Periscope API has now been
 closed down, but I heard that WeChat has both good API and Video
 support.
 
-[Who's at my party?](Who's_at_my_party? "wikilink")
+[Who's at my party?](Who's_at_my_party?)
 
 ### 2016
 
 [Architecture for a Video
-Facebook](Architecture_for_a_Video_Facebook "wikilink")
+Facebook](Architecture_for_a_Video_Facebook)
 
 ### earlier suggestions
 
@@ -62,4 +62,4 @@ Yet another alternative:
 
 ### 2015 project
 
-[Micro-friends video diary](Micro-friends_video_diary "wikilink")
+[Micro-friends video diary](Micro-friends_video_diary)

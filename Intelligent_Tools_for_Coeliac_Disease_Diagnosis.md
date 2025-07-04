@@ -1,5 +1,5 @@
  
-Client: Julian Gilbey, [Lyzeum Ltd](Lyzeum_Ltd "wikilink")
+Client: Julian Gilbey, [Lyzeum Ltd](Lyzeum_Ltd)
 <jdg18@cam.ac.uk>
 
 In principle, computer vision and machine learning methods can be used

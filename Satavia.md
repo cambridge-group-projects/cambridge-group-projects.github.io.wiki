@@ -1,10 +1,10 @@
  
 Contact: Dr. Adam Durant, CEO; adam.durant@satavia.com
 
-Proposed with [Microsoft](Microsoft "wikilink")
+Proposed with [Microsoft](Microsoft)
 
 [Predictive aircraft
-maintenance](Predictive_aircraft_maintenance "wikilink")
+maintenance](Predictive_aircraft_maintenance)
 
 Local company Satavia helps airlines to schedule engine maintenance
 based on the amount of exposure the components have had to air

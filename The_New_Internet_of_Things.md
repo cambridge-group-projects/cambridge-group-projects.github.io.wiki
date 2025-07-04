@@ -1,6 +1,6 @@
  
 client: Saaras Mehan, [Microsoft
-Research](Microsoft_Research "wikilink") <smehan@microsoft.com>
+Research](Microsoft_Research) <smehan@microsoft.com>
 
 Lives and businesses have been transformed by the pandemic, with network
 technology now more critical than ever. What are the implications for

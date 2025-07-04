@@ -1,5 +1,5 @@
  
-Client: Charles Gentry, [NIAB](NIAB "wikilink")
+Client: Charles Gentry, [NIAB](NIAB)
 <charles.gentry@niab.com>
 
 Each year NIAB publishes its Agronomy Strategy to help farmers grow

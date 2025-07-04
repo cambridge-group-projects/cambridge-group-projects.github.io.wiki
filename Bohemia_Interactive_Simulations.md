@@ -5,7 +5,7 @@ Andy Fawkes <andy.fawkes@bisimulations.com>
 
 Perhaps we could use a pretrained object recogniser to populate the
 OpenGL model, along the lines of this project from last year? [Neural
-Guide](Neural_Guide "wikilink")
+Guide](Neural_Guide)
 
 The object in the real world is recognised and then perhaps from a
 library of 3D models the real object is modelled in the virtual world.
@@ -49,7 +49,7 @@ scene with the door.
 2017 advertised:
 
 [Simulation and Warning for
-Cyclists](Simulation_and_Warning_for_Cyclists "wikilink")
+Cyclists](Simulation_and_Warning_for_Cyclists)
 
 My suggestion:
 
@@ -84,7 +84,7 @@ recommended next steps towards developing a robust fielded system.
 
 Suggested, but not proceeding:
 
-[Bus Buzzer](Bus_Buzzer "wikilink")
+[Bus Buzzer](Bus_Buzzer)
 
 2017 idea:
 
@@ -138,7 +138,7 @@ with a real person as they draw on the screen or capture images.
 
 2016 project:
 
-[Surprise the Singularity](Surprise_the_Singularity "wikilink")
+[Surprise the Singularity](Surprise_the_Singularity)
 
 earlier drafts ....
 

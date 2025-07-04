@@ -3,7 +3,7 @@ Contact: "Dong Fang (BLOOMBERG/ LONDON)" <dfang14@bloomberg.net>
 
 ### Project suggestions for 2016
 
-[Pebble Jogging App](Pebble_Jogging_App "wikilink")
+[Pebble Jogging App](Pebble_Jogging_App)
 
 We would like you to make a hazard warning app on the smartwatch Pebble.
 When a user takes their Pebble for a jog, he/she can take notes on any
@@ -56,7 +56,7 @@ novelty).
 ### Project suggestions from 2015
 
 - [Audio Websites on
-  Smartphones](Audio_Websites_on_Smartphones "wikilink")
+  Smartphones](Audio_Websites_on_Smartphones)
 
 ### Earlier suggestions
 

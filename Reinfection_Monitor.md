@@ -1,6 +1,6 @@
  
 Client:James Dickin, [BAE Systems Applied
-Intelligence](BAE_Systems_Applied_Intelligence "wikilink")
+Intelligence](BAE_Systems_Applied_Intelligence)
 <james.dickin@baesystems.com>
 
 A constant problem for PC owners is that, even after someone helps them

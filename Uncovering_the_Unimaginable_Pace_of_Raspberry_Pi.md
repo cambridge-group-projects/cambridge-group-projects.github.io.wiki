@@ -1,11 +1,11 @@
  
-Client: [MathWorks](MathWorks "wikilink")
+Client: [MathWorks](MathWorks)
 
 Contact: Milos Puzovic Milos.Puzovic@mathworks.co.uk
 
 ## modified proposal
 
-### [Unlocking the graphics power of the Raspberry Pi](Unlocking_the_graphics_power_of_the_Raspberry_Pi "wikilink")
+### [Unlocking the graphics power of the Raspberry Pi](Unlocking_the_graphics_power_of_the_Raspberry_Pi)
 
 The Raspberry Pi has become incredibly popular, and it's great for hobby
 applications, but its appeal to children is reduced by the fact that
@@ -79,4 +79,4 @@ be able to demonstrate how applications that rely on computer graphics
 execute faster with your project, opening up new possibilities for users
 of Raspberry Pi.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

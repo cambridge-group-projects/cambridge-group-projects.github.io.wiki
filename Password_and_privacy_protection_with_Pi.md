@@ -11,4 +11,4 @@ more secure. Children love code-breaking, so it should be easy to make
 this into an entertaining Raspberry Pi game, not just boring school
 work.
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

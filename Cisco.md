@@ -4,7 +4,7 @@ The contact email for John Bain is jbain@cisco.com
 # Finalised brief
 
 - [Measuring glass-to-glass video-conference
-  latency](Measuring_glass-to-glass_video-conference_latency "wikilink")
+  latency](Measuring_glass-to-glass_video-conference_latency)
 
 # (old) discussions
 

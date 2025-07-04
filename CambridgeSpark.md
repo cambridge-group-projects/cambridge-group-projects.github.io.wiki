@@ -2,7 +2,7 @@
 Contact: Raoul-Gabriel Urma <raoul@cambridgespark.com>
 
 2020 project: [Automatic Assessment of R
-Code](Automatic_Assessment_of_R_Code "wikilink")
+Code](Automatic_Assessment_of_R_Code)
 
 Draft:
 

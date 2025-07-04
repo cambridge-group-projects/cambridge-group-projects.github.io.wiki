@@ -1,6 +1,6 @@
  
 Client: Matt Polaine, [British Antarctic
-Survey](British_Antarctic_Survey "wikilink") <maine@bas.ac.uk>
+Survey](British_Antarctic_Survey) <maine@bas.ac.uk>
 
 The Brunt Ice Shelf in the Antarctic is growing a massive chasm at the
 rate of 1.7km a year, that may lead to an area of nearly 1,000 sq km

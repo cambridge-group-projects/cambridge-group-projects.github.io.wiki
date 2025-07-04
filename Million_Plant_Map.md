@@ -1,6 +1,6 @@
  
 Lauren Gardiner, [Cambridge University
-Herbarium](Cambridge_University_Herbarium "wikilink")
+Herbarium](Cambridge_University_Herbarium)
 <lmg32@cam.ac.uk>
 
 The University of Cambridge Herbarium has over a million specimens

@@ -61,32 +61,32 @@ flow, using social media and other sources to collate and analyse
 visitor feedback etc."
 
 Previous projects (see also [Hamilton Kerr
-Institute](Hamilton_Kerr_Institute "wikilink"), [Cambridge
-Museums](Cambridge_Museums "wikilink")):
+Institute](Hamilton_Kerr_Institute), [Cambridge
+Museums](Cambridge_Museums)):
 
 - [Next-Generation Museum
-  Guide](Next-Generation_Museum_Guide "wikilink") - in
-  [2008](2008 "wikilink") and [2006](2006 "wikilink")
+  Guide](Next-Generation_Museum_Guide) - in
+  [2008](2008) and [2006](2006 "wikilink")
 
 <!-- -->
 
-- [Smart Poster Picker](Smart_Poster_Picker "wikilink") - in
-  [2008](2008 "wikilink")
+- [Smart Poster Picker](Smart_Poster_Picker) - in
+  [2008](2008)
 
 <!-- -->
 
-- [Pigment Analysis](Pigment_Analysis "wikilink") with [Hamilton Kerr
-  Institute](Hamilton_Kerr_Institute "wikilink")
+- [Pigment Analysis](Pigment_Analysis) with [Hamilton Kerr
+  Institute](Hamilton_Kerr_Institute)
 
 <!-- -->
 
-- [History Phone](History_Phone "wikilink")
+- [History Phone](History_Phone)
 
 <!-- -->
 
-- [Anthropometrics Today](Anthropometrics_Today "wikilink")
+- [Anthropometrics Today](Anthropometrics_Today)
 
 <!-- -->
 
 - [The Poet Laureate's web
-  thresholds](The_Poet_Laureate's_web_thresholds "wikilink")
+  thresholds](The_Poet_Laureate's_web_thresholds)

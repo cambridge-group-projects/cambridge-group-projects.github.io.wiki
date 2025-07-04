@@ -1,7 +1,7 @@
  
 Contact: Steve Platt <steve.platt@carltd.com>
 
-[StreetPay](StreetPay "wikilink")
+[StreetPay](StreetPay)
 
 Complementary to StreetView - but the big question for sustainability is
 where the roads are going to come from, not just finding out where they
@@ -11,7 +11,7 @@ A platform for public consultation around transport policy, which allows
 people to compare their own journeys to costs of provision and taxation
 revenue, and engage in debate regarding different policy regimes.
 
-[Transport Game](Transport_Game "wikilink")
+[Transport Game](Transport_Game)
 
 It's hard for voters and taxpayers to assess what impact different
 funding policies will really have on their lives. The goal of this

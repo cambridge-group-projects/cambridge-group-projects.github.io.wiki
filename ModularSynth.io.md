@@ -1,5 +1,5 @@
  
-Client: George Welch, [IMC](IMC "wikilink") <george.welch@imc.com>
+Client: George Welch, [IMC](IMC) <george.welch@imc.com>
 
 Sophisticated digital music composition tools like the Sonic Pi language
 rely on an internal architecture of samples, waveforms and filters. In

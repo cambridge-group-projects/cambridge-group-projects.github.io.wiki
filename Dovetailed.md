@@ -1,5 +1,5 @@
  
-Contact: Vaiva Kalnikaitė, [Dovetailed](Dovetailed "wikilink")
+Contact: Vaiva Kalnikaitė, [Dovetailed](Dovetailed)
 <vaiva@dovetailed.io>
 
 ### 2021
@@ -12,14 +12,14 @@ Feedback:
 Your suggestion is definitely an area where we are happy to have
 projects. Two examples from previous years are:
 
-[2010#Delta:_Party_Line_Detection](2010#Delta:_Party_Line_Detection "wikilink")
+[2010#Delta:_Party_Line_Detection](2010#Delta:_Party_Line_Detection)
 
-2016: [The Politics of Wikipedia](The_Politics_of_Wikipedia "wikilink")
+2016: [The Politics of Wikipedia](The_Politics_of_Wikipedia)
 
 ### 2020
 
 project: [Ethical Surgery
-Assistant](Ethical_Surgery_Assistant "wikilink")
+Assistant](Ethical_Surgery_Assistant)
 
 Additional contact in 2019 - Francine Ganter Restrepo
 <francine@dovetailed.io>
@@ -45,9 +45,9 @@ AI agony aunt
 
 ### 2016
 
-[Reducing food waste with IoT](Reducing_food_waste_with_IoT "wikilink")
+[Reducing food waste with IoT](Reducing_food_waste_with_IoT)
 
-[Edible Lego](Edible_Lego "wikilink")
+[Edible Lego](Edible_Lego)
 
 ### earlier
 

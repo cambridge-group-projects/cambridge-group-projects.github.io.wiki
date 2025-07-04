@@ -1,5 +1,5 @@
  
-Contact: David Hardcastle [Amazon](Amazon "wikilink")
+Contact: David Hardcastle [Amazon](Amazon)
 <dhardcas@amazon.co.uk>
 
 The Citizens Advice Bureau is an organisation that helps people find

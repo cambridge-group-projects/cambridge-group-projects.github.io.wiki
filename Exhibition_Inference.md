@@ -1,6 +1,6 @@
  
 Client: Neta Spiro, [Royal College of
-Music](Royal_College_of_Music "wikilink") <neta.spiro@rcm.ac.uk>
+Music](Royal_College_of_Music) <neta.spiro@rcm.ac.uk>
 
 The Royal College of Music Museum has one of the richest collections of
 music-related objects in the UK and Europe, spanning over 500 years of

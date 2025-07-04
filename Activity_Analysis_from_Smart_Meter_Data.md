@@ -1,5 +1,5 @@
  
-Client: José Alcalá, [Informetis](Informetis "wikilink")
+Client: José Alcalá, [Informetis](Informetis)
 <jose.alcala@informetis.com>
 
 A rapidly aging population means assisted living is fast becoming a

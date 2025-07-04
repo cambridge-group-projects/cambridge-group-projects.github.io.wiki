@@ -1,5 +1,5 @@
  
-Contact: Michael Gifford, [NIAB](NIAB "wikilink")
+Contact: Michael Gifford, [NIAB](NIAB)
 <Michael.Gifford@niab.com>
 
 Models to optimise potato crop production forecast yield and schedule

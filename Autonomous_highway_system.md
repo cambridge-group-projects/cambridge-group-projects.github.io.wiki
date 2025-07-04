@@ -1,5 +1,5 @@
  
-Client: Jan Kis, [IMC](IMC "wikilink") <jan.kis@imc.com>
+Client: Jan Kis, [IMC](IMC) <jan.kis@imc.com>
 
 Highway congestion is a never ending problem. One way to increase the
 throughput of the highway is to group vehicles into platoons to shorten

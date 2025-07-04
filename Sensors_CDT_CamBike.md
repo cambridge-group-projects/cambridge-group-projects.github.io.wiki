@@ -3,9 +3,9 @@ Johanna - js2303@cam.ac.uk
 
 Lorena Gordillo-Dagallier <lmg53@cam.ac.uk>
 
-Propose [Clean Cycle](Clean_Cycle "wikilink"), but probably with client
-from [ARM](ARM "wikilink"), arranged by [Centre for Global
-Equality](Centre_for_Global_Equality "wikilink")
+Propose [Clean Cycle](Clean_Cycle), but probably with client
+from [ARM](ARM), arranged by [Centre for Global
+Equality](Centre_for_Global_Equality)
 
 \- Path-finding algorithm for the least polluted route
 

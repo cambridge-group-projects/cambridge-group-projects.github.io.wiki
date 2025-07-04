@@ -1,5 +1,5 @@
  
-Client: Julian Godding, [Gardin](Gardin "wikilink")
+Client: Julian Godding, [Gardin](Gardin)
 <j.godding@gardin.co.uk>
 
 Plant leaves are anatomically complex but can be structured in ways to

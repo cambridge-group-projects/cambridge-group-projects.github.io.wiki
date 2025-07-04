@@ -1,5 +1,5 @@
  
-Contact: Vaiva Kalnikaitė, [Dovetailed](Dovetailed "wikilink")
+Contact: Vaiva Kalnikaitė, [Dovetailed](Dovetailed)
 <vaiva@dovetailed.io>
 
 More than 15 million GP appointments are missed annually, costing the

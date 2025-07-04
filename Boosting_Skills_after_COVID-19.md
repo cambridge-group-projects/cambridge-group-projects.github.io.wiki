@@ -1,5 +1,5 @@
  
-Client: Sherry Coutu, [Digital Boost](Digital_Boost "wikilink")
+Client: Sherry Coutu, [Digital Boost](Digital_Boost)
 <sherryleighcoutu@gmail.com>
 
 Digital Boost is an online learning platform to help people who work for

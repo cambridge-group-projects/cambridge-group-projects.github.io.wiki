@@ -1,5 +1,5 @@
  
-Client: Edward Ashton, [Frontier](Frontier "wikilink")
+Client: Edward Ashton, [Frontier](Frontier)
 <eashton@frontier.co.uk>
 
 Procedural landscape generators are often used in videogames, for

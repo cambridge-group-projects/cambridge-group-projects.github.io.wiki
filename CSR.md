@@ -1,7 +1,7 @@
  
 Contact: Nicolas Graube <Nicolas.Graube@csr.com>
 
-[Location-based teaching](Location-based_teaching "wikilink")
+[Location-based teaching](Location-based_teaching)
 
 iBeacons/Bluetooth4 beacons are now being deployed in public, retail,
 and office spaces and offer the opportunity for micro-location

@@ -7,7 +7,7 @@ group design project teams.
 We will work with you to define a reasonably open-ended one-paragraph
 design brief, in a technical and business area that interests you. For
 more information, see [What makes a good
-project](What_makes_a_good_project "wikilink")?
+project](What_makes_a_good_project)?
 
 We collect potential project ideas in September or earlier, and the
 design briefs are finalised in October. Projects are pitched to students
@@ -52,7 +52,7 @@ must be copied to the course administrators.
 Although we use the term "client" to describe this mentoring
 relationship, no payment is involved, and the projects involve no formal
 transfer of intellectual property. Some further detail is provided in
-the page on [Intellectual property](Intellectual_property "wikilink")
+the page on [Intellectual property](Intellectual_property)
 
 As an undergraduate course, the group projects do not have a research
 budget for special equipment, compute resource or data licenses. We

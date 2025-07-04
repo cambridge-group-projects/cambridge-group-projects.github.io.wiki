@@ -1,5 +1,5 @@
  
-Client: Thomas White, [BioRISC](BioRISC "wikilink") <tbw27@cam.ac.uk>
+Client: Thomas White, [BioRISC](BioRISC) <tbw27@cam.ac.uk>
 
 Many published descriptions of conservation projects contain information
 about the actions that were taken, what they cost, and how effective the

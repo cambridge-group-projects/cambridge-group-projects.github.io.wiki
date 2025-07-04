@@ -1,5 +1,5 @@
  
-Client: Richard Watts, [Kynesim](Kynesim "wikilink")
+Client: Richard Watts, [Kynesim](Kynesim)
 <rrw@semiramis.org.uk>
 
 Everybody has a different approach to organising email and documents,

@@ -1,5 +1,5 @@
  
-Javier Gonzalez Hernandez, [Amazon](Amazon "wikilink")
+Javier Gonzalez Hernandez, [Amazon](Amazon)
 <gojav@amazon.co.uk>
 
 Machine Learning researchers often try multiple configurations of

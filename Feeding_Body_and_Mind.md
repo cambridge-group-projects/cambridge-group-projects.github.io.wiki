@@ -1,5 +1,5 @@
  
-Contact: David Sharp, [Ocado](Ocado "wikilink")
+Contact: David Sharp, [Ocado](Ocado)
 <david.sharp@ocado.com>
 
 As reported in the media, lack of proper nutrition is a particular

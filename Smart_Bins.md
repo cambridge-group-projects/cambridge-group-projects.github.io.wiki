@@ -1,5 +1,5 @@
  
-Client: t.b.c. [IMC](IMC "wikilink")
+Client: t.b.c. [IMC](IMC)
 
 To help people become more sustainable, we would like to give them
 insights in their waste production. Your task is to develop a smart

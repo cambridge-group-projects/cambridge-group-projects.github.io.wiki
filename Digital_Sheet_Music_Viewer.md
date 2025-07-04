@@ -1,6 +1,6 @@
  
 Client: Andrew Knights, [Cambridge
-Consultants](Cambridge_Consultants "wikilink")
+Consultants](Cambridge_Consultants)
 <andrew.knights@cambridgeconsultants.com>
 
 A musical score is in effect a single line of n bars. Lines, pages, and

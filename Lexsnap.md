@@ -1,7 +1,7 @@
  
 Client: Tetiana Bersheda <tetiana@lexsnap.com>
 
-Perhaps: [LawBot](LawBot "wikilink")
+Perhaps: [LawBot](LawBot)
 
 ## proposal
 

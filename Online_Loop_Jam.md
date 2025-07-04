@@ -1,5 +1,5 @@
  
-David Russell, [The Fusion Works](The_Fusion_Works "wikilink")
+David Russell, [The Fusion Works](The_Fusion_Works)
 <david@thefusionworks.com>
 
 While many activities in Cambridge have transferred reasonably smoothly

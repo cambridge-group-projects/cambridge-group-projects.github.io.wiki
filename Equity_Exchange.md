@@ -1,5 +1,5 @@
  
-Client: Matt Johnson, [Frontier](Frontier "wikilink")
+Client: Matt Johnson, [Frontier](Frontier)
 (mjohnson@frontier.co.uk).
 
 The crowd-funding proposition (e.g. Kickstarter) is simple - give us

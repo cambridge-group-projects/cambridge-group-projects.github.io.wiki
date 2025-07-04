@@ -3,7 +3,7 @@ Contact: "Allen, Louise" <louise.allen@addenbrookes.nhs.uk>
 
 ### 2016 agreed
 
-[Eye-Tests on Demand](Eye-Tests_on_Demand "wikilink")
+[Eye-Tests on Demand](Eye-Tests_on_Demand)
 
 Louise notes: If the test is to be useful in clinical practice the
 matching process is important a 50/50 chance of getting the correct

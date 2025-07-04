@@ -1,6 +1,6 @@
  
 Client: Camille Polkownik, [Hamilton Kerr
-Institute](Hamilton_Kerr_Institute "wikilink") <cp574@cam.ac.uk>
+Institute](Hamilton_Kerr_Institute) <cp574@cam.ac.uk>
 
 Painting conservators at the Hamilton Kerr Institute often identify
 pigment substances in paint by analysing microscope images. They need a

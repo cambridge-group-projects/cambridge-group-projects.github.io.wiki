@@ -1,6 +1,6 @@
  
 Client: Vince Darley, [King Digital
-Entertainment](King_Digital_Entertainment "wikilink")
+Entertainment](King_Digital_Entertainment)
 <Vince.Darley@king.com>
 
 There has been a lot of recent publicity about the success of CST

@@ -1,6 +1,6 @@
  
 Client: Abraham Martin, [University Information
-Services](University_Information_Services "wikilink")
+Services](University_Information_Services)
 <amc203@cam.ac.uk>
 
 Many University systems used by Cambridge students can be extended using

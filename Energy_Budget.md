@@ -1,5 +1,5 @@
  
-Yuichi Abe, [Informetis](Informetis "wikilink")
+Yuichi Abe, [Informetis](Informetis)
 <yuichi.abe@informetis.com>
 
 Shops don’t take your money without asking, so why should your home

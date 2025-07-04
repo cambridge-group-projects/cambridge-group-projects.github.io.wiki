@@ -1,5 +1,5 @@
  
-Contact: Matthew Hayes, [UMZC](UMZC "wikilink") <mph51@cam.ac.uk>
+Contact: Matthew Hayes, [UMZC](UMZC) <mph51@cam.ac.uk>
 
 The University's Museum of Zoology (UMZC) stores over two million
 specimens, were collected over 200 years by naturalists including

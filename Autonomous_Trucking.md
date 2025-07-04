@@ -1,6 +1,6 @@
  
 Client: Arlen Anderson, [Ab Initio
-Software](Ab_Initio_Software "wikilink") <arley@abinitio.com>
+Software](Ab_Initio_Software) <arley@abinitio.com>
 
 Autonomous vehicles are likely a wave of the future. A lot of effort is
 going into automating the control of individual vehicles to provide a

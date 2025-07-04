@@ -1,5 +1,5 @@
  
-Client: Tim Jones, [Computer Lab](Computer_Lab "wikilink")
+Client: Tim Jones, [Computer Lab](Computer_Lab)
 <timothy.jones@cl.cam.ac.uk>
 
 Finding supervisors for courses is difficult. The CL runs a wiki where

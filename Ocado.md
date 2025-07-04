@@ -1,7 +1,7 @@
  
 Contact: David Sharp <david.sharp@ocado.com>
 
-2020 project: [Feeding Body and Mind](Feeding_Body_and_Mind "wikilink")
+2020 project: [Feeding Body and Mind](Feeding_Body_and_Mind)
 
 I have heard on the media that there are UK school children who don’t
 get enough to eat during the day because they are not eligible for free
@@ -58,5 +58,5 @@ robot projects, rather than stimulated. Last year we had to cancel the
 following two projects for lack of interest, despite the fact that they
 both seemed fairly entertaining to me:
 
-- [Visual Pick and Place](Visual_Pick_and_Place "wikilink")
-- [Robot Death Watch](Robot_Death_Watch "wikilink")
+- [Visual Pick and Place](Visual_Pick_and_Place)
+- [Robot Death Watch](Robot_Death_Watch)

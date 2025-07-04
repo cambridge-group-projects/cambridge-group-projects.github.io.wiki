@@ -24,4 +24,4 @@ trucks (e.g. maximum rate of acceleration/deceleration).
 
 Potential Client: Arley Anderson
 
-2021 project: [Crossing the Bubbles](Crossing_the_Bubbles "wikilink")
+2021 project: [Crossing the Bubbles](Crossing_the_Bubbles)

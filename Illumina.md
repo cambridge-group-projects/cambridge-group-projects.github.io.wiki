@@ -1,7 +1,7 @@
  
 ## 2016 proposal
 
-[Citizen Science for Cancer](Citizen_Science_for_Cancer "wikilink")
+[Citizen Science for Cancer](Citizen_Science_for_Cancer)
 
 ### earlier suggestions
 
@@ -47,12 +47,12 @@ potential translations into a game setting.
 
 ## 2014 project (prize winner)
 
-- [Evolve a Pet](Evolve_a_Pet "wikilink")
+- [Evolve a Pet](Evolve_a_Pet)
 
 ## earlier suggestions
 
-- [CheckMate](CheckMate "wikilink")
+- [CheckMate](CheckMate)
 
 <!-- -->
 
-- [Genomes are fun!](Genomes_are_fun! "wikilink")
+- [Genomes are fun!](Genomes_are_fun!)

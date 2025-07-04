@@ -1,5 +1,5 @@
  
-Client: Michael Elliott (provisional) [JPMorgan](JPMorgan "wikilink")
+Client: Michael Elliott (provisional) [JPMorgan](JPMorgan)
 <Michael.Elliott@jpmorgan.com>
 
 Many charities rely on volunteer networks, but small local charities

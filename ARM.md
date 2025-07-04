@@ -16,12 +16,12 @@ invitation
 
 federico.garzadeleon@arm.com has been discussing volunteer work on
 digital projects at the [Fitzwilliam
-Museum](Fitzwilliam_Museum "wikilink"), and would like to see a group
+Museum](Fitzwilliam_Museum), and would like to see a group
 project on a related topic.
 
 ## 2019
 
-Following discussion led to [AI Chef](AI_Chef "wikilink") with client
+Following discussion led to [AI Chef](AI_Chef) with client
 Isabella.Gottardi@arm.com
 
 Around 466 million people in the world, including 34 million children
@@ -131,7 +131,7 @@ Contact in 2015: Dominic Vergine <Dominic.Vergine@arm.com>
 
 'Lee Smith' <Lee.Smith@arm.com>
 
-[Intensive Care for Ebola](Intensive_Care_for_Ebola "wikilink")
+[Intensive Care for Ebola](Intensive_Care_for_Ebola)
 
 One of the major challenges in Ebola outbreak regions is information
 management. Most patient care is done by people with neither medical or
@@ -148,7 +148,7 @@ mechanisms to feed data back to international coordination bodies such
 as the World Health Organisation.
 
 [Online Identity for the Base of the
-Pyramid](Online_Identity_for_the_Base_of_the_Pyramid "wikilink")
+Pyramid](Online_Identity_for_the_Base_of_the_Pyramid)
 
 Initiatives such as Girl Effect and Africa's Voices provide new content
 channels for the poorest people in developing countries to gain a
@@ -161,7 +161,7 @@ network infrastructure, content propagation if servers aren't powered up
 technical expertise may be limited, but who will be empowered by gaining
 new skills.
 
-[Wild Pet Science](Wild_Pet_Science "wikilink")
+[Wild Pet Science](Wild_Pet_Science)
 
 Children are often strong supporters of wildlife conservation, but also
 have pets of their own. The goal of this project is to help them engage

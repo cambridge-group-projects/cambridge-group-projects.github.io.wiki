@@ -1,5 +1,5 @@
  
-Client: Richard Watts, [BigPay](BigPay "wikilink")
+Client: Richard Watts, [BigPay](BigPay)
 <richard@bigpayme.com> or James Hinshelwood
 
 Routine financial responsibilities can be more pleasant if a small

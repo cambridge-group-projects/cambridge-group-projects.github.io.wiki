@@ -1,5 +1,5 @@
  
-Client: Adam Durant, [Satavia](Satavia "wikilink") -
+Client: Adam Durant, [Satavia](Satavia) -
 <adam.durant@satavia.com>
 
 Local company Satavia helps airlines and aircraft engine manufacturers

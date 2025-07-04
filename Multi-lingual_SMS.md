@@ -1,5 +1,5 @@
  
-Client: Robert Catherall, [ARM](ARM "wikilink")
+Client: Robert Catherall, [ARM](ARM)
 <Robert.Catherall@arm.com>
 
 Services such as Google Translate are a useful tool for global languages

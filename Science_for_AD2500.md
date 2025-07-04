@@ -1,6 +1,6 @@
  
 Client: Chris Fell, [Cambridge University
-Press](Cambridge_University_Press "wikilink") <cfell@cambridge.org>
+Press](Cambridge_University_Press) <cfell@cambridge.org>
 
 Everyone knows that peer-reviewed publication is the gold standard for
 scientific facts. But it is too slow for the millennial generation, who

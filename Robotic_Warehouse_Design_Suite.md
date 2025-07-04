@@ -1,5 +1,5 @@
  
-Contact: Oliver Powell, [Frontier](Frontier "wikilink")
+Contact: Oliver Powell, [Frontier](Frontier)
 <opowell@frontier.co.uk>
 
 Online shopping is taking over the world! A current growth area is the

@@ -1,6 +1,6 @@
  
 Client: Andy Fawkes, [Bohemia Interactive
-Simulations](Bohemia_Interactive_Simulations "wikilink")
+Simulations](Bohemia_Interactive_Simulations)
 <andy.fawkes@bisimulations.com>
 
 Too many cyclists are injured or killed by collisions with trucks and

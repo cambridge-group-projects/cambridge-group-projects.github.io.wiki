@@ -1,6 +1,6 @@
  
 2023 project: [Physical Computing for
-Beginners](Physical_Computing_for_Beginners "wikilink")
+Beginners](Physical_Computing_for_Beginners)
 
 For 2024, Tracy suggested contacting Marc Scott: marc@raspberrypi.org
 

@@ -1,5 +1,5 @@
  
-Client: Yuichi Abe, [Informetis](Informetis "wikilink")
+Client: Yuichi Abe, [Informetis](Informetis)
 <yuichi.abe@informetis.com>
 
 Although electricity generation in the UK relies increasingly on

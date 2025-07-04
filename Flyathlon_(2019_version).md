@@ -1,6 +1,6 @@
  
 Client: Jennifer Border, [British Trust for
-Ornithology](British_Trust_for_Ornithology "wikilink")
+Ornithology](British_Trust_for_Ornithology)
 <jennifer.border@bto.org>
 
 Major sporting events such as marathons and triathlons often raise funds

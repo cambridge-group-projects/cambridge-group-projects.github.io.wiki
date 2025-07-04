@@ -1,7 +1,7 @@
  
 Harry.Collard@thehutgroup.com
 
-[Retail Startup Automator](Retail_Startup_Automator "wikilink")
+[Retail Startup Automator](Retail_Startup_Automator)
 
 Previous discussion:
 
@@ -31,6 +31,6 @@ novelty.
 Previous years:
 
 2014: [Purchase Abandonment
-Predictor](Purchase_Abandonment_Predictor "wikilink")
+Predictor](Purchase_Abandonment_Predictor)
 
-[Buying Pattern Prediction](Buying_Pattern_Prediction "wikilink")
+[Buying Pattern Prediction](Buying_Pattern_Prediction)

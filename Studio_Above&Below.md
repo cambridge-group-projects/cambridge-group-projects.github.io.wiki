@@ -1,12 +1,12 @@
  
-Introduced by [Collusion](Collusion "wikilink")
+Introduced by [Collusion](Collusion)
 
 Daria Jelonek <daria.jelonek@network.rca.ac.uk>,
 daria@studioaboveandbelow.com
 
 and perry@studioaboveandbelow.com
 
-Final version: [West Augmentation](West_Augmentation "wikilink")
+Final version: [West Augmentation](West_Augmentation)
 
 Alan's suggestion:
 

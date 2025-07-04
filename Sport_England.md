@@ -1,5 +1,5 @@
  
-Developed with [Microsoft](Microsoft "wikilink") - contact
+Developed with [Microsoft](Microsoft) - contact
 Matthew.Smith@Microsoft.com
 
 Deriving health benefits from open data

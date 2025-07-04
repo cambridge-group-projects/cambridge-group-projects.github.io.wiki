@@ -1,5 +1,5 @@
  
-Client: Dominic Nancekievill, [G-Research](G-Research "wikilink")
+Client: Dominic Nancekievill, [G-Research](G-Research)
 <Dominic.Nancekievill@gresearch.co.uk>
 
 In today’s world of high frequency trading, understanding the rapidly
@@ -136,4 +136,4 @@ After these messages, the order book would look like this:
 `Bid 200 @ £2.23 (This is what’s left of my order)`
 `Bid 2500 @ £2.17`
 
-[Category:Raspberry Pi](Category:Raspberry_Pi "wikilink")
+[Category:Raspberry Pi](Category:Raspberry_Pi)

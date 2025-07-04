@@ -53,7 +53,7 @@ arable farming in the East of England. Is there potential to use crop
 imaging for crowd-sourced deployment of human resources in harvesting,
 packing and distribution?
 
-### Confirmed 2021 project: [Virtual Agronomist](Virtual_Agronomist "wikilink")
+### Confirmed 2021 project: [Virtual Agronomist](Virtual_Agronomist)
 
 Background:
 
@@ -95,9 +95,9 @@ interesting challenge.
 ### 2020 projects
 
 - [Automating Crop Canopy Data Collection for Crop
-  Management](Automating_Crop_Canopy_Data_Collection_for_Crop_Management "wikilink")
+  Management](Automating_Crop_Canopy_Data_Collection_for_Crop_Management)
 - [Collecting Farm-sourced Data on Pest and Disease
-  Pressure](Collecting_Farm-sourced_Data_on_Pest_and_Disease_Pressure "wikilink")
+  Pressure](Collecting_Farm-sourced_Data_on_Pest_and_Disease_Pressure)
 
 NIAB is the UK’s leading Crop Science research centre. Within our
 portfolio of research we develop digital models to describe and predict

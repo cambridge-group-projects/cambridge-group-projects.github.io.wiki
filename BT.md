@@ -505,8 +505,8 @@ Contacts: fraser.burton@bt.com
 
 Projects proceeding:
 
-- [Multi-touch Conference](Multi-touch_Conference "wikilink")
-- [Money World](Money_World "wikilink")
+- [Multi-touch Conference](Multi-touch_Conference)
+- [Money World](Money_World)
 
 ### original suggestions
 
@@ -547,7 +547,7 @@ and implement it. Finally, you will need to design and run usability
 tests of your idea to assess whether it has potential.
 
 Project 3: [Novel interactive data visualisations and UI
-demo](Novel_interactive_data_visualisations_and_UI_demo "wikilink")
+demo](Novel_interactive_data_visualisations_and_UI_demo)
 
 Ben Azvine
 
@@ -569,6 +569,6 @@ as relatedness in a single or multiple category).
 Contacts: paul.reid@bt.com james.mistry@bt.com oliver.newbury@bt.com
 
 Final project was: [Terabyte threat
-analysis](Terabyte_threat_analysis "wikilink")
+analysis](Terabyte_threat_analysis)
 
 Original introduction via Calum Eadie
