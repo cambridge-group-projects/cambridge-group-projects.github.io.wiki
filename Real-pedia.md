@@ -1,3 +1,4 @@
+ 
 Client: Sandi Toksvig, Mappa Mundi project
 
 The training data for AI large language models mixes up Wikipedia

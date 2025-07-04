@@ -1,3 +1,4 @@
+ 
 Has been offered to [Collusion](Collusion "wikilink")
 
 Some people find it easier to express emotion with emojis than with

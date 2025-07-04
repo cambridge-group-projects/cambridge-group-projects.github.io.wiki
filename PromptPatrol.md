@@ -1,3 +1,4 @@
+ 
 Client: Mick Vermeulen, IMC <Mick.Vermeulen@imc.com>
 
 Language models like ChatGPT and Claude.ai are becoming increasingly

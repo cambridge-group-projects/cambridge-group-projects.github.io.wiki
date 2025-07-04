@@ -1,3 +1,4 @@
+ 
 Client: Jan Kis, [IMC](IMC "wikilink") <Jan.Kis@imc.nl>
 
 The digital currency Bitcoin uses a block chain distributed database to

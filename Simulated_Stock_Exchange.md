@@ -1,3 +1,4 @@
+ 
 Client: Piers Thompson <piers.thompson@baml.com>
 
 Almost all stock trading is now done by algorithms. Early profits have

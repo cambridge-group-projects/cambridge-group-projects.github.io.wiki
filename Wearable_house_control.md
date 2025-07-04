@@ -1,3 +1,4 @@
+ 
 Client: William Bakker, [IMC](IMC "wikilink") <william.bakker@imc.com>
 
 In recent years, smart IOT hardware has become mainstream and

@@ -1,3 +1,4 @@
+ 
 Client: Nicholas Hellawell <Nicholas.hellawell@tiscali.co.uk>
 
 Many home appliances would be perfectly usable by visually impaired

@@ -1,3 +1,4 @@
+ 
 Client: Pablo Garcia, Art Institute of Chicago <pgarci@artic.edu>
 
 The ancestors of computer graphics, in the 18th and 19th centuries, used

@@ -1,3 +1,4 @@
+ 
 Client: Gregory Hargraves, Paige Braille <greg@paigebraille.com>
 
 David MacKay’s Dasher was a radical predictive text system where a

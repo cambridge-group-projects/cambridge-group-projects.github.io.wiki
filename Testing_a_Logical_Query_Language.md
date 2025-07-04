@@ -1,3 +1,4 @@
+ 
 Contact: Joshua Send, [Grakn Labs](Grakn_Labs "wikilink")
 <joshua@grakn.ai>; Kasper Piskorski, [Grakn
 Labs](Grakn_Labs "wikilink") <kasper@grakn.ai>

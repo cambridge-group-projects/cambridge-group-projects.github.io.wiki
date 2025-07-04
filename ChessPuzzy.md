@@ -1,3 +1,4 @@
+ 
 Client: Murad Abdulla, IMC <murad.abdulla@imc.com>
 
 This challenge is to create a tool that generates chess puzzles (e.g.,

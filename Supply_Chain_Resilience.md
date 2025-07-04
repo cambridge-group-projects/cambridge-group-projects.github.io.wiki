@@ -1,3 +1,4 @@
+ 
 Client: Murad Abdulla, IMC <murad.abdulla@imc.com>
 
 Events such as the Covid pandemic and the Ukraine-Russia war highlight
