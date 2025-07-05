@@ -31,20 +31,17 @@ For the 2024/25 group projects, three teams were awarded group project awards.
     guarantee that these projects will be offered to students, either in the
     form described here, or at all.
 
-## Intellectual property
+## General Information about our Group Projects
 
-Notes on [Intellectual property](Intellectual_property)
+- [Intellectual Property](Intellectual_property)
 
-## Client briefing
+- [Logistics for Clients](Logistics_for_Clients)
 
-Information on [Logistics for Clients](Logistics_for_Clients)
+- [Information for Students, and Course History](http://www.cl.cam.ac.uk/teaching/group-projects)
 
-Information for students, and course history:
-<http://www.cl.cam.ac.uk/teaching/group-projects>
+- [Information for Cambridge "Directors of Studies"](Directors_of_Studies)
 
-Information for [Directors of Studies](Directors_of_Studies)
-
-Information for the [Coordinators](Coordinators)
+- [Information for the Group Project Coordinators](Coordinators)
 
 ## Management timetable for 2025
 
