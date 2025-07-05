@@ -226,91 +226,75 @@ Final [2025 list](2025_list)
 
 ## Archived records of previous years
 
-- [2025 list](2025_list) of design briefs and playlist of
-  video presentations (YouTube):
-  <https://www.youtube.com/playlist?list=PLstyePOvf2d1HSBklMXWbdLd_4T2X8pIT>
-- [2024 list](2024_list) of design briefs and playlist of
-  video presentations (YouTube):
-  <https://www.youtube.com/watch?v=zeCRJYL3suw&list=PLstyePOvf2d3jOfc6j8cG7CmmVD6LyMe_>
-- [2023 list](2023_list) of design briefs and playlist of
-  video presentations (YouTube):
-  <https://www.youtube.com/watch?v=WcITCNXbEzM&list=PLstyePOvf2d2ZvC92BQkpR6WiaiROytev>
-- [2022 list](2022_list) of design briefs, [2022 - final list
-  of clients](2022_-_final_list_of_clients) and playlist:
-  <https://www.youtube.com/watch?v=9xs5f6csNiQ&list=PLstyePOvf2d3oPJOBgNoeA-aPA7lhUIGS>
-- [2021 list](2021_list) of design briefs, [2021 - final list
-  of clients](2021_-_final_list_of_clients) and playlist:
-  <https://www.youtube.com/watch?v=Wf7zOcZCRTo&list=PLstyePOvf2d2o9O_K3GEY3wAtbqkkYjPm>
-- [2020 list](2020_list) of design briefs, [2020 - final list
-  of clients](2020_-_final_list_of_clients) (presentations
-  disrupted by Covid-19 - no video). Student briefing booklet 2020:
-  <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1920.pdf>
-- [2019 list](2019_list) of design briefs, [2019 - final list
-  of clients](2019_-_final_list_of_clients), briefing booklet
-  <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1819.pdf>,
-  playlist:
-  <https://youtube.com/playlist?list=PLstyePOvf2d39LYQ3YBcdWUdREimYF8e4&si=RHH_jzctWiQchuH8>
+=== "2025"
+    [Design briefs](2025_list)
 
-<!-- -->
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=y3ScrljJKGPnPOFt&amp;list=PLstyePOvf2d1HSBklMXWbdLd_4T2X8pIT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-- Student briefing booklet 2018:
-  <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1718.pdf>
-- Playlist of video presentations (YouTube):
-  <https://youtube.com/playlist?list=PLstyePOvf2d0H15TwI6kEZb38ucaUDshQ&si=fS8uf8Db3PjqguBf>
-- [2018 list](2018_list) of design briefs
-- [2018 - final list of
-  clients](2018_-_final_list_of_clients)
+=== "2024"
+    [Design briefs](2024_list) 
+    
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=xz9xVwFrww2yms8-&amp;list=PLstyePOvf2d3jOfc6j8cG7CmmVD6LyMe_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-<!-- -->
+=== "2023"
+    [Design briefs](2023_list) 
+    
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=Jkz7wVIPDfVFnuuZ&amp;list=PLstyePOvf2d2ZvC92BQkpR6WiaiROytev" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-- Student briefing booklet 2017:
-  <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1617.pdf>
-- Playlist of video presentations (YouTube):
-  <https://youtube.com/playlist?list=PLstyePOvf2d0fbeximiXyWR2gB5KjjjE6&si=dQHg-NFFqSafdtek>
-- [2017 list](2017_list) of design briefs
-- [2017 - final list of
-  clients](2017_-_final_list_of_clients)
+=== "2022"
+    [Design briefs](2022_list), [Final list of clients](2022_-_final_list_of_clients)
 
-<!-- -->
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=Jkz7wVIPDfVFnuuZ&amp;list=PLstyePOvf2d2ZvC92BQkpR6WiaiROytev" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-- Student briefing booklet 2016:
-  <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1516.pdf>
-- Video of presentations:
-  <https://www.youtube.com/watch?v=oxcEQE4FigU&list=PLstyePOvf2d2QbiVFI4naska1n4G0fhSW>
-- [2016 list](2016_list) of design briefs
-- [2016 - final list of
-  clients](2016_-_final_list_of_clients)
+=== "2021"
+    [Design briefs](2021_list), [Final list of clients](2021_-_final_list_of_clients) and playlist:
 
-<!-- -->
+    https://www.youtube.com/watch?v=Wf7zOcZCRTo&list=PLstyePOvf2d2o9O_K3GEY3wAtbqkkYjPm
 
-- Student briefing booklet 2015:
-  <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1415.pdf>
-- Video of presentations:
-  <https://www.youtube.com/playlist?list=PLstyePOvf2d0cPplAB3DxHoaJC6hTYomP>
-- [2015 list](2015_list) of design briefs
-- [2015 - final list of
-  clients](2015_-_final_list_of_clients)
+=== "2020"
+    [Design briefs](2020_list), [Final list of clients](2020_-_final_list_of_clients), [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1920.pdf)
 
-<!-- -->
+    (presentations disrupted by Covid-19 - no video).
 
-- Student briefing booklet 2014:
-  <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1314.pdf>
-- Video of presentations:
-  <https://www.youtube.com/playlist?list=PLstyePOvf2d2A3vWW4DkEGIAUIm4T0fg6>
-- [2014 - final list of design
-  briefs](2014_-_final_list_of_design_briefs)
-- [2014 - final list of
-  clients](2014_-_final_list_of_clients)
+=== "2019"
+    [Design briefs](2019_list), [Final list of clients](2019_-_final_list_of_clients), [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1819.pdf)
 
-<!-- -->
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=63bzsXlZvCeU2Yrf&amp;list=PLstyePOvf2d39LYQ3YBcdWUdREimYF8e4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-- Student briefing booklet 2013:
-  <http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1213.pdf>
-- Video of presentations: <http://www.sms.cam.ac.uk/collection/1435486>
-- [2013 - final list of design
-  briefs](2013_-_final_list_of_design_briefs)
-- [2013 - final list of
-  clients](2013_-_final_list_of_clients)
+=== "2018"
+    [Design briefs](2018_list), [Final list of clients](2018_-_final_list_of_clients), 
+    [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1718.pdf)
+
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=63bzsXlZvCeU2Yrf&amp;list=PLstyePOvf2d39LYQ3YBcdWUdREimYF8e4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "2017"
+    [Design briefs](2017_list), [Final list of clients](2017_-_final_list_of_clients), [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1617.pdf)
+
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=rmRd86vSgXvRA_Vk&amp;list=PLstyePOvf2d0fbeximiXyWR2gB5KjjjE6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "2016"
+    [Design briefs](2016_list), [Final list of clients](2016_-_final_list_of_clients), [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1516.pdf)
+
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=P3Vy5jZsf8SaSDOe&amp;list=PLstyePOvf2d2QbiVFI4naska1n4G0fhSW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "2015"
+    [Design briefs](2015_list), [Final list of clients](2015_-_final_list_of_clients), [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1415.pdf)
+
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=P6xyZ2jBQzaoOuMO&amp;list=PLstyePOvf2d0cPplAB3DxHoaJC6hTYomP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "2014"
+    [Design briefs](2014_-_final_list_of_design_briefs),
+    [Final list of clients](2014_-_final_list_of_clients)
+    [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1314.pdf)
+
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=1joGQlbTBsY4EZGj&amp;list=PLstyePOvf2d2A3vWW4DkEGIAUIm4T0fg6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "2013"
+    [Design briefs](2013_-_final_list_of_design_briefs),
+    [Final list of clients](2013_-_final_list_of_clients),
+    [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1213.pdf)
+
+    [Video of presentations](http://www.sms.cam.ac.uk/collection/1435486)
 
 ## Projects that have been offered, but not assigned to groups
 
