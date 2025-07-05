@@ -1,10 +1,12 @@
  
 # Cambridge Computer Science Group Projects
 
-All content on this site has draft status, subject to confirmation by
-both group project coordinators and project clients. There is no
-guarantee that these projects will be offered to students, either in the
-form described here, or at all.
+!!! warning
+
+    All content on this site has draft status, subject to confirmation by
+    both group project coordinators and clients. There is no
+    guarantee that these projects will be offered to students, either in the
+    form described here, or at all.
 
 ## Intellectual property
 
