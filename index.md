@@ -43,22 +43,16 @@ For the 2024/25 group projects, three teams were awarded group project awards.
 
 - [Information for the Group Project Coordinators](Coordinators)
 
-## Management timetable for 2025
+## Group Project Design Briefs for 2026 (work in progress)
 
-Master timetable for the course:
-<https://www.cst.cam.ac.uk/teaching/part-ib/group-projects/important-dates>
+We are currently collecting design briefs for the 2025/2026 group project runs. If you are
+interested to participate as a client, read ["What makes a good project?"](What_makes_a_good_project).
+To put forward your project idea, get in touch with [Alan
+Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.grosser.science).
 
-## Work in progress - design briefs for 2026
+### Accepted design briefs (for 2026)
 
-Notes on: [What makes a good project](What_makes_a_good_project)?
-
-In 2026, we expect there will be ??? students, so ?? project teams (??
-teams of 6 and ?? teams of 5). We aim to advertise at least ?? design
-briefs, to allow for necessary cancellations.
-
-### Proposed design briefs for 2026
-
-1.  [Drawing Machines](Drawing_Machines)
+1. [Drawing Machines](Drawing_Machines)
 
 ### Candidates under discussion
 
