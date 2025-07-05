@@ -50,7 +50,7 @@ Master timetable for the course:
 
 ## Work in progress - design briefs for 2026
 
-Notes on: [What makes a goodproject](What_makes_a_good_project)?
+Notes on: [What makes a good project](What_makes_a_good_project)?
 
 In 2026, we expect there will be ??? students, so ?? project teams (??
 teams of 6 and ?? teams of 5). We aim to advertise at least ?? design
