@@ -71,14 +71,18 @@ participate, but it is not essential.
 
 A selection of presentations from previous years:
 
-- 2025:
-  <https://www.youtube.com/playlist?list=PLstyePOvf2d1HSBklMXWbdLd_4T2X8pIT>
-- 2024:
-  <https://www.youtube.com/watch?v=zeCRJYL3suw&list=PLstyePOvf2d3jOfc6j8cG7CmmVD6LyMe_>
-- 2023:
-  <https://www.youtube.com/watch?v=WcITCNXbEzM&list=PLstyePOvf2d2ZvC92BQkpR6WiaiROytev>
-- 2022:
-  <https://www.youtube.com/watch?v=9xs5f6csNiQ&list=PLstyePOvf2d3oPJOBgNoeA-aPA7lhUIGS>
+
+=== "2025"
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=2b6KKNHF35SLLzJP&amp;list=PLstyePOvf2d1HSBklMXWbdLd_4T2X8pIT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "2024"
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=nIKEoIs9QKHQwZyn&amp;list=PLstyePOvf2d3jOfc6j8cG7CmmVD6LyMe_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "2023"
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=nIKEoIs9QKHQwZyn&amp;list=PLstyePOvf2d3jOfc6j8cG7CmmVD6LyMe_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "2022"
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=XWSJZPHF-IV18vfo&amp;list=PLstyePOvf2d3oPJOBgNoeA-aPA7lhUIGS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Correspondence
 
