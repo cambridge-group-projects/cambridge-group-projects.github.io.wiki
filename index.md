@@ -8,6 +8,21 @@
     guarantee that these projects will be offered to students, either in the
     form described here, or at all.
 
+
+## 2025 Group Project Awards
+
+=== "Professional Achievement"
+
+     <iframe width="700" height="390" src="https://www.youtube-nocookie.com/embed/NlXt4iNB0Gs?si=JyDVYbfIpmEhIkxE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "Technical Achievement"
+
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/ZO0G3H1f1pc?si=LvDvjkcJ6BMAej65" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+=== "Better Future"
+
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/00o5FhKiWpg?si=KfM6CijSwmSqxhIS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## Intellectual property
 
 Notes on [Intellectual property](Intellectual_property)
