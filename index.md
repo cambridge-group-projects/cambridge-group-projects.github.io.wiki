@@ -1,14 +1,6 @@
  
 # Cambridge Computer Science Group Projects
 
-!!! warning
-
-    All content on this site has draft status, subject to confirmation by
-    both group project coordinators and clients. There is no
-    guarantee that these projects will be offered to students, either in the
-    form described here, or at all.
-
-
 ## 2025 Group Project Awards
 
 === "Professional Achievement"
@@ -22,6 +14,13 @@
 === "Better Future"
 
     <iframe width="700" height="390" src="https://www.youtube.com/embed/00o5FhKiWpg?si=KfM6CijSwmSqxhIS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+!!! warning
+
+    All content on this site has draft status, subject to confirmation by
+    both group project coordinators and clients. There is no
+    guarantee that these projects will be offered to students, either in the
+    form described here, or at all.
 
 ## Intellectual property
 
