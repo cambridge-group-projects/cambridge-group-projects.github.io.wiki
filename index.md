@@ -312,13 +312,6 @@ Final [2025 list](2025_list)
 - [2013 - final list of
   clients](2013_-_final_list_of_clients)
 
-## Selected design briefs from earlier years
-
-- [2010](2010)
-- [2009](2009)
-- [2008](2008)
-- [2006](2006)
-
 ## Projects that have been offered, but not assigned to groups
 
 The usual reason for cancelling a project is that the topic has not
