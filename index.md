@@ -1,5 +1,5 @@
  
-## Design Briefs for Cambridge University Computer Laboratory Group Design Projects 2025
+# Cambridge Computer Science Group Projects
 
 All content on this site has draft status, subject to confirmation by
 both group project coordinators and project clients. There is no
