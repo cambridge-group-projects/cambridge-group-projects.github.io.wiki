@@ -1,7 +1,16 @@
  
 # Cambridge Computer Science Group Projects
 
+
+Teams of Cambridge second year computer science students work every year to
+deliver a diverse set of projects. Each project is born from a design brief: an
+external client proposes a project title and a four-sentence project brief,
+meets with our students four times (or more), and our students as a team deliver
+a technical solution.
+
 ## 2025 Group Project Awards
+
+For the 2024/25 group projects, three teams were awarded group project awards.
 
 === "Professional Achievement"
 
