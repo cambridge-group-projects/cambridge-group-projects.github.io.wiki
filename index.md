@@ -4,7 +4,7 @@
 
 Teams of Cambridge second year computer science students work every year to
 deliver a diverse set of projects. Each project is born from a design brief: an
-external client proposes a project title and a four-sentence project brief,
+external client proposes a project title and a one-paragraph project brief,
 meets with our students four times (or more), and our students as a team deliver
 a technical solution.
 
