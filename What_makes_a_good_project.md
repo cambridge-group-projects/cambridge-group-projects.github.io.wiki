@@ -7,7 +7,7 @@ single project would be excessive. It is worth scanning some examples of
 design briefs from previous years: [2025](2025_list), [2024](2024_list),
 [2023](2023_list).
 
-## Technical challenge:
+## Technical challenge
 
 There should be a variety of technical challenges within each project,
 so that different members of the team can focus on different aspects. A
@@ -18,7 +18,7 @@ disappointment because the result is certain to perform poorly by
 comparison to the state of the art as achieved by well-funded teams of
 PhDs.
 
-## Business opportunity:
+## Business opportunity
 
 A novel product or business model is more interesting than a "me-too"
 idea. Business viability is a relatively low priority - anything with a
@@ -27,7 +27,7 @@ technical start-ups pivot from their initial pitch anyway, so we don't
 expect computer science students to achieve anything beyond a concept
 that attracts popular attention.
 
-## Human interest:
+## Human interest
 
 Many students appreciate the chance to think how the world can be
 improved through technology. We are happy to see students address
@@ -35,7 +35,7 @@ problems related to disability, inclusion, or economic and social
 inequality - either locally, nationally or globally (note that in some
 years, over 50% of our undergraduates come from outside the UK).
 
-## New technology:
+## New technology
 
 Almost all computer scientists are gadget freaks. They love to work with
 the latest hardware and systems, and those opportunities inspire some
