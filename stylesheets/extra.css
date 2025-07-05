@@ -1,0 +1,12 @@
+:root  > *  {
+  --md-primary-fg-color: #00BDB6;
+  --md-primary-fg-color--light: orange;
+  --md-primary-fg-color--dark:  orange;
+  --md-primary-bg-color:               white;
+  --md-primary-bg-color--light:        #D1F9F1;
+
+  --md-accent-fg-color:                 #DD3025;
+  --md-accent-fg-color--transparent:   green;
+  --md-accent-bg-color:                purple;
+  --md-accent-bg-color--light:         pink;    --md-hue: 225deg;
+}
