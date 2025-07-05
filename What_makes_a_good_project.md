@@ -54,7 +54,7 @@ willing to work on them. It's not always easy to see why these turned
 out to be unappealing, so may be no clear patterns, but at least these
 give some idea of what to avoid.
 
-<https://wiki.cam.ac.uk/cl-design-projects/Main_Page#Projects_that_have_been_offered.2C_but_not_assigned_to_groups>
+[Projects that have been offered but not assigned](/index#projects-that-have-been-offered-but-not-assigned-to-groups)
 
 After keeping that list for a few years, some emerging patterns would
 seem to be that: our students are not motivated by projects related to
