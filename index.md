@@ -59,7 +59,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - [Who Pays for Roads](Who_Pays_for_Roads)?
 - [Software Inconsistency
   Resolver](Software_Inconsistency_Resolver)
-- [Self-Driving Upgrade](Self-Driving Upgrade)
+- [Self-Driving Upgrade](Self-Driving-Upgrade)
 - [ARM](ARM)
 - [Frontier](Frontier)
 - Jack Ashby, Zoology museum
