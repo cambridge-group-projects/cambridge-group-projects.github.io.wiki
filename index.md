@@ -250,7 +250,7 @@ Final [2025 list](2025_list)
 === "2021"
     [Design briefs](2021_list), [Final list of clients](2021_-_final_list_of_clients) and playlist:
 
-    https://www.youtube.com/watch?v=Wf7zOcZCRTo&list=PLstyePOvf2d2o9O_K3GEY3wAtbqkkYjPm
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=j0wRt8EOCA9KMVTC&amp;list=PLstyePOvf2d2o9O_K3GEY3wAtbqkkYjPm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 === "2020"
     [Design briefs](2020_list), [Final list of clients](2020_-_final_list_of_clients), [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1920.pdf)
@@ -295,7 +295,7 @@ Final [2025 list](2025_list)
     [Final list of clients](2013_-_final_list_of_clients),
     [Student briefing booklet](http://www.cl.cam.ac.uk/teaching/group-projects/StudentBriefing_1213.pdf)
 
-    [Video of presentations](http://www.sms.cam.ac.uk/collection/1435486)
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=aGMf8DhF47FUpF7-&amp;list=PLstyePOvf2d2Dv0ISPIdNi3TdZW5QbJtf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Projects that have been offered, but not assigned to groups
 
