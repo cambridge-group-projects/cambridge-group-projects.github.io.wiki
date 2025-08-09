@@ -66,6 +66,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - Chris Pointon, Green Economy Infrastructure
 - Simon Pulman-Jones, Evinova / Astra Zeneca
 - Leontien Talboom, University Library
+- Bruno Cardoso Lopes, Meta
 
 ### Projects under discussion
 
