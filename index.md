@@ -53,7 +53,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 ### Accepted design briefs (for 2026)
 
 1. [Drawing Machines](Drawing_Machines)
-2. [From AI to BI](From AI to BI)
+2. [From AI to BI](From-AI-to-BI)
 
 ### Candidates under discussion
 
