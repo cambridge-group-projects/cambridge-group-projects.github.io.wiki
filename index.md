@@ -58,6 +58,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 ### Candidates under discussion
 
+- [Behind the Eyes](Behind_the_Eyes)
 - [Who Pays for Roads](Who_Pays_for_Roads)?
 - [Software Inconsistency
   Resolver](Software_Inconsistency_Resolver)
