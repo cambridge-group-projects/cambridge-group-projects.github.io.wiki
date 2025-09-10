@@ -54,6 +54,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 1. [Drawing Machines](Drawing_Machines)
 2. [From AI to BI](From-AI-to-BI)
+3. [R U NOT HUMAN](R-U-NOT-HUMAN)
 
 ### Candidates under discussion
 
