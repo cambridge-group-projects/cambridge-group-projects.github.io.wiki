@@ -57,6 +57,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 1. [R U NOT HUMAN](R-U-NOT-HUMAN)
 1. [Futures Radar for Education](Futures_Radar_for_Education)
 1. [Clinical Trial Agent](Clinical_Trial_Agent)
+1. [Digging for Data](Digging_for_Data)
 
 ### Candidates under discussion
 
