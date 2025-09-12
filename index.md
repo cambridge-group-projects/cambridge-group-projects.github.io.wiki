@@ -53,10 +53,10 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 ### Accepted design briefs (for 2026)
 
 1. [Drawing Machines](Drawing_Machines)
-2. [From AI to BI](From-AI-to-BI)
-3. [R U NOT HUMAN](R-U-NOT-HUMAN)
-4. [Futures Radar for Education](Futures_Radar_for_Education)
-5. [Clinical Trial Agent](Clinical_Trial_Agent)
+1. [From AI to BI](From-AI-to-BI)
+1. [R U NOT HUMAN](R-U-NOT-HUMAN)
+1. [Futures Radar for Education](Futures_Radar_for_Education)
+1. [Clinical Trial Agent](Clinical_Trial_Agent)
 
 ### Candidates under discussion
 
