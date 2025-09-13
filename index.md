@@ -60,6 +60,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 1. [Digging for Data](Digging_for_Data)
 1. [Soundscapes of Belonging](Soundscapes_of_Belonging)
 1. [AI Risk Decoder](AI_Risk_Decoder)
+1. [Local Medical Guidelines](Local_Medical_Guidelines)
 
 ### Candidates under discussion
 
