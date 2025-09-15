@@ -62,6 +62,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 1. [AI Risk Decoder](AI_Risk_Decoder)
 1. [Local Medical Guidelines](Local_Medical_Guidelines)
 1. [Community Culture during Diaspora](Community_Culture_during_Diaspora)
+1. [Intuitive Business Data](Intuitive_Business_Data)
 
 ### Candidates under discussion
 
