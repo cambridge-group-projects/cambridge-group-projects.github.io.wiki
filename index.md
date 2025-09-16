@@ -52,17 +52,20 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 ### Accepted design briefs (for 2026)
 
+1. [Draught Detective](Draught_Detective)
+1. [Cold Bridge Diagnostics](Cold_Bridge_Diagnostics)
+1. [AI Risk Decoder](AI_Risk_Decoder)
+1. [Clinical Trial Agent](Clinical_Trial_Agent)
+1. [Community Culture during Diaspora](Community_Culture_during_Diaspora)
+1. [Digging for Data](Digging_for_Data)
 1. [Drawing Machines](Drawing_Machines)
 1. [From AI to BI](From-AI-to-BI)
-1. [R U NOT HUMAN](R-U-NOT-HUMAN)
 1. [Futures Radar for Education](Futures_Radar_for_Education)
-1. [Clinical Trial Agent](Clinical_Trial_Agent)
-1. [Digging for Data](Digging_for_Data)
-1. [Soundscapes of Belonging](Soundscapes_of_Belonging)
-1. [AI Risk Decoder](AI_Risk_Decoder)
-1. [Local Medical Guidelines](Local_Medical_Guidelines)
-1. [Community Culture during Diaspora](Community_Culture_during_Diaspora)
 1. [Intuitive Business Data](Intuitive_Business_Data)
+1. [Local Medical Guidelines](Local_Medical_Guidelines)
+1. [Soundscapes of Belonging](Soundscapes_of_Belonging)
+1. [R U NOT HUMAN](R-U-NOT-HUMAN)
+
 
 ### Candidates under discussion
 
