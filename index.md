@@ -52,6 +52,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 ### Accepted design briefs (for 2026)
 
+1. [Coding for Blind Learners](Coding_for_Blind_Learners)
 1. [Draught Detective](Draught_Detective)
 1. [Cold Bridge Diagnostics](Cold_Bridge_Diagnostics)
 1. [AI Risk Decoder](AI_Risk_Decoder)
