@@ -52,6 +52,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 ### Accepted design briefs (for 2026)
 
+1. [Junior Space Engineers](Junior_Space_Engineers)
 1. [Detecting Patterns of Rhetoric](Detecting_Patterns_of_Rhetoric)
 1. [Coding for Blind Learners](Coding_for_Blind_Learners)
 1. [Draught Detective](Draught_Detective)
