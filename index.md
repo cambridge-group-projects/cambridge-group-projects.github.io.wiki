@@ -53,6 +53,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 ### Accepted design briefs (for 2026)
 
 1. [AI Risk Decoder](AI_Risk_Decoder)
+1. [Binge Smarter](Binge_Smarter)
 1. [Clinical Trial Agent](Clinical_Trial_Agent)
 1. [Coding for Blind Learners](Coding_for_Blind_Learners)
 1. [Cold Bridge Diagnostics](Cold_Bridge_Diagnostics)
