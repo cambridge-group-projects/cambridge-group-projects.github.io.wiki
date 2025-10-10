@@ -1,0 +1,3 @@
+Client: Michele Benciolini, Bending Spoons
+
+Most young people enjoy manga, k-pop, and other content that they watch with English subtitles, or English language content with subtitles to help learn vocabulary and idiom. At present, recommender algorithms in Netflix or YouTube give no assistance with following the plot, keeping track of which characters have appeared, or helping assess whether you are learning new language skills. This project will create a service that uses natural language processing APIs to match content to language learning, for a more linguistic viewing experience.
