@@ -87,6 +87,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - Simon Pulman-Jones, Evinova / Astra Zeneca
 - Leontien Talboom, University Library
 - Bruno Cardoso Lopes, Meta
+- Ljiljana Fruk, University of Cambridge
 
 ### Projects under discussion
 
