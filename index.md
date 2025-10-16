@@ -71,6 +71,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 1. [The Admissions Game](The_Admissions_Game)
 1. [R U NOT HUMAN](R-U-NOT-HUMAN)
 1. [System Verilog Support for CIRCT and Its Simulator](System-Verilog-for-CIRCT)
+1. [Voice Control for On-Screen Physio](Voice-for-Physio)
 
 ### Candidates under discussion
 
