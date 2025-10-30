@@ -67,13 +67,14 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 1. [Intuitive Business Data](Intuitive_Business_Data)
 1. [Junior Space Engineers](Junior_Space_Engineers)
 1. [Local Medical Guidelines](Local_Medical_Guidelines)
-1. [Soundscapes of Belonging](Soundscapes_of_Belonging)
-1. [The Admissions Game](The_Admissions_Game)
+1. [Nanosis: A Nanomedicine Design Puzzle](Nanosis)
 1. [R U NOT HUMAN](R-U-NOT-HUMAN)
+1. [Soundscapes of Belonging](Soundscapes_of_Belonging)
 1. [System Verilog Support for CIRCT and Its Simulator](System-Verilog-for-CIRCT)
+1. [The Admissions Game](The_Admissions_Game)
 1. [Voice Control for On-Screen Physio](Voice-for-Physio)
 1. [Wise Banking](Wise_Banking)
-1. [Nanosis: A Nanomedicine Design Puzzle](Nanosis)
+
 
 ### Candidates under discussion
 
