@@ -65,15 +65,16 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 11. [From AI to BI](From-AI-to-BI)
 12. [Futures Radar for Education](Futures_Radar_for_Education)
 13. [Intuitive Business Data](Intuitive_Business_Data)
-14. [Junior Space Engineers](Junior_Space_Engineers)
-15. [Local Medical Guidelines](Local_Medical_Guidelines)
-16. [Nanosis: A Nanomedicine Design Puzzle](Nanosis)
-17. [R U NOT HUMAN](R-U-NOT-HUMAN)
-18. [Soundscapes of Belonging](Soundscapes_of_Belonging)
-19. [System Verilog Support for CIRCT and Its Simulator](System-Verilog-for-CIRCT)
-20. [The Admissions Game](The_Admissions_Game)
-21. [Voice Control for On-Screen Physio](Voice-for-Physio)
-22. [Wise Banking](Wise_Banking)
+14. [Interactive Assembly Visualisation in xDSL]
+15. [Junior Space Engineers](Junior_Space_Engineers)
+16. [Local Medical Guidelines](Local_Medical_Guidelines)
+17. [Nanosis: A Nanomedicine Design Puzzle](Nanosis)
+18. [R U NOT HUMAN](R-U-NOT-HUMAN)
+19. [Soundscapes of Belonging](Soundscapes_of_Belonging)
+20. [System Verilog Support for CIRCT and Its Simulator](System-Verilog-for-CIRCT)
+21. [The Admissions Game](The_Admissions_Game)
+22. [Voice Control for On-Screen Physio](Voice-for-Physio)
+23. [Wise Banking](Wise_Banking)
 
 
 ### Candidates under discussion
