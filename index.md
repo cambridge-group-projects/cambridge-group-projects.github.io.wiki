@@ -65,7 +65,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 11. [From AI to BI](From-AI-to-BI)
 12. [Futures Radar for Education](Futures_Radar_for_Education)
 13. [Intuitive Business Data](Intuitive_Business_Data)
-14. [Interactive Assembly Visualisation in xDSL]
+14. [Interactive Assembly Visualisation in xDSL](Interactive_Assembly_Visualisation)
 15. [Junior Space Engineers](Junior_Space_Engineers)
 16. [Local Medical Guidelines](Local_Medical_Guidelines)
 17. [Nanosis: A Nanomedicine Design Puzzle](Nanosis)
