@@ -73,6 +73,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 19. [Soundscapes of Belonging](Soundscapes_of_Belonging)
 20. [System Verilog Support for CIRCT and Its Simulator](System-Verilog-for-CIRCT)
 21. [The Admissions Game](The_Admissions_Game)
+22. [Video Delphi](Video_Delphi)
 22. [Voice Control for On-Screen Physio](Voice-for-Physio)
 23. [Wise Banking](Wise_Banking)
 
