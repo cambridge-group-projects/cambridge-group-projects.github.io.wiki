@@ -76,6 +76,9 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 22. [Video Delphi](Video_Delphi)
 23. [Wise Banking](Wise_Banking)
 
+### Candidates for 2027
+
+- Zanado (Quantum Compiler)
 
 ### Candidates under discussion
 
