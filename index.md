@@ -78,7 +78,8 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 ### Candidates for 2027
 
-- Zanado (Quantum Compiler)
+- Zanado - Quantum Compiler
+- Vianca Shah - AI for Medical Tools
 
 ### Candidates under discussion
 
