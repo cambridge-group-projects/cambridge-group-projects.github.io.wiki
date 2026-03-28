@@ -8,21 +8,21 @@ external client proposes a project title and a one-paragraph project brief,
 meets with our students four times (or more), and our students as a team deliver
 a technical solution.
 
-## 2025 Group Project Awards
+## 2026 Group Project Awards
 
-For the 2024/25 group projects, three teams were awarded group project awards.
+For the 2026 group projects, three teams were awarded group project awards.
 
 === "Professional Achievement"
 
-     <iframe width="700" height="390" src="https://www.youtube-nocookie.com/embed/NlXt4iNB0Gs?si=JyDVYbfIpmEhIkxE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+     <iframe width="700" height="390" src="https://youtu.be/CWWLfDRufG8?si=SFwm8F9fUVxcutzX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 === "Technical Achievement"
 
-    <iframe width="700" height="390" src="https://www.youtube.com/embed/ZO0G3H1f1pc?si=LvDvjkcJ6BMAej65" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="700" height="390" src="https://youtu.be/AfefuZ_XxNA?si=eI1gTRpEt-CTgqqE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 === "Better Future"
 
-    <iframe width="700" height="390" src="https://www.youtube.com/embed/00o5FhKiWpg?si=KfM6CijSwmSqxhIS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="700" height="390" src="https://youtu.be/QnYLqCOon24?si=rKMFpZzLkemVbMnT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 !!! warning
 
