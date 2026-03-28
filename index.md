@@ -52,9 +52,13 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 ### Accepted design briefs (for 2027)
 
-1. No project accepted yet
+1. no project accepted yet
 
-### Candidates for 2027
+### Design Brief Candidates  (for 2027)
+
+- no candidates yet
+
+### Potential Clients (for 2027)
 
 - Zanado - Quantum Compiler
 - Vianca Shah - AI for Medical Tools
