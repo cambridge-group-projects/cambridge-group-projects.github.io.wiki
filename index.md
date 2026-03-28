@@ -60,7 +60,14 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - Vianca Shah - AI for Medical Tools
 - Mosaic - CIRCT EDA Tools
 
-### Candidates under discussion in 2026 that may be developed
+### Design briefs suggested to several potential clients
+
+1.  [The Carbon Eye](The_Carbon_Eye)
+2.  [ResponsibleAncestry.com](ResponsibleAncestry.com)
+3.  [Guitar tab2hand](Guitar_tab2hand)
+4.  [Who Pays for Roads](Who_Pays_for_Roads)?
+
+### Candidates considered in 2026 that may be developed
 
 - [Behind the Eyes](Behind_the_Eyes)
 - [Who Pays for Roads](Who_Pays_for_Roads)?
@@ -77,13 +84,6 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - [Sustainable Electronic
     Recycling](Sustainable_Electronic_Recycling)
 - [Semantic Refactoring](Semantic_Refactoring)
-
-### Design briefs suggested to several potential clients
-
-1.  [The Carbon Eye](The_Carbon_Eye)
-2.  [ResponsibleAncestry.com](ResponsibleAncestry.com)
-3.  [Guitar tab2hand](Guitar_tab2hand)
-4.  [Who Pays for Roads](Who_Pays_for_Roads)?
 
 ### Design briefs considered in 2024 that might be developed
 
@@ -231,6 +231,11 @@ Final [2025 list](2025_list)
   International](Privacy_International)
 
 ## Archived records of previous years
+
+=== "2026"
+    [Design briefs](2026_list)
+
+    <iframe width="700" height="390" src="https://www.youtube.com/embed/videoseries?si=y3ScrljJKGPnPOFt&amp;list=PLstyePOvf2d08_lFgNpoKEm1P7YHorYvJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 === "2025"
     [Design briefs](2025_list)
