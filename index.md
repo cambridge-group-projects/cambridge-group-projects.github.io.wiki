@@ -314,7 +314,7 @@ attracted sufficient interest from students. It's worth keeping an eye
 on these, as some topics, or ways of phrasing them, seem less
 attractive. But fashions change!
 
-- 2019: [Flyathlon (2019 version)](Flyathlon_(2019_version)),
+- 2019: [Flyathlon (2019 version)](Flyathlon_(2019_version),
   [Robot Death Watch](Robot_Death_Watch), [Visual Pick and
   Place](Visual_Pick_and_Place)
 - 2018: [Citizen Speed Safety](Citizen_Speed_Safety), [Every
