@@ -43,45 +43,24 @@ For the 2026 group projects, three teams were awarded group project awards.
 
 - [Information for the Group Project Coordinators](Coordinators)
 
-## Group Project Design Briefs for 2026 (work in progress)
+## Group Project Design Briefs for 2027 (work in progress)
 
 We are currently collecting design briefs for the 2025/2026 group project runs (expecting 131 students, 22 teams). If you are
 interested to participate as a client, read ["What makes a good project?"](What_makes_a_good_project).
 To put forward your project idea, get in touch with [Alan
 Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.grosser.science).
 
-### Accepted design briefs (for 2026)
+### Accepted design briefs (for 2027)
 
-1. [AI Risk Decoder](AI_Risk_Decoder)
-2. [Binge Smarter](Binge_Smarter)
-3. [Clinical Trial Agent](Clinical_Trial_Agent)
-4. [Coding for Blind Learners](Coding_for_Blind_Learners)
-5. [Cold Bridge Diagnostics](Cold_Bridge_Diagnostics)
-6. [Community Culture during Diaspora](Community_Culture_during_Diaspora)
-7. [Detecting Patterns of Rhetoric](Detecting_Patterns_of_Rhetoric)
-8. [Digging for Data](Digging_for_Data)
-9. [Draught Detective](Draught_Detective)
-10. [Drawing Machines](Drawing_Machines)
-11. [From AI to BI](From-AI-to-BI)
-12. [Futures Radar for Education](Futures_Radar_for_Education)
-13. [Intuitive Business Data](Intuitive_Business_Data)
-14. [Interactive Assembly Visualisation in xDSL](Interactive_Assembly_Visualisation)
-15. [Junior Space Engineers](Junior_Space_Engineers)
-16. [Local Medical Guidelines](Local_Medical_Guidelines)
-17. [Nanosis: A Nanomedicine Design Puzzle](Nanosis)
-18. [R U NOT HUMAN](R-U-NOT-HUMAN)
-19. [Soundscapes of Belonging](Soundscapes_of_Belonging)
-20. [System Verilog Support for CIRCT and Its Simulator](System-Verilog-for-CIRCT)
-21. [The Admissions Game](The_Admissions_Game)
-22. [Video Delphi](Video_Delphi)
-23. [Wise Banking](Wise_Banking)
+1. No project accepted yet
 
 ### Candidates for 2027
 
 - Zanado - Quantum Compiler
 - Vianca Shah - AI for Medical Tools
+- Mosaic - CIRCT EDA Tools
 
-### Candidates under discussion
+### Candidates under discussion in 2026 that may be developed
 
 - [Behind the Eyes](Behind_the_Eyes)
 - [Who Pays for Roads](Who_Pays_for_Roads)?
@@ -95,12 +74,9 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - Simon Pulman-Jones, Evinova / Astra Zeneca
 - Leontien Talboom, University Library
 - Bruno Cardoso Lopes, Meta
-
-### Projects under discussion
-
-1.  [Sustainable Electronic
+- [Sustainable Electronic
     Recycling](Sustainable_Electronic_Recycling)
-2.  [Semantic Refactoring](Semantic_Refactoring)
+- [Semantic Refactoring](Semantic_Refactoring)
 
 ### Design briefs suggested to several potential clients
 
