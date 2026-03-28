@@ -14,15 +14,15 @@ For the 2026 group projects, three teams were awarded group project awards.
 
 === "Professional Achievement"
 
-     <iframe width="700" height="390" src="https://youtu.be/CWWLfDRufG8?si=SFwm8F9fUVxcutzX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+     <iframe width="700" height="390" src="https://www.youtube-nocookie.com/embed/CWWLfDRufG8?si=SFwm8F9fUVxcutzX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 === "Technical Achievement"
 
-    <iframe width="700" height="390" src="https://youtu.be/AfefuZ_XxNA?si=eI1gTRpEt-CTgqqE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="700" height="390" src="https://www.youtube-nocookie.com/embed/AfefuZ_XxNA?si=eI1gTRpEt-CTgqqE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 === "Better Future"
 
-    <iframe width="700" height="390" src="https://youtu.be/QnYLqCOon24?si=rKMFpZzLkemVbMnT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="700" height="390" src="https://www.youtube-nocookie.com/embed/QnYLqCOon24?si=rKMFpZzLkemVbMnT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 !!! warning
 
