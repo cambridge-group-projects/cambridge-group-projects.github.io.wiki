@@ -64,6 +64,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - Vianca Shah - AI for Medical Tools
 - Mosaic - CIRCT EDA Tools
 - [IMC](IMC) - Contact Campus events
+- Chengyu Zhang - Testing of ITPs
 
 ### Design briefs suggested to several potential clients
 
