@@ -53,6 +53,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 ### Accepted design briefs (for 2027)
 
 1. [Maths Recommender](Maths_Recommender)
+2. [Text Immersion](Text Immersion)
 
 ### Design Brief Candidates  (for 2027)
 
