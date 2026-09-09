@@ -57,7 +57,6 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 ### Design Brief Candidates  (for 2027)
 
-- no candidates yet
 - [Global Green Solutions](Global_Green_Solutions) - For Inclusioneering Cambridge
 
 ### Potential Clients (for 2027)
@@ -67,6 +66,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - Mosaic - CIRCT EDA Tools
 - [IMC](IMC) - Contact Campus events
 - Chengyu Zhang - Testing of ITPs
+- no candidates yet
 
 ### Design briefs suggested to several potential clients
 
