@@ -66,6 +66,7 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 - Mosaic - CIRCT EDA Tools
 - [IMC](IMC) - Contact Campus events
 - Chengyu Zhang - Testing of ITPs
+- [Global Green Solutions](Global_Green_Solutions) - For Inclusioneering Cambridge
 
 ### Design briefs suggested to several potential clients
 
