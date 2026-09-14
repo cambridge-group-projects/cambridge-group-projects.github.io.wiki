@@ -54,11 +54,11 @@ Blackwell](https://www.cl.cam.ac.uk/~afb21/) or [Tobias Grosser](https://www.gro
 
 1. [Maths Recommender](Maths_Recommender)
 2. [Text Immersion](Text_Immersion)
-3. [Global Green Solutions](Global_Green_Solutions) - For Inclusioneering Cambridge
+3. [Global Green Solutions](Global_Green_Solutions)
 
 ### Design Brief Candidates  (for 2027)
 
-- [African Automation Assistant](African_Automation_Assistant) - for Patrick Wollner + Alan's Lagos contacts
+- [African Automation Assistant](African_Automation_Assistant)
 
 ### Potential Clients (for 2027)
 
